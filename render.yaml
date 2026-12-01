@@ -1,0 +1,13 @@
+# Mise en ligne de l'API de tendances sur Render (offre gratuite).
+# Render installe les dépendances allégées, puis lance l'API sur le port qu'il fournit.
+services:
+  - type: web
+    name: trends-api-g16
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-api.txt
+    startCommand: uvicorn trends_api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
