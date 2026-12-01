@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1810" height="1090" viewBox="0 0 1810 1090">
+<defs>
+<marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="a0" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M10,0 L0,5 L10,10 z" fill="#334155"/></marker>
+<style>
+text { font-family: Inter, DejaVu Sans, sans-serif; fill: #0F172A; }
+.t { font-size: 17px; font-weight: 700; }
+.s { font-size: 13.5px; fill: #334155; }
+.s2 { font-size: 15px; fill: #1E293B; }
+.h { font-size: 15px; font-weight: 700; fill: #475569; letter-spacing: 1px; }
+.l { font-size: 13px; fill: #475569; font-style: italic; }
+.n { font-size: 14px; font-weight: 700; fill: #FFFFFF; }
+.title { font-size: 24px; font-weight: 800; }
+</style></defs>
+<rect width="1810" height="1090" fill="#FFFFFF"/>
+<text x="30" y="40" class="title">Équipe G16 — Architecture de la brique Data du détecteur de tendances (Givaudan)</text>
+<rect x="18" y="62" width="294" height="818" rx="14" fill="#FAFAFA" stroke="#D4D4D8"/>
+<text x="165.0" y="92" class="h" text-anchor="middle">SOURCES EXTERNES</text>
+<rect x="348" y="62" width="344" height="818" rx="14" fill="#FAFAFA" stroke="#D4D4D8"/>
+<text x="520.0" y="92" class="h" text-anchor="middle">TRAITEMENT DATA / IA (Python)</text>
+<rect x="728" y="62" width="304" height="818" rx="14" fill="#FAFAFA" stroke="#D4D4D8"/>
+<text x="880.0" y="92" class="h" text-anchor="middle">STOCKAGE (fichiers du dépôt)</text>
+<rect x="1068" y="62" width="304" height="818" rx="14" fill="#FAFAFA" stroke="#D4D4D8"/>
+<text x="1220.0" y="92" class="h" text-anchor="middle">API (FastAPI)</text>
+<rect x="1468" y="62" width="324" height="818" rx="14" fill="#FAFAFA" stroke="#D4D4D8"/>
+<text x="1630.0" y="92" class="h" text-anchor="middle">INTERFACE (équipe Tech)</text>
+<rect x="30" y="130" width="270" height="80" rx="10" fill="#EEF2F7" stroke="#64748B" stroke-width="2"/>
+<text x="44" y="156" class="t">Google Trends (France)</text>
+<text x="44" y="178" class="s">pytrends ou exports CSV</text>
+<text x="44" y="196" class="s">5 ans, mensuel</text>
+<rect x="30" y="240" width="270" height="80" rx="10" fill="#EEF2F7" stroke="#64748B" stroke-width="2"/>
+<text x="44" y="266" class="t">Wikipedia fr + en</text>
+<text x="44" y="288" class="s">API Wikimedia (pages vues)</text>
+<text x="44" y="306" class="s">historique depuis 2015</text>
+<rect x="30" y="350" width="270" height="80" rx="10" fill="#EEF2F7" stroke="#64748B" stroke-width="2"/>
+<text x="44" y="376" class="t">Google News fr</text>
+<text x="44" y="398" class="s">flux RSS public</text>
+<text x="44" y="416" class="s">articles et médias, 30 j / 12 mois</text>
+<rect x="30" y="470" width="270" height="80" rx="10" fill="#EEF2F7" stroke="#64748B" stroke-width="2"/>
+<text x="44" y="496" class="t">Commentaires TikTok</text>
+<text x="44" y="518" class="s">exports anonymisés</text>
+<text x="44" y="536" class="s">(facultatif)</text>
+<rect x="360" y="130" width="320" height="290" rx="10" fill="#F1ECFB" stroke="#7C3AED" stroke-width="2"/>
+<text x="374" y="156" class="t">collect_trends.py</text>
+<text x="374" y="178" class="s">1. collecte des 3 sources</text>
+<text x="374" y="196" class="s">2. normalisation (pic = 100)</text>
+<text x="374" y="214" class="s">3. score de durabilité V2 :</text>
+<text x="374" y="232" class="s">   40 % évolution</text>
+<text x="374" y="250" class="s">   30 % récurrence</text>
+<text x="374" y="268" class="s">   30 % diffusion</text>
+<text x="374" y="286" class="s">4. stade + confiance</text>
+<text x="374" y="304" class="s">   + recommandation</text>
+<text x="374" y="322" class="s"></text>
+<text x="374" y="340" class="s">35 tendances, 7 univers Givaudan</text>
+<rect x="360" y="470" width="320" height="80" rx="10" fill="#F1ECFB" stroke="#7C3AED" stroke-width="2"/>
+<text x="374" y="496" class="t">comment_analyzer.py</text>
+<text x="374" y="518" class="s">classe les commentaires TikTok</text>
+<text x="374" y="536" class="s">(appréciation, moquerie, achat)</text>
+<rect x="360" y="600" width="320" height="90" rx="10" fill="#F1ECFB" stroke="#7C3AED" stroke-width="2"/>
+<text x="374" y="626" class="t">ia_enrichir.py</text>
+<text x="374" y="648" class="s">explication du score et</text>
+<text x="374" y="666" class="s">recommandation d'arôme (texte)</text>
+<rect x="360" y="760" width="320" height="90" rx="10" fill="#FFF1E6" stroke="#EA580C" stroke-width="2"/>
+<text x="374" y="786" class="t">Ollama (IA locale)</text>
+<text x="374" y="808" class="s">qwen2.5:7b : textes</text>
+<text x="374" y="826" class="s">nomic-embed-text : embeddings</text>
+<text x="374" y="844" class="s">l'IA n'invente pas le score</text>
+<rect x="740" y="130" width="280" height="290" rx="10" fill="#E9F7EF" stroke="#16A34A" stroke-width="2"/>
+<text x="754" y="156" class="t">resultats/</text>
+<text x="754" y="178" class="s">trends_summary.csv</text>
+<text x="754" y="196" class="s">  (score, sous-scores, stade)</text>
+<text x="754" y="214" class="s">trends_timeseries.csv</text>
+<text x="754" y="232" class="s">  (courbes par source)</text>
+<text x="754" y="250" class="s">ia_enrichissement.json</text>
+<text x="754" y="268" class="s">tiktok_signals.csv</text>
+<text x="754" y="286" class="s">radar.json</text>
+<text x="754" y="304" class="s">integration_tech.sql</text>
+<text x="754" y="322" class="s">validation_report.md</text>
+<rect x="740" y="470" width="280" height="80" rx="10" fill="#E9F7EF" stroke="#16A34A" stroke-width="2"/>
+<text x="754" y="496" class="t">catalogue_aromes.csv</text>
+<text x="754" y="518" class="s">26 arômes Givaudan SIMULÉS</text>
+<rect x="740" y="600" width="280" height="90" rx="10" fill="#E9F7EF" stroke="#16A34A" stroke-width="2"/>
+<text x="754" y="626" class="t">story.txt → chroma_db/</text>
+<text x="754" y="648" class="s">fiches tendances découpées</text>
+<text x="754" y="666" class="s">et vectorisées (ingest.py)</text>
+<rect x="740" y="760" width="280" height="90" rx="10" fill="#F1ECFB" stroke="#7C3AED" stroke-width="2"/>
+<text x="754" y="786" class="t">validate_score.py + Orange</text>
+<text x="754" y="808" class="s">28 cas historiques, AUC 0,90</text>
+<text x="754" y="826" class="s">lit resultats/ (hors ligne)</text>
+<rect x="1080" y="180" width="280" height="220" rx="10" fill="#E8F1FD" stroke="#2563EB" stroke-width="2"/>
+<text x="1094" y="206" class="t">trends_api.py (Render)</text>
+<text x="1094" y="228" class="s">Swagger : /docs  (local : port 8001)</text>
+<text x="1094" y="246" class="s">GET /health</text>
+<text x="1094" y="264" class="s">GET /trends (+ filtres)</text>
+<text x="1094" y="282" class="s">GET /trends/{id}</text>
+<text x="1094" y="300" class="s">GET /trends/{id}/timeseries</text>
+<text x="1094" y="318" class="s">GET /trends/{id}/aromes</text>
+<text x="1094" y="336" class="s">GET /catalogue</text>
+<text x="1094" y="354" class="s">POST /trends/score</text>
+<rect x="1080" y="600" width="280" height="90" rx="10" fill="#E8F1FD" stroke="#2563EB" stroke-width="2"/>
+<text x="1094" y="626" class="t">api.py  :8000 (assistant RAG)</text>
+<text x="1094" y="648" class="s">POST /ask, POST /search</text>
+<text x="1094" y="666" class="s">réponses + fiches sources</text>
+<text x="1092" y="430" class="l" text-anchor="start">En ligne : trends-api-g16.onrender.com</text>
+<text x="1092" y="448" class="l" text-anchor="start">POST /trends/score collecte une</text>
+<text x="1092" y="466" class="l" text-anchor="start">tendance inconnue à la demande</text>
+<rect x="1480" y="130" width="300" height="80" rx="10" fill="#E6F6F6" stroke="#0D9488" stroke-width="2"/>
+<text x="1494" y="156" class="t">Navigateur (marketing)</text>
+<text x="1494" y="178" class="s">fiche tendance, ex. yuzu</text>
+<rect x="1480" y="270" width="300" height="130" rx="10" fill="#E6F6F6" stroke="#0D9488" stroke-width="2"/>
+<text x="1494" y="296" class="t">Site Next.js G16</text>
+<text x="1494" y="318" class="s">givaudan-g16.onrender.com</text>
+<text x="1494" y="336" class="s">serveur : lib/data-api.ts</text>
+<text x="1494" y="354" class="s">variable DATA_API_URL</text>
+<text x="1494" y="372" class="s">délai maximal 3 s</text>
+<rect x="1480" y="470" width="300" height="100" rx="10" fill="#E6F6F6" stroke="#0D9488" stroke-width="2"/>
+<text x="1494" y="496" class="t">PostgreSQL (Neon)</text>
+<text x="1494" y="518" class="s">cache des tendances</text>
+<text x="1494" y="536" class="s">chargé avec integration_tech.sql</text>
+<text x="1494" y="554" class="s">source : api / cache / simule</text>
+<polyline points="300,170 358,170" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a1)"/>
+<polyline points="300,280 358,280" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a1)"/>
+<polyline points="300,390 358,390" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a1)"/>
+<polyline points="300,510 358,510" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a1)"/>
+<polyline points="520,470 520,422" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a1)"/>
+<polyline points="680,275 738,275" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a1)"/>
+<polyline points="680,630 710,630 710,400 738,400" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a1)" marker-start="url(#a0)"/>
+<polyline points="520,690 520,758" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a1)"/>
+<polyline points="360,530 340,530 340,805 358,805" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a1)"/>
+<polyline points="1630,210 1630,268" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a1)" marker-start="url(#a0)"/>
+<circle cx="1652" cy="240" r="13" fill="#DC2626"/><text x="1652" y="245" class="n" text-anchor="middle">1</text>
+<polyline points="1480,300 1362,300" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a1)"/>
+<circle cx="1385" cy="286" r="13" fill="#DC2626"/><text x="1385" y="291" class="n" text-anchor="middle">2</text>
+<polyline points="1022,280 1078,280" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a1)"/>
+<circle cx="1050" cy="262" r="13" fill="#DC2626"/><text x="1050" y="267" class="n" text-anchor="middle">3</text>
+<polyline points="1362,345 1478,345" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a1)"/>
+<circle cx="1385" cy="362" r="13" fill="#DC2626"/><text x="1385" y="367" class="n" text-anchor="middle">4</text>
+<polyline points="1630,400 1630,468" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a1)" marker-start="url(#a0)"/>
+<circle cx="1652" cy="435" r="13" fill="#DC2626"/><text x="1652" y="440" class="n" text-anchor="middle">5</text>
+<polyline points="1020,510 1050,510 1050,362 1078,362" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a1)"/>
+<polyline points="1020,645 1078,645" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a1)"/>
+<polyline points="1220,690 1220,725 710,725 710,788 682,788" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a1)"/>
+<text x="1470" y="290" class="l" text-anchor="end">GET</text>
+<text x="1470" y="368" class="l" text-anchor="end">JSON</text>
+<rect x="30" y="905" width="1750" height="165" rx="12" fill="#FFFFFF" stroke="#D4D4D8"/>
+<text x="50" y="935" class="t">Trajet d'une demande (fiche « yuzu »)</text>
+<text x="50" y="962" class="s2">1. L'utilisateur ouvre la fiche yuzu sur le site Next.js.</text>
+<text x="50" y="983" class="s2">2. Le serveur Next.js appelle GET /trends/yuzu sur l'API Data (DATA_API_URL, délai 3 s).</text>
+<text x="50" y="1004" class="s2">3. L'API lit resultats/trends_summary.csv et ia_enrichissement.json (calculés à l'avance, sans IA en direct).</text>
+<text x="50" y="1025" class="s2">4. Elle renvoie un JSON validé par Pydantic : score, sous-scores, stade, sources, explication IA.</text>
+<text x="50" y="1046" class="s2">5. Le site affiche la fiche et met la base à jour ; si l'API ne répond pas, il affiche la base (« Cache »).</text>
+<line x1="1390" y1="950" x2="1450" y2="950" stroke="#334155" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1462" y="955" class="s2">hors ligne : scripts lancés à la main</text>
+<line x1="1390" y1="982" x2="1450" y2="982" stroke="#334155" stroke-width="2"/>
+<text x="1462" y="987" class="s2">à chaque demande</text>
+<circle cx="1420" cy="1014" r="11" fill="#DC2626"/>
+<text x="1462" y="1019" class="s2">étape du trajet</text>
+</svg>

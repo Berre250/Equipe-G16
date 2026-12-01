@@ -27,6 +27,12 @@ durabilité de 0 à 100**, un **stade** (émergente, croissance, plateau, décli
 | `swagger.json` | Réponse factice de la Gate 1 (mardi). |
 | `api.py`, `rag.py`, `ingest.py`, `story.txt`… | Assistant en langage courant sur les tendances (voir en bas). |
 
+## Architecture
+
+![Architecture de la brique Data G16](docs/architecture_g16.png)
+
+Schéma source : `docs/architecture_g16.svg`.
+
 ## Sources de données
 
 | Source | Ce qu'elle mesure | Accès | Historique |
@@ -46,7 +52,11 @@ durabilité de 0 à 100**, un **stade** (émergente, croissance, plateau, décli
 
 ## Reproduire les résultats
 
+Prérequis : Python 3.12 et [Ollama](https://ollama.com/download). Versions figées dans
+`requirements.txt` ; variables d'environnement (toutes facultatives, aucun secret) dans `.env.example`.
+
 ```bash
+python -m venv .venv && source .venv/bin/activate   # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
 ollama pull qwen2.5:7b                 # LLM local pour les commentaires (une seule fois)
 
@@ -61,6 +71,16 @@ python exporter_sql_tech.py            # 8. resultats/integration_tech.sql pour 
 ```
 
 L'étape 1 est facultative : sans commentaires, le score et l'API fonctionnent normalement.
+
+### Tests
+
+```bash
+python -m pytest -q
+```
+
+25 tests, sans réseau ni Ollama : `tests/test_api.py` vérifie chaque route de l'API sur les vrais
+résultats (codes HTTP, filtres, erreurs 404 et 422, cohérence du score avec la pondération) et
+`tests/test_score.py` vérifie le calcul du score (normalisation, stades, bornes, correctif V2).
 
 `collect_trends.py` et `trends_api.py` utilisent le même dossier : `resultats/` à côté des
 scripts, ou celui indiqué par la variable d'environnement `TRENDS_DIR`.

@@ -1,5 +1,6 @@
 # Dépendances minimales pour héberger l'API de tendances (trends_api.py), par exemple sur Render.
 # Le RAG (api.py) et la collecte complète utilisent requirements.txt.
-fastapi>=0.110
-uvicorn>=0.29
-certifi
+# Mêmes versions figées que requirements.txt.
+fastapi==0.165.0
+uvicorn==0.55.0
+certifi==2026.11.20

@@ -1,6 +1,24 @@
-fastapi>=0.110
-uvicorn>=0.29
-ollama>=0.4
-chromadb>=1.0
-pytrends>=4.9
-certifi
+# Brique Data G16 : dépendances Python, versions figées (testées le 2026-12-01).
+# Python 3.12 (le même que l'hébergement Render, voir render.yaml).
+#   python -m venv .venv
+#   .venv\Scripts\activate        (Windows)   |   source .venv/bin/activate   (macOS / Linux)
+#   pip install -r requirements.txt
+#
+# Dépendances externes (hors pip) : Ollama, avec les modèles qwen2.5:7b (explications IA,
+# commentaires TikTok) et nomic-embed-text (assistant RAG). Voir README.
+
+# API (trends_api.py, api.py)
+fastapi==0.165.0
+uvicorn==0.55.0
+
+# IA locale et assistant RAG (api.py, ingest.py, ia_enrichir.py, comment_analyzer.py)
+ollama==0.6.3
+chromadb==1.5.9
+
+# Collecte (collect_trends.py) : Google Trends non officiel, certificats HTTPS pour Wikipedia et Google News
+pytrends==4.9.2
+certifi==2026.11.20
+
+# Tests (python -m pytest -q)
+pytest==9.2.0
+httpx==0.29.0
