@@ -1,0 +1,6 @@
+﻿trend_id,trend_name,n_comments,n_videos,appreciation_pct,moquerie_pct,intention_pct,critique_pct,neutre_pct,authenticity_score,verdict,model
+pdrn,PDRN,30,1,23,10,10,20,37,53,accueil mitigé,qwen2.5:7b
+chocolat_de_dubai,chocolat de dubai,30,1,17,17,23,10,33,60,accueil plutôt sincère,qwen2.5:7b
+matcha,matcha,30,1,30,13,10,20,27,55,accueil mitigé,qwen2.5:7b
+ube,ube,30,1,23,13,0,17,47,44,accueil mitigé,qwen2.5:7b
+yuzu,yuzu,26,1,19,19,15,12,35,53,accueil mitigé,qwen2.5:7b

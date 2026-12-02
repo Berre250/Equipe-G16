@@ -156,8 +156,11 @@ def _fatal(e: Exception) -> bool:
                                   "requires more system memory", "connection refused", "failed to connect"))
 
 
-def classify_llm(texts: list[str], cache: dict) -> list[str]:
-    """V2 : LLM local via Ollama, par lots, avec cache pour ne jamais reclasser un commentaire."""
+def classify_llm(texts: list[str], cache: dict, cache_path: Path | None = None) -> list[str]:
+    """V2 : LLM local via Ollama, par lots, avec cache pour ne jamais reclasser un commentaire.
+
+    Si cache_path est donné, le cache est écrit après chaque lot : une coupure (PC éteint, veille)
+    ne fait perdre que le lot en cours."""
     from ollama import Client
     client = Client(host=OLLAMA_HOST)
     todo = [t for t in dict.fromkeys(texts) if f"{LLM}|{t}" not in cache]
@@ -192,6 +195,9 @@ def classify_llm(texts: list[str], cache: dict) -> list[str]:
                 continue
             lab = str(lab).strip().lower().replace("é", "e")
             cache[f"{LLM}|{t}"] = lab if lab in LABELS else "neutre"
+        if cache_path is not None:
+            cache_path.parent.mkdir(parents=True, exist_ok=True)
+            cache_path.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
         print(f"   V2 : {min(i + BATCH, len(todo))}/{len(todo)} commentaires classés")
     return [cache.get(f"{LLM}|{t}", "neutre") for t in texts]
 
@@ -334,7 +340,7 @@ def main() -> None:
         print(f"\nClassement de {len(comments)} commentaires avec {LLM} "
               f"(environ 20 à 30 s par commentaire sur un PC sans carte graphique)...")
         try:
-            labels = classify_llm([c["text"] for c in comments], cache)
+            labels = classify_llm([c["text"] for c in comments], cache, cache_path)
         except ModelUnavailable as e:
             sys.exit(f"\n[ERREUR] Le modèle {LLM} ne peut pas tourner : {e}\n"
                      "  - mémoire insuffisante : fermez des applications (navigateurs, Discord...) et libérez de la "
