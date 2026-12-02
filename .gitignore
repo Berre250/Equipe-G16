@@ -32,3 +32,7 @@ resultats_demo/
 journal_commit.txt
 commit_et_valider.bat
 installer_disque_E.bat
+
+# Mission 2 : environnement de test de l agent (régénéré à chaque lancement)
+tests_agent/chroma_test/
+tests_agent/story_test.txt
