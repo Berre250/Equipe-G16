@@ -18,83 +18,83 @@ Chapitre 3 : Limites des données
 
 Les sources automatiques sont Google Trends, Wikipedia et Google News. Google Trends donne un indice relatif de 0 à 100, pas des volumes de recherche réels, avec un biais possible vers les pays anglophones. Wikipedia mesure la curiosité du public, pas les ventes ni les lancements de produits. TikTok et Instagram sont peu accessibles, et les signaux TikTok et Pinterest sont relevés à la main quand ils existent. Les données internes de Givaudan sont simulées. Le score reste en cours de validation et ne prédit pas avec certitude la durabilité d'une tendance.
 
-Chapitre 4 : PDRN
+Chapitre 4 : ube
 
-PDRN (univers : Beauté et actifs). Score de durabilité : 67/100. Stade : croissance. Confiance des données : moyenne.
+ube (univers : Fruits et légumes). Score de durabilité : 60/100. Stade : plateau. Confiance des données : élevée.
 
-Évolution : +1835 % sur 5 ans et +227 % sur 12 mois. Pic d'intérêt en septembre 2026. Sous-scores : évolution 68/100, récurrence 73/100, diffusion 60/100.
+Évolution : +482 % sur 5 ans et +39 % sur 12 mois. Pic d'intérêt en septembre 2026. Sous-scores : évolution 34/100, récurrence 89/100, diffusion 65/100.
+
+Sources : Google Trends, Wikipedia, Google News. Presse : 2 articles sur 30 jours, dans 2 médias différents.
+
+Recommandation : À surveiller : signal prometteur, à confirmer avec d'autres sources.
+
+Chapitre 5 : PDRN
+
+PDRN (univers : Beauté et actifs). Score de durabilité : 58/100. Stade : croissance. Confiance des données : moyenne.
+
+Évolution : +1860 % sur 5 ans et +231 % sur 12 mois. Pic d'intérêt en septembre 2026. Sous-scores : évolution 69/100, récurrence 74/100, diffusion 30/100.
 
 Sources : Google Trends, Google News. Presse : 0 articles sur 30 jours, dans 0 médias différents.
 
 Recommandation : À surveiller : signal prometteur, à confirmer avec d'autres sources.
 
-Chapitre 5 : peptide serum
-
-peptide serum (univers : Beauté et actifs). Score de durabilité : 64/100. Stade : plateau. Confiance des données : moyenne.
-
-Évolution : +1173 % sur 5 ans et +41 % sur 12 mois. Pic d'intérêt en mars 2026. Sous-scores : évolution 47/100, récurrence 64/100, diffusion 87/100.
-
-Sources : Google Trends, Google News. Presse : 10 articles sur 30 jours, dans 10 médias différents.
-
-Recommandation : À surveiller : signal prometteur, à confirmer avec d'autres sources.
-
 Chapitre 6 : ambroxan
 
-ambroxan (univers : Parfumerie). Score de durabilité : 58/100. Stade : émergente. Confiance des données : élevée.
+ambroxan (univers : Parfumerie). Score de durabilité : 57/100. Stade : émergente. Confiance des données : élevée.
 
-Évolution : +497 % sur 5 ans et +273 % sur 12 mois. Pic d'intérêt en août 2026. Sous-scores : évolution 51/100, récurrence 56/100, diffusion 68/100.
+Évolution : +455 % sur 5 ans et +252 % sur 12 mois. Pic d'intérêt en août 2026. Sous-scores : évolution 49/100, récurrence 56/100, diffusion 68/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 3 articles sur 30 jours, dans 3 médias différents.
 
 Recommandation : À surveiller : signal prometteur, à confirmer avec d'autres sources.
 
-Chapitre 7 : ube
+Chapitre 7 : peptide serum
 
-ube (univers : Fruits et légumes). Score de durabilité : 55/100. Stade : croissance. Confiance des données : élevée.
+peptide serum (univers : Beauté et actifs). Score de durabilité : 55/100. Stade : plateau. Confiance des données : moyenne.
 
-Évolution : +482 % sur 5 ans et +52 % sur 12 mois. Pic d'intérêt en septembre 2026. Sous-scores : évolution 36/100, récurrence 73/100, diffusion 63/100.
+Évolution : +1173 % sur 5 ans et +41 % sur 12 mois. Pic d'intérêt en mars 2026. Sous-scores : évolution 47/100, récurrence 64/100, diffusion 54/100.
 
-Sources : Google Trends, Wikipedia, Google News. Presse : 1 articles sur 30 jours, dans 1 médias différents.
+Sources : Google Trends, Google News. Presse : 9 articles sur 30 jours, dans 9 médias différents.
 
 Recommandation : À surveiller : signal prometteur, à confirmer avec d'autres sources.
 
 Chapitre 8 : algues nori
 
-algues nori (univers : Produits de la mer). Score de durabilité : 52/100. Stade : émergente. Confiance des données : élevée.
+algues nori (univers : Produits de la mer). Score de durabilité : 53/100. Stade : émergente. Confiance des données : élevée.
 
-Évolution : +512 % sur 5 ans et +250 % sur 12 mois. Pic d'intérêt en mars 2025. Sous-scores : évolution 50/100, récurrence 52/100, diffusion 54/100.
+Évolution : +541 % sur 5 ans et +264 % sur 12 mois. Pic d'intérêt en mars 2025. Sous-scores : évolution 52/100, récurrence 52/100, diffusion 54/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 9 articles sur 30 jours, dans 9 médias différents.
 
 Recommandation : À surveiller : signal prometteur, à confirmer avec d'autres sources.
 
-Chapitre 9 : hot honey
-
-hot honey (univers : Ingrédients de cuisine). Score de durabilité : 51/100. Stade : émergente. Confiance des données : moyenne.
-
-Évolution : +736 % sur 5 ans et +283 % sur 12 mois. Pic d'intérêt en février 2026. Sous-scores : évolution 57/100, récurrence 33/100, diffusion 63/100.
-
-Sources : Google Trends, Google News. Presse : 1 articles sur 30 jours, dans 1 médias différents.
-
-Recommandation : À surveiller : signal prometteur, à confirmer avec d'autres sources.
-
-Chapitre 10 : chili crisp
+Chapitre 9 : chili crisp
 
 chili crisp (univers : Saveurs grillées). Score de durabilité : 45/100. Stade : émergente. Confiance des données : élevée.
 
-Évolution : +719 % sur 5 ans et +343 % sur 12 mois. Pic d'intérêt en novembre 2026. Sous-scores : évolution 59/100, récurrence 34/100, diffusion 38/100.
+Évolution : +724 % sur 5 ans et +345 % sur 12 mois. Pic d'intérêt en novembre 2026. Sous-scores : évolution 59/100, récurrence 34/100, diffusion 38/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 5 articles sur 30 jours, dans 3 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
-Chapitre 11 : matcha
+Chapitre 10 : matcha
 
-matcha (univers : Boissons et bien-être). Score de durabilité : 44/100. Stade : déclin. Confiance des données : élevée.
+matcha (univers : Boissons et bien-être). Score de durabilité : 43/100. Stade : déclin. Confiance des données : élevée.
 
-Évolution : +286 % sur 5 ans et −27 % sur 12 mois. Pic d'intérêt en avril 2025. Sous-scores : évolution 22/100, récurrence 76/100, diffusion 40/100.
+Évolution : +283 % sur 5 ans et −27 % sur 12 mois. Pic d'intérêt en avril 2025. Sous-scores : évolution 22/100, récurrence 75/100, diffusion 40/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 51 articles sur 30 jours, dans 41 médias différents.
+
+Recommandation : Signal faible : pas de lancement de produit pour l'instant.
+
+Chapitre 11 : hot honey
+
+hot honey (univers : Ingrédients de cuisine). Score de durabilité : 42/100. Stade : émergente. Confiance des données : moyenne.
+
+Évolution : +724 % sur 5 ans et +278 % sur 12 mois. Pic d'intérêt en février 2026. Sous-scores : évolution 56/100, récurrence 33/100, diffusion 33/100.
+
+Sources : Google Trends, Google News. Presse : 1 articles sur 30 jours, dans 1 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
@@ -102,7 +102,7 @@ Chapitre 12 : sudachi
 
 sudachi (univers : Fruits et légumes). Score de durabilité : 38/100. Stade : émergente. Confiance des données : élevée.
 
-Évolution : +839 % sur 5 ans et +46 % sur 12 mois. Pic d'intérêt en octobre 2024. Sous-scores : évolution 43/100, récurrence 39/100, diffusion 30/100.
+Évolution : +835 % sur 5 ans et +46 % sur 12 mois. Pic d'intérêt en octobre 2024. Sous-scores : évolution 43/100, récurrence 39/100, diffusion 30/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 0 articles sur 30 jours, dans 0 médias différents.
 
@@ -118,23 +118,23 @@ Sources : Google Trends, Google News. Presse : 10 articles sur 30 jours, dans 8 
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
-Chapitre 14 : pistache
-
-pistache (univers : Fruits et légumes). Score de durabilité : 37/100. Stade : déclin. Confiance des données : élevée.
-
-Évolution : +48 % sur 5 ans et −21 % sur 12 mois. Pic d'intérêt en mars 2025. Sous-scores : évolution 6/100, récurrence 73/100, diffusion 40/100.
-
-Sources : Google Trends, Wikipedia, Google News. Presse : 19 articles sur 30 jours, dans 16 médias différents.
-
-Recommandation : Signal faible : pas de lancement de produit pour l'instant.
-
-Chapitre 15 : vanille
+Chapitre 14 : vanille
 
 vanille (univers : Parfumerie). Score de durabilité : 37/100. Stade : plateau. Confiance des données : élevée.
 
-Évolution : +19 % sur 5 ans et −6 % sur 12 mois. Pic d'intérêt en décembre 2025. Sous-scores : évolution 3/100, récurrence 80/100, diffusion 40/100.
+Évolution : +20 % sur 5 ans et −5 % sur 12 mois. Pic d'intérêt en décembre 2025. Sous-scores : évolution 3/100, récurrence 80/100, diffusion 40/100.
 
-Sources : Google Trends, Wikipedia, Google News. Presse : 17 articles sur 30 jours, dans 15 médias différents.
+Sources : Google Trends, Wikipedia, Google News. Presse : 21 articles sur 30 jours, dans 18 médias différents.
+
+Recommandation : Signal faible : pas de lancement de produit pour l'instant.
+
+Chapitre 15 : pistache
+
+pistache (univers : Fruits et légumes). Score de durabilité : 36/100. Stade : déclin. Confiance des données : élevée.
+
+Évolution : +47 % sur 5 ans et −21 % sur 12 mois. Pic d'intérêt en mars 2025. Sous-scores : évolution 6/100, récurrence 73/100, diffusion 40/100.
+
+Sources : Google Trends, Wikipedia, Google News. Presse : 19 articles sur 30 jours, dans 16 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
@@ -142,7 +142,7 @@ Chapitre 16 : oud
 
 oud (univers : Parfumerie). Score de durabilité : 33/100. Stade : plateau. Confiance des données : élevée.
 
-Évolution : +132 % sur 5 ans et −9 % sur 12 mois. Pic d'intérêt en décembre 2025. Sous-scores : évolution 14/100, récurrence 75/100, diffusion 16/100.
+Évolution : +129 % sur 5 ans et −10 % sur 12 mois. Pic d'intérêt en décembre 2025. Sous-scores : évolution 14/100, récurrence 75/100, diffusion 16/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 9 articles sur 30 jours, dans 6 médias différents.
 
@@ -150,9 +150,9 @@ Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
 Chapitre 17 : gochujang
 
-gochujang (univers : Saveurs grillées). Score de durabilité : 32/100. Stade : plateau. Confiance des données : élevée.
+gochujang (univers : Saveurs grillées). Score de durabilité : 32/100. Stade : déclin. Confiance des données : élevée.
 
-Évolution : +335 % sur 5 ans et −20 % sur 12 mois. Pic d'intérêt en février 2026. Sous-scores : évolution 24/100, récurrence 73/100, diffusion 3/100.
+Évolution : +330 % sur 5 ans et −20 % sur 12 mois. Pic d'intérêt en février 2026. Sous-scores : évolution 24/100, récurrence 73/100, diffusion 3/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 1 articles sur 30 jours, dans 1 médias différents.
 
@@ -162,7 +162,7 @@ Chapitre 18 : BBQ coréen
 
 BBQ coréen (univers : Saveurs grillées). Score de durabilité : 29/100. Stade : déclin. Confiance des données : élevée.
 
-Évolution : +195 % sur 5 ans et −18 % sur 12 mois. Pic d'intérêt en février 2026. Sous-scores : évolution 18/100, récurrence 54/100, diffusion 19/100.
+Évolution : +190 % sur 5 ans et −18 % sur 12 mois. Pic d'intérêt en février 2026. Sous-scores : évolution 18/100, récurrence 54/100, diffusion 19/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 11 articles sur 30 jours, dans 7 médias différents.
 
@@ -188,7 +188,27 @@ Sources : Google Trends, Wikipedia, Google News. Presse : 5 articles sur 30 jour
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
-Chapitre 21 : bakuchiol
+Chapitre 21 : furikake
+
+furikake (univers : Ingrédients de cuisine). Score de durabilité : 28/100. Stade : déclin. Confiance des données : élevée.
+
+Évolution : +330 % sur 5 ans et −11 % sur 12 mois. Pic d'intérêt en mars 2025. Sous-scores : évolution 24/100, récurrence 61/100, diffusion 0/100.
+
+Sources : Google Trends, Wikipedia, Google News. Presse : 0 articles sur 30 jours, dans 0 médias différents.
+
+Recommandation : Signal faible : pas de lancement de produit pour l'instant.
+
+Chapitre 22 : parfum solide
+
+parfum solide (univers : Parfumerie). Score de durabilité : 28/100. Stade : déclin. Confiance des données : moyenne.
+
+Évolution : +59 % sur 5 ans et −37 % sur 12 mois. Pic d'intérêt en décembre 2025. Sous-scores : évolution 8/100, récurrence 55/100, diffusion 29/100.
+
+Sources : Google Trends, Google News. Presse : 16 articles sur 30 jours, dans 11 médias différents.
+
+Recommandation : Signal faible : pas de lancement de produit pour l'instant.
+
+Chapitre 23 : bakuchiol
 
 bakuchiol (univers : Beauté et actifs). Score de durabilité : 28/100. Stade : déclin. Confiance des données : élevée.
 
@@ -198,43 +218,23 @@ Sources : Google Trends, Wikipedia, Google News. Presse : 9 articles sur 30 jour
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
-Chapitre 22 : miso
+Chapitre 24 : miso
 
 miso (univers : Ingrédients de cuisine). Score de durabilité : 27/100. Stade : plateau. Confiance des données : élevée.
 
-Évolution : +62 % sur 5 ans et −15 % sur 12 mois. Pic d'intérêt en février 2026. Sous-scores : évolution 8/100, récurrence 66/100, diffusion 13/100.
+Évolution : +59 % sur 5 ans et −16 % sur 12 mois. Pic d'intérêt en février 2026. Sous-scores : évolution 8/100, récurrence 65/100, diffusion 13/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 11 articles sur 30 jours, dans 5 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
-Chapitre 23 : furikake
-
-furikake (univers : Ingrédients de cuisine). Score de durabilité : 27/100. Stade : déclin. Confiance des données : élevée.
-
-Évolution : +320 % sur 5 ans et −11 % sur 12 mois. Pic d'intérêt en mars 2025. Sous-scores : évolution 24/100, récurrence 59/100, diffusion 0/100.
-
-Sources : Google Trends, Wikipedia, Google News. Presse : 0 articles sur 30 jours, dans 0 médias différents.
-
-Recommandation : Signal faible : pas de lancement de produit pour l'instant.
-
-Chapitre 24 : parfum solide
-
-parfum solide (univers : Parfumerie). Score de durabilité : 27/100. Stade : déclin. Confiance des données : moyenne.
-
-Évolution : +58 % sur 5 ans et −37 % sur 12 mois. Pic d'intérêt en décembre 2025. Sous-scores : évolution 8/100, récurrence 55/100, diffusion 27/100.
-
-Sources : Google Trends, Google News. Presse : 15 articles sur 30 jours, dans 10 médias différents.
-
-Recommandation : Signal faible : pas de lancement de produit pour l'instant.
-
 Chapitre 25 : kombucha
 
-kombucha (univers : Boissons et bien-être). Score de durabilité : 26/100. Stade : déclin. Confiance des données : élevée.
+kombucha (univers : Boissons et bien-être). Score de durabilité : 27/100. Stade : déclin. Confiance des données : élevée.
 
-Évolution : +142 % sur 5 ans et −54 % sur 12 mois. Pic d'intérêt en mai 2025. Sous-scores : évolution 15/100, récurrence 30/100, diffusion 37/100.
+Évolution : +133 % sur 5 ans et −54 % sur 12 mois. Pic d'intérêt en mai 2025. Sous-scores : évolution 14/100, récurrence 30/100, diffusion 40/100.
 
-Sources : Google Trends, Wikipedia, Google News. Presse : 17 articles sur 30 jours, dans 14 médias différents.
+Sources : Google Trends, Wikipedia, Google News. Presse : 18 articles sur 30 jours, dans 15 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
@@ -242,19 +242,19 @@ Chapitre 26 : tahini
 
 tahini (univers : Ingrédients de cuisine). Score de durabilité : 25/100. Stade : déclin. Confiance des données : élevée.
 
-Évolution : +59 % sur 5 ans et −32 % sur 12 mois. Pic d'intérêt en août 2023. Sous-scores : évolution 8/100, récurrence 61/100, diffusion 11/100.
+Évolution : +56 % sur 5 ans et −33 % sur 12 mois. Pic d'intérêt en août 2023. Sous-scores : évolution 7/100, récurrence 61/100, diffusion 13/100.
 
-Sources : Google Trends, Wikipedia, Google News. Presse : 7 articles sur 30 jours, dans 4 médias différents.
+Sources : Google Trends, Wikipedia, Google News. Presse : 9 articles sur 30 jours, dans 5 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
 Chapitre 27 : ceramides
 
-ceramides (univers : Beauté et actifs). Score de durabilité : 25/100. Stade : déclin. Confiance des données : élevée.
+ceramides (univers : Beauté et actifs). Score de durabilité : 24/100. Stade : déclin. Confiance des données : élevée.
 
-Évolution : +215 % sur 5 ans et −31 % sur 12 mois. Pic d'intérêt en mars 2026. Sous-scores : évolution 19/100, récurrence 35/100, diffusion 24/100.
+Évolution : +215 % sur 5 ans et −31 % sur 12 mois. Pic d'intérêt en mars 2026. Sous-scores : évolution 19/100, récurrence 35/100, diffusion 21/100.
 
-Sources : Google Trends, Wikipedia, Google News. Presse : 10 articles sur 30 jours, dans 9 médias différents.
+Sources : Google Trends, Wikipedia, Google News. Presse : 10 articles sur 30 jours, dans 8 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
@@ -262,23 +262,13 @@ Chapitre 28 : surimi
 
 surimi (univers : Produits de la mer). Score de durabilité : 23/100. Stade : déclin. Confiance des données : élevée.
 
-Évolution : −24 % sur 5 ans et −8 % sur 12 mois. Pic d'intérêt en juin 2023. Sous-scores : évolution 0/100, récurrence 58/100, diffusion 19/100.
+Évolution : −23 % sur 5 ans et −7 % sur 12 mois. Pic d'intérêt en juin 2023. Sous-scores : évolution 0/100, récurrence 58/100, diffusion 19/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 10 articles sur 30 jours, dans 7 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
-Chapitre 29 : sauce de poisson
-
-sauce de poisson (univers : Produits de la mer). Score de durabilité : 23/100. Stade : déclin. Confiance des données : élevée.
-
-Évolution : −36 % sur 5 ans et −13 % sur 12 mois. Pic d'intérêt en décembre 2022. Sous-scores : évolution 0/100, récurrence 55/100, diffusion 21/100.
-
-Sources : Google Trends, Wikipedia, Google News. Presse : 24 articles sur 30 jours, dans 8 médias différents.
-
-Recommandation : Signal faible : pas de lancement de produit pour l'instant.
-
-Chapitre 30 : yakitori
+Chapitre 29 : yakitori
 
 yakitori (univers : Saveurs grillées). Score de durabilité : 22/100. Stade : déclin. Confiance des données : élevée.
 
@@ -288,23 +278,33 @@ Sources : Google Trends, Wikipedia, Google News. Presse : 1 articles sur 30 jour
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
-Chapitre 31 : niacinamide
+Chapitre 30 : sauce de poisson
 
-niacinamide (univers : Beauté et actifs). Score de durabilité : 22/100. Stade : déclin. Confiance des données : élevée.
+sauce de poisson (univers : Produits de la mer). Score de durabilité : 22/100. Stade : déclin. Confiance des données : élevée.
 
-Évolution : +99 % sur 5 ans et −42 % sur 12 mois. Pic d'intérêt en mars 2026. Sous-scores : évolution 11/100, récurrence 29/100, diffusion 29/100.
+Évolution : −37 % sur 5 ans et −13 % sur 12 mois. Pic d'intérêt en décembre 2022. Sous-scores : évolution 0/100, récurrence 55/100, diffusion 19/100.
 
-Sources : Google Trends, Wikipedia, Google News. Presse : 12 articles sur 30 jours, dans 11 médias différents.
+Sources : Google Trends, Wikipedia, Google News. Presse : 27 articles sur 30 jours, dans 7 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
-Chapitre 32 : yuzu
+Chapitre 31 : yuzu
 
 yuzu (univers : Fruits et légumes). Score de durabilité : 21/100. Stade : déclin. Confiance des données : élevée.
 
 Évolution : −33 % sur 5 ans et −20 % sur 12 mois. Pic d'intérêt en mai 2023. Sous-scores : évolution 0/100, récurrence 39/100, diffusion 29/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 13 articles sur 30 jours, dans 11 médias différents.
+
+Recommandation : Signal faible : pas de lancement de produit pour l'instant.
+
+Chapitre 32 : niacinamide
+
+niacinamide (univers : Beauté et actifs). Score de durabilité : 21/100. Stade : déclin. Confiance des données : élevée.
+
+Évolution : +98 % sur 5 ans et −43 % sur 12 mois. Pic d'intérêt en mars 2026. Sous-scores : évolution 11/100, récurrence 29/100, diffusion 27/100.
+
+Sources : Google Trends, Wikipedia, Google News. Presse : 12 articles sur 30 jours, dans 10 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
@@ -322,23 +322,13 @@ Chapitre 34 : adaptogènes
 
 adaptogènes (univers : Boissons et bien-être). Score de durabilité : 15/100. Stade : déclin. Confiance des données : élevée.
 
-Évolution : +198 % sur 5 ans et −60 % sur 12 mois. Pic d'intérêt en août 2025. Sous-scores : évolution 18/100, récurrence 25/100, diffusion 3/100.
+Évolution : +191 % sur 5 ans et −61 % sur 12 mois. Pic d'intérêt en août 2025. Sous-scores : évolution 18/100, récurrence 25/100, diffusion 3/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 1 articles sur 30 jours, dans 1 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
 
-Chapitre 35 : saveur fumée
-
-saveur fumée (univers : Saveurs grillées). Score de durabilité : 12/100. Stade : déclin. Confiance des données : moyenne.
-
-Évolution : +0 % sur 5 ans et +0 % sur 12 mois. Pic d'intérêt en janvier 2025. Sous-scores : évolution 0/100, récurrence 2/100, diffusion 37/100.
-
-Sources : Google Trends, Google News. Presse : 20 articles sur 30 jours, dans 14 médias différents.
-
-Recommandation : Signal faible : pas de lancement de produit pour l'instant. Attention : le volume de recherche est trop faible pour conclure, ce score est peu fiable.
-
-Chapitre 36 : chocolat de Dubaï
+Chapitre 35 : chocolat de Dubaï
 
 chocolat de Dubaï (univers : Ingrédients de cuisine). Score de durabilité : 12/100. Stade : déclin. Confiance des données : élevée.
 
@@ -347,6 +337,16 @@ chocolat de Dubaï (univers : Ingrédients de cuisine). Score de durabilité : 1
 Sources : Google Trends, Wikipedia, Google News. Presse : 11 articles sur 30 jours, dans 9 médias différents.
 
 Recommandation : Signal faible : pas de lancement de produit pour l'instant.
+
+Chapitre 36 : saveur fumée
+
+saveur fumée (univers : Saveurs grillées). Score de durabilité : 10/100. Stade : déclin. Confiance des données : moyenne.
+
+Évolution : +0 % sur 5 ans et +0 % sur 12 mois. Pic d'intérêt en janvier 2025. Sous-scores : évolution 0/100, récurrence 2/100, diffusion 32/100.
+
+Sources : Google Trends, Google News. Presse : 19 articles sur 30 jours, dans 12 médias différents.
+
+Recommandation : Signal faible : pas de lancement de produit pour l'instant. Attention : le volume de recherche est trop faible pour conclure, ce score est peu fiable.
 
 Chapitre 37 : conserves de poisson
 
@@ -362,7 +362,7 @@ Chapitre 38 : jackfruit
 
 jackfruit (univers : Fruits et légumes). Score de durabilité : 7/100. Stade : déclin. Confiance des données : élevée.
 
-Évolution : −3 % sur 5 ans et −22 % sur 12 mois. Pic d'intérêt en avril 2022. Sous-scores : évolution 0/100, récurrence 23/100, diffusion 0/100.
+Évolution : −4 % sur 5 ans et −22 % sur 12 mois. Pic d'intérêt en avril 2022. Sous-scores : évolution 0/100, récurrence 23/100, diffusion 0/100.
 
 Sources : Google Trends, Wikipedia, Google News. Presse : 0 articles sur 30 jours, dans 0 médias différents.
 
