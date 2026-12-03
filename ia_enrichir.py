@@ -17,6 +17,7 @@ Usage :
   python ia_enrichir.py                     # toutes les tendances (les textes déjà générés sont gardés)
   python ia_enrichir.py --only yuzu,sudachi
   python ia_enrichir.py --force             # tout régénérer
+  python ia_enrichir.py --max 15            # au plus 15 textes réécrits (collecte quotidienne automatique)
 """
 
 import argparse
@@ -91,6 +92,9 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--only", help="trend_id ou noms séparés par des virgules")
     ap.add_argument("--force", action="store_true", help="régénérer même les textes déjà produits")
+    ap.add_argument("--max", type=int, default=0, metavar="N",
+                    help="réécrire au plus N textes (les plus hauts scores d'abord) ; les autres seront faits au "
+                         "prochain lancement. 0 = pas de limite")
     args = ap.parse_args()
 
     with open(DATA_DIR / "trends_summary.csv", encoding="utf-8-sig", newline="") as f:
@@ -108,11 +112,15 @@ def main() -> None:
     from ollama import Client
     client = Client(host=OLLAMA_HOST)
     print(f"Enrichissement de {len(trends)} tendances avec {MODEL} (20 à 40 s par tendance sans carte graphique)")
+    reecrits = 0
     for i, t in enumerate(trends, 1):
         prompt = facts(t, cg.aromes_for_trend(t["trend_id"], scores, cat))
         h = hashlib.sha1(prompt.encode()).hexdigest()[:12]
         if not args.force and done.get(t["trend_id"], {}).get("hash") == h:
             print(f"[{i}/{len(trends)}] {t['trend_name']} : déjà à jour")
+            continue
+        if args.max and reecrits >= args.max:
+            print(f"[{i}/{len(trends)}] {t['trend_name']} : à réécrire au prochain lancement (limite --max {args.max})")
             continue
         try:
             res = ask(client, prompt)
@@ -124,6 +132,7 @@ def main() -> None:
             print(f"[{i}/{len(trends)}] {t['trend_name']} : échec ({e}), on passe")
             continue
         done[t["trend_id"]] = dict(res, modele=MODEL, genere_le=datetime.now().isoformat(timespec="minutes"), hash=h)
+        reecrits += 1
         out_path.write_text(json.dumps(done, ensure_ascii=False, indent=1), encoding="utf-8")  # sauvegarde au fil de l'eau
         print(f"[{i}/{len(trends)}] {t['trend_name']} : {res['explication'][:110]}...")
     print(f"\nÉcrit : {out_path}")

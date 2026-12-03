@@ -1,0 +1,98 @@
+# Collecte quotidienne automatique de la brique Data G16
+#
+# Chaque jour à 5 h UTC (6 h à Alger, 6 h ou 7 h à Paris) :
+#   1. collecte Wikipedia, Google News et Google Trends (6 courbes Google redemandées par jour, les autres
+#      gardées en cache ; si une source ne répond pas, ses dernières valeurs sont reprises)
+#   2. recalcul des scores, stades et recommandations (les résultats TikTok sont conservés)
+#   3. tests automatiques : si un test échoue, rien n'est publié
+#   4. textes de l'IA réécrits pour les tendances dont les chiffres ont changé (qwen2.5:7b avec Ollama,
+#      sur la machine de GitHub, au plus 15 par jour)
+#   5. export radar.json et integration_tech.sql, puis commit si quelque chose a changé
+#      -> Render redéploie l'API si son déploiement automatique est activé
+#
+# Lancement à la main : onglet Actions > « Collecte quotidienne » > Run workflow.
+# Réglage nécessaire une fois : Settings > Actions > General > Workflow permissions > « Read and write ».
+
+name: Collecte quotidienne
+
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+    inputs:
+      textes_ia:
+        description: "Réécrire les textes de l'IA (plus long)"
+        type: boolean
+        default: true
+      max_textes:
+        description: "Nombre maximum de textes IA réécrits"
+        type: number
+        default: 15
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collecte-quotidienne
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      IA_MODEL: qwen2.5:7b
+      OLLAMA_MODELS: /home/runner/.ollama/models
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dépendances de la collecte et des tests
+        run: pip install pytrends==4.9.2 certifi==2026.11.20 ollama==0.6.3 fastapi==0.165.0 pytest==9.2.0 httpx==0.29.0
+
+      - name: Collecter et recalculer les scores
+        run: python collect_trends.py --refresh-gt 6 --sleep 2
+
+      - name: Vérifier les résultats (tests)
+        run: python -m pytest -q
+
+      - name: Garder le modèle d'IA en cache (évite de retélécharger 4,7 Go chaque jour)
+        if: github.event_name == 'schedule' || inputs.textes_ia
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/.ollama/models
+          key: ollama-${{ env.IA_MODEL }}
+
+      - name: Réécrire les textes de l'IA (Ollama)
+        if: github.event_name == 'schedule' || inputs.textes_ia
+        continue-on-error: true   # si l'IA échoue, les nouvelles données sont quand même publiées
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          sudo systemctl stop ollama 2>/dev/null || true
+          nohup ollama serve > /tmp/ollama.log 2>&1 &
+          for i in $(seq 1 30); do curl -s http://localhost:11434/api/version && break; sleep 2; done
+          ollama pull "$IA_MODEL"
+          python ia_enrichir.py --max "${{ inputs.max_textes || 15 }}"
+
+      - name: Exporter radar.json et le SQL pour l'équipe Tech
+        run: |
+          python exporter_radar.py
+          python exporter_sql_tech.py
+
+      - name: Publier si quelque chose a changé
+        run: |
+          git config user.name "collecte-automatique[bot]"
+          git config user.email "collecte-automatique@users.noreply.github.com"
+          git add resultats/ google_trends/
+          if git diff --cached --quiet; then
+            echo "Aucun changement aujourd'hui."
+          else
+            git commit -m "Collecte automatique du $(date -u +%Y-%m-%d)"
+            git pull --rebase --autostash   # si quelqu'un a poussé pendant la collecte
+            git push
+          fi

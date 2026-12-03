@@ -105,6 +105,28 @@ Pensez à committer `google_trends/` : la démo ne dépendra pas de Google le jo
 Sans aucune courbe (ni Google Trends ni Wikipedia), la recommandation est « Données insuffisantes »
 au lieu d'un faux « Signal faible ».
 
+## Collecte quotidienne automatique
+
+Le fichier `.github/workflows/collecte_quotidienne.yml` relance tout, chaque jour à 5 h UTC, sur une machine
+de GitHub (gratuit pour un dépôt public) :
+
+1. `collect_trends.py --refresh-gt 6` : Wikipedia et Google News pour les 35 tendances ; Google Trends pour
+   les 6 courbes en cache les plus anciennes (à tour de rôle, pour ne pas être bloqué par Google). Si Google
+   refuse, la courbe en cache est gardée ; si Wikipedia ou Google News ne répondent pas, leurs dernières
+   valeurs sont reprises au lieu de faire disparaître la source.
+2. `pytest` : si un test échoue, rien n'est publié.
+3. `ia_enrichir.py --max 15` avec Ollama (qwen2.5:7b) : seuls les textes dont les chiffres ont changé sont
+   réécrits, au plus 15 par jour (les autres le lendemain). Si l'IA échoue, les données sont quand même publiées.
+4. `exporter_radar.py`, `exporter_sql_tech.py`, puis commit de `resultats/` et `google_trends/` s'il y a un
+   changement. Render redéploie l'API si son déploiement automatique est activé.
+
+Lancement à la main : onglet **Actions** > « Collecte quotidienne » > **Run workflow**. Réglage à faire une
+fois : **Settings > Actions > General > Workflow permissions > Read and write permissions**.
+
+Limites : Google Trends et Wikipedia sont mensuels dans le score (au jour le jour, seul le mois en cours
+bouge) ; ce qui change le plus chaque jour est le nombre d'articles Google News. `story.txt` (fiches de
+l'assistant RAG) et la base PostgreSQL de l'équipe Tech ne sont pas mis à jour automatiquement.
+
 ## Commentaires TikTok : appréciation ou moquerie ?
 
 Les likes seuls trompent : une vidéo peut devenir virale parce qu'on se moque du produit.

@@ -26,6 +26,8 @@ Usage :
   python collect_trends.py --only "yuzu,matcha"              # met à jour ces tendances, garde les autres
   python collect_trends.py --only "fleur d'oranger"          # nouveau mot-clé : collecté automatiquement
   python collect_trends.py --no-pytrends                     # exports CSV seulement, sans appeler Google
+  python collect_trends.py --refresh-gt 6                    # collecte quotidienne : redemande à Google les 6
+                                                             # courbes en cache les plus anciennes
   python collect_trends.py --keywords-file mes_mots_cles.csv   # name,category,wiki_fr,wiki_en,news_query
 """
 
@@ -277,17 +279,17 @@ def read_gt_csvs(patterns: list[str]) -> dict[str, dict[date, float]]:
     return {k: {d: sum(v) / len(v) for d, v in b.items()} for k, b in out.items()}
 
 
-def collect_pytrends(name: str) -> dict[date, float]:
+def collect_pytrends(name: str, attempts: int = 4) -> dict[date, float]:
     from pytrends.request import TrendReq  # dépendance optionnelle
     pt = TrendReq(hl="fr-FR", tz=60)
     df = None
-    for attempt in range(4):  # Google refuse (429) si on va trop vite : on attend de plus en plus longtemps
+    for attempt in range(attempts):  # Google refuse (429) si on va trop vite : on attend de plus en plus longtemps
         try:
             pt.build_payload([name], timeframe="today 5-y", geo="FR")
             df = pt.interest_over_time()
             break
         except Exception as e:
-            if "429" not in str(e) or attempt == 3:
+            if "429" not in str(e) or attempt == attempts - 1:
                 raise
             wait = 40 * (attempt + 1)
             print(f"   Google Trends demande de ralentir, nouvelle tentative dans {wait} s...")
@@ -436,18 +438,34 @@ def load_tiktok_signals(out_dir=DEFAULT_OUT_DIR) -> dict[str, dict]:
 
 
 def collect_one(kw: dict, gt: dict, manual: dict, use_pytrends: bool = True, sleep: float = 1.0,
-                log=print, tiktok: dict | None = None) -> tuple[list[dict], dict]:
+                log=print, tiktok: dict | None = None, refresh_gt: bool = False,
+                previous: dict | None = None) -> tuple[list[dict], dict]:
     """Collecte toutes les sources d'une tendance et calcule son score.
 
     Retourne (lignes de trends_timeseries.csv, ligne de trends_summary.csv).
     Google Trends : export CSV s'il existe, sinon téléchargement automatique (pytrends), mis en cache
     dans google_trends/ pour ne plus le redemander à Google.
+    refresh_gt : redemander la courbe à Google même si elle est en cache (collecte quotidienne) ; si Google
+    refuse, la courbe en cache est gardée.
+    previous : résultats de la collecte précédente (load_previous) ; si Wikipedia ou Google News ne
+    répondent pas (erreur réseau), leurs dernières valeurs connues sont reprises au lieu de perdre la source.
     """
+    prev_series = (previous or {}).get("series", {})
+    prev_row = (previous or {}).get("summary", {}).get(slug(kw["name"]), {})
     name, sid = kw["name"], slug(kw["name"])
     series: dict[str, dict[date, float]] = {}
     wiki_titles, news = [], None
 
-    if sid in gt:
+    if sid in gt and refresh_gt and use_pytrends:
+        try:
+            s = collect_pytrends(name, attempts=2)
+            if s:
+                gt[sid] = s
+                log(f"   google_trends : rafraîchi ({save_gt_cache(name, s)})")
+        except Exception as e:
+            log(f"   google_trends : Google refuse ({str(e)[:80]}), courbe en cache gardée")
+        series["google_trends"] = gt[sid]
+    elif sid in gt:
         series["google_trends"] = gt[sid]
     elif use_pytrends:
         try:
@@ -473,11 +491,22 @@ def collect_one(kw: dict, gt: dict, manual: dict, use_pytrends: bool = True, sle
         else:
             log("   wikipedia : aucune page trouvée")
     except Exception as e:
-        log(f"   wikipedia indisponible : {e}")
+        if (sid, "wikipedia") in prev_series:
+            series["wikipedia"] = prev_series[(sid, "wikipedia")]
+            wiki_titles = [x for x in prev_row.get("wiki_articles", "").split(";") if x]
+            log(f"   wikipedia indisponible ({e}) : valeurs de la collecte précédente reprises")
+        else:
+            log(f"   wikipedia indisponible : {e}")
     try:
         news = collect_news(kw, sleep)
     except Exception as e:
-        log(f"   google_news indisponible : {e}")
+        if prev_row.get("news_articles_365d", "") != "":
+            news = dict(articles_30d=int(prev_row["news_articles_30d"] or 0),
+                        publishers_30d=int(prev_row["news_publishers_30d"] or 0),
+                        articles_365d=int(prev_row["news_articles_365d"] or 0), capped=False)
+            log(f"   google_news indisponible ({e}) : valeurs de la collecte précédente reprises")
+        else:
+            log(f"   google_news indisponible : {e}")
 
     mets, norm_by_src, primary = series_metrics(series)
     ts_rows = []
@@ -575,6 +604,37 @@ def load_keywords(path: str | None, only: str | None) -> list[dict]:
     return kws
 
 
+def load_previous(out_dir) -> dict:
+    """Résultats de la dernière collecte (repli si une source ne répond pas pendant une collecte automatique)."""
+    out, series, summary = Path(out_dir), {}, {}
+    ts, sm = out / "trends_timeseries.csv", out / "trends_summary.csv"
+    if ts.exists():
+        with open(ts, encoding="utf-8-sig", newline="") as f:
+            for r in csv.DictReader(f):
+                d = parse_period(r["period"])
+                if d:
+                    series.setdefault((r["trend_id"], r["source"]), {})[d] = float(r["value"])
+    if sm.exists():
+        with open(sm, encoding="utf-8-sig", newline="") as f:
+            summary = {r["trend_id"]: r for r in csv.DictReader(f)}
+    return dict(series=series, summary=summary)
+
+
+def gt_to_refresh(kws: list[dict], gt: dict, n: int, today: date | None = None) -> set[str]:
+    """Choisit les n courbes Google Trends en cache à redemander : les plus anciennes d'abord (dernier mois
+    couvert), puis à tour de rôle selon le jour, pour que toutes soient rafraîchies en quelques jours sans
+    déclencher le blocage de Google (erreur 429)."""
+    if n <= 0:
+        return set()
+    today = today or date.today()
+    cached = [slug(k["name"]) for k in kws if slug(k["name"]) in gt]
+    if not cached:
+        return set()
+    shift = today.toordinal() % len(cached)
+    order = sorted(range(len(cached)), key=lambda i: (max(gt[cached[i]]), (i - shift) % len(cached)))
+    return {cached[i] for i in order[:n]}
+
+
 def gt_patterns(extra: list[str] | None) -> list[str]:
     """Exports Google Trends lus automatiquement : dossier google_trends/ + racine du projet."""
     return [str(Path(GT_DIR) / "*.csv"), str(BASE_DIR / "time_series_*.csv"), "time_series_*.csv"] + (extra or [])
@@ -594,6 +654,9 @@ def main() -> None:
     ap.add_argument("--out-dir", default=DEFAULT_OUT_DIR,
                     help=f"dossier de sortie, lu ensuite par trends_api.py (défaut : {DEFAULT_OUT_DIR})")
     ap.add_argument("--sleep", type=float, default=1.0, help="pause entre requêtes (secondes)")
+    ap.add_argument("--refresh-gt", type=int, default=0, metavar="N",
+                    help="redemander à Google les N courbes en cache les plus anciennes (collecte quotidienne : "
+                         "en cas de refus, la courbe en cache est gardée)")
     args = ap.parse_args()
 
     kws = load_keywords(args.keywords_file, args.only)
@@ -602,18 +665,23 @@ def main() -> None:
     gt = read_gt_csvs(gt_patterns(args.gt_csv))
     manual = read_manual(args.manual)
     tiktok = load_tiktok_signals(args.out_dir)
+    previous = load_previous(args.out_dir)
+    refresh = gt_to_refresh(kws, gt, 0 if args.no_pytrends else args.refresh_gt)
+    if refresh:
+        print(f"Google Trends rafraîchi aujourd'hui pour : {', '.join(sorted(refresh))}")
     if tiktok:
         print(f"Commentaires TikTok analysés pour : {', '.join(r['trend_name'] for r in tiktok.values())}")
     ts_rows, summary = [], []
 
     for i, kw in enumerate(kws, 1):
         print(f"[{i}/{len(kws)}] {kw['name']}")
-        had_gt = slug(kw["name"]) in gt
+        sid = slug(kw["name"])
+        asks_google = not args.no_pytrends and (sid not in gt or sid in refresh)
         rows, row = collect_one(kw, gt, manual, use_pytrends=not args.no_pytrends, sleep=args.sleep,
-                                tiktok=tiktok)
+                                tiktok=tiktok, refresh_gt=sid in refresh, previous=previous)
         ts_rows += rows
         summary.append(row)
-        time.sleep(args.sleep + (8 if not had_gt and not args.no_pytrends else 0))  # Google Trends limite le débit
+        time.sleep(args.sleep + (8 if asks_google else 0))  # Google Trends limite le débit
 
     out = save_results(args.out_dir, ts_rows, summary)
     print(f"\nÉcrit : {out / 'trends_summary.csv'} ({len(summary)} tendances mises à jour), "
