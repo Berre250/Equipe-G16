@@ -1,6 +1,6 @@
 {
  "meta": {
-  "collecte": "2026-12-11",
+  "collecte": "2026-12-12",
   "version_score": "v2",
   "nb_tendances": 35,
   "reel": "Scores, stades, courbes et sources : calculés sur données réelles (Google Trends France, Wikipedia, Google News).",
@@ -40,7 +40,7 @@
    "tiktok_moquerie_pct": 13,
    "tiktok_intention_pct": 0,
    "tiktok_verdict": "accueil mitigé",
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance ube a atteint son pic d'intérêt en 2026 et a connu une croissance significative ces dernières années, mais cette croissance semble se stabiliser. Les sous-scores indiquent une évolution et une diffusion moyennes, ce qui suggère que la tendance est en phase de plateau. La confiance des données est élevée, ce qui renforce cette analyse.",
@@ -626,11 +626,11 @@
    "trend_id": "pdrn",
    "trend_name": "PDRN",
    "category": "Beauté et actifs",
-   "score": 56,
-   "growth_5y": 1766,
-   "growth_12m": 126,
-   "evolution_score": 61,
-   "recurrence_score": 73,
+   "score": 57,
+   "growth_5y": 1874,
+   "growth_12m": 142,
+   "evolution_score": 64,
+   "recurrence_score": 76,
    "diffusion_score": 30,
    "early_signal_score": null,
    "stage": "croissance",
@@ -643,7 +643,7 @@
    "news_articles_30d": 0,
    "news_publishers_30d": 0,
    "news_articles_365d": 1,
-   "peak_period": "2026-09-01",
+   "peak_period": "2026-12-01",
    "data_points": 61,
    "wiki_articles": null,
    "recommendation": "À surveiller : signal prometteur, à confirmer avec d'autres sources",
@@ -652,11 +652,11 @@
    "tiktok_moquerie_pct": 10,
    "tiktok_intention_pct": 10,
    "tiktok_verdict": "accueil mitigé",
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
-    "explication": "La tendance PDRN dans l'univers de la beauté et des actifs est en croissance, avec une croissance de 1766% sur 5 ans et 126% sur 12 mois. Cependant, le pic d'intérêt a déjà été atteint, ce qui suggère que la tendance pourrait se stabiliser ou même décroître. Les sources et les médias ne montrent pas beaucoup d'intérêt récent, ce qui pourrait indiquer une saturation du marché.",
-    "recommandation": "Utilisez le Complexe peptides (actif beauté) de Givaudan. Il est disponible rapidement et présente un risque de récolte faible.",
+    "explication": "La tendance PDRN dans l'univers de la beauté et des actifs est en croissance, avec une croissance de 1874% sur 5 ans et 142% sur 12 mois. Cependant, le pic d'intérêt a déjà été atteint, ce qui suggère que la tendance pourrait se stabiliser ou même décroître. Les sources de données sont limitées, ce qui réduit la confiance dans les prévisions futures.",
+    "recommandation": "Utilisez le Complexe peptides Givaudan pour répondre à la demande actuelle. Si la ligne 'matière sous tension' est présente, envisagez de développer un arôme original pour rester compétitif.",
     "modele": "qwen2.5:7b"
    },
    "aromes": {
@@ -786,7 +786,7 @@
      },
      {
       "period": "2023-07",
-      "value_norm": 0.0
+      "value_norm": 2.1
      },
      {
       "period": "2023-08",
@@ -854,103 +854,103 @@
      },
      {
       "period": "2024-12",
-      "value_norm": 2.8
+      "value_norm": 1.9
      },
      {
       "period": "2025-01",
-      "value_norm": 3.7
+      "value_norm": 3.9
      },
      {
       "period": "2025-02",
-      "value_norm": 2.1
+      "value_norm": 1.8
      },
      {
       "period": "2025-03",
-      "value_norm": 9.2
+      "value_norm": 9.7
      },
      {
       "period": "2025-04",
-      "value_norm": 6.4
+      "value_norm": 7.4
      },
      {
       "period": "2025-05",
-      "value_norm": 11.0
+      "value_norm": 8.7
      },
      {
       "period": "2025-06",
-      "value_norm": 10.1
+      "value_norm": 11.6
      },
      {
       "period": "2025-07",
-      "value_norm": 13.9
+      "value_norm": 12.9
      },
      {
       "period": "2025-08",
-      "value_norm": 17.1
+      "value_norm": 17.5
      },
      {
       "period": "2025-09",
-      "value_norm": 13.9
+      "value_norm": 14.7
      },
      {
       "period": "2025-10",
-      "value_norm": 22.7
+      "value_norm": 22.6
      },
      {
       "period": "2025-11",
-      "value_norm": 47.9
+      "value_norm": 46.9
      },
      {
       "period": "2025-12",
-      "value_norm": 46.8
+      "value_norm": 46.6
      },
      {
       "period": "2026-01",
-      "value_norm": 58.8
+      "value_norm": 59.2
      },
      {
       "period": "2026-02",
-      "value_norm": 53.5
+      "value_norm": 52.9
      },
      {
       "period": "2026-03",
-      "value_norm": 70.2
+      "value_norm": 71.8
      },
      {
       "period": "2026-04",
-      "value_norm": 70.1
+      "value_norm": 70.0
      },
      {
       "period": "2026-05",
-      "value_norm": 61.8
+      "value_norm": 60.4
      },
      {
       "period": "2026-06",
-      "value_norm": 62.6
+      "value_norm": 59.5
      },
      {
       "period": "2026-07",
-      "value_norm": 68.2
+      "value_norm": 67.1
      },
      {
       "period": "2026-08",
-      "value_norm": 71.9
+      "value_norm": 70.9
      },
      {
       "period": "2026-09",
-      "value_norm": 100.0
+      "value_norm": 97.6
      },
      {
       "period": "2026-10",
-      "value_norm": 91.4
+      "value_norm": 88.9
      },
      {
       "period": "2026-11",
-      "value_norm": 95.4
+      "value_norm": 92.2
      },
      {
       "period": "2026-12",
-      "value_norm": 78.1
+      "value_norm": 100.0
      }
     ]
    }
@@ -973,9 +973,9 @@
     "google_news"
    ],
    "n_sources": 2,
-   "news_articles_30d": 53,
-   "news_publishers_30d": 30,
-   "news_articles_365d": 59,
+   "news_articles_30d": 56,
+   "news_publishers_30d": 31,
+   "news_articles_365d": 63,
    "peak_period": "2026-12-01",
    "data_points": 61,
    "wiki_articles": null,
@@ -985,11 +985,11 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
-    "explication": "La tendance parfum gourmand a atteint son pic d'intérêt et la croissance est en décroissance, ce qui suggère que cette tendance est en phase de déclin. Le score de durabilité est faible, indiquant une instabilité de la tendance.",
-    "recommandation": "Utilisez l'arôme vanille Bourbon, bien que sa disponibilité soit faible et sa récolte à risque élevé. En cas de pénurie, envisagez l'utilisation de la vanilline naturelle comme alternative, qui est plus abordable et plus facilement disponible.",
+    "explication": "La tendance parfum gourmand a atteint son pic d'intérêt et la croissance s'est ralentie, ce qui suggère que cette tendance est probablement en phase de décroissance. Avec un score de durabilité de 54/100, la tendance est fragile et pourrait ne pas durer longtemps.",
+    "recommandation": "Utilisez l'arôme vanille Bourbon, bien que sa disponibilité soit faible et sa récolte à risque. En cas de pénurie, envisagez l'alternative de la vanilline naturelle, qui est plus abordable et plus facilement disponible.",
     "modele": "qwen2.5:7b"
    },
    "aromes": {
@@ -1360,7 +1360,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance de l'ambroxan est émergente mais son pic d'intérêt a déjà été atteint en août 2026, ce qui suggère que la croissance est probablement dépassée. Le score de durabilité est bas, ce qui pourrait indiquer une tendance à court terme plutôt qu'à long terme.",
@@ -1906,6 +1906,343 @@
    }
   },
   {
+   "trend_id": "peptide_serum",
+   "trend_name": "peptide serum",
+   "category": "Beauté et actifs",
+   "score": 46,
+   "growth_5y": 1135,
+   "growth_12m": 5,
+   "evolution_score": 42,
+   "recurrence_score": 66,
+   "diffusion_score": 32,
+   "early_signal_score": null,
+   "stage": "plateau",
+   "confidence": "moyenne",
+   "sources": [
+    "google_trends",
+    "google_news"
+   ],
+   "n_sources": 2,
+   "news_articles_30d": 36,
+   "news_publishers_30d": 12,
+   "news_articles_365d": 53,
+   "peak_period": "2026-03-01",
+   "data_points": 62,
+   "wiki_articles": null,
+   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
+   "tiktok_comments": null,
+   "tiktok_authenticity": null,
+   "tiktok_moquerie_pct": null,
+   "tiktok_intention_pct": null,
+   "tiktok_verdict": null,
+   "collected_at": "2026-12-12",
+   "score_version": "v2",
+   "ia": {
+    "explication": "La tendance du peptide serum a atteint son pic d'intérêt en 2026, ce qui suggère que la croissance est probablement en déclin. Le score de durabilité est bas, indiquant que cette tendance pourrait ne pas se maintenir. La diffusion est faible, ce qui pourrait limiter l'impact à long terme.",
+    "recommandation": "Utilisez le Complexe peptides (actif beauté) de Givaudan. Il est disponible rapidement et présente un faible risque de récolte.",
+    "modele": "qwen2.5:7b"
+   },
+   "aromes": {
+    "trend_id": "peptide_serum",
+    "arome_principal": {
+     "arome_id": "peptides_actif",
+     "nom": "Complexe peptides (actif beauté)",
+     "famille": "actifs beauté",
+     "univers": "Beauté et actifs",
+     "tendances": [
+      "peptide_serum",
+      "pdrn"
+     ],
+     "au_catalogue": true,
+     "prix_kg_eur": 900.0,
+     "disponibilite": "moyenne",
+     "delai_mois": 1,
+     "origine_matiere": "Biotechnologie",
+     "saisonnalite": "toute l'année",
+     "risque_recolte": "faible",
+     "note": null,
+     "simule": true,
+     "score_faisabilite": 71
+    },
+    "aromes_lies": [
+     {
+      "arome_id": "peptides_actif",
+      "nom": "Complexe peptides (actif beauté)",
+      "famille": "actifs beauté",
+      "univers": "Beauté et actifs",
+      "tendances": [
+       "peptide_serum",
+       "pdrn"
+      ],
+      "au_catalogue": true,
+      "prix_kg_eur": 900.0,
+      "disponibilite": "moyenne",
+      "delai_mois": 1,
+      "origine_matiere": "Biotechnologie",
+      "saisonnalite": "toute l'année",
+      "risque_recolte": "faible",
+      "note": null,
+      "simule": true,
+      "score_faisabilite": 71
+     }
+    ],
+    "alternatives": [],
+    "matiere_sous_tension": false
+   },
+   "courbes": {
+    "google_trends": [
+     {
+      "period": "2021-11",
+      "value_norm": 8.4
+     },
+     {
+      "period": "2021-12",
+      "value_norm": 2.1
+     },
+     {
+      "period": "2022-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-02",
+      "value_norm": 5.2
+     },
+     {
+      "period": "2022-03",
+      "value_norm": 4.9
+     },
+     {
+      "period": "2022-04",
+      "value_norm": 4.9
+     },
+     {
+      "period": "2022-05",
+      "value_norm": 3.4
+     },
+     {
+      "period": "2022-06",
+      "value_norm": 4.9
+     },
+     {
+      "period": "2022-07",
+      "value_norm": 4.9
+     },
+     {
+      "period": "2022-08",
+      "value_norm": 9.9
+     },
+     {
+      "period": "2022-09",
+      "value_norm": 8.3
+     },
+     {
+      "period": "2022-10",
+      "value_norm": 9.9
+     },
+     {
+      "period": "2022-11",
+      "value_norm": 14.9
+     },
+     {
+      "period": "2022-12",
+      "value_norm": 10.9
+     },
+     {
+      "period": "2023-01",
+      "value_norm": 15.8
+     },
+     {
+      "period": "2023-02",
+      "value_norm": 15.2
+     },
+     {
+      "period": "2023-03",
+      "value_norm": 14.9
+     },
+     {
+      "period": "2023-04",
+      "value_norm": 14.2
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 11.0
+     },
+     {
+      "period": "2023-06",
+      "value_norm": 9.1
+     },
+     {
+      "period": "2023-07",
+      "value_norm": 9.9
+     },
+     {
+      "period": "2023-08",
+      "value_norm": 14.7
+     },
+     {
+      "period": "2023-09",
+      "value_norm": 11.7
+     },
+     {
+      "period": "2023-10",
+      "value_norm": 12.5
+     },
+     {
+      "period": "2023-11",
+      "value_norm": 16.7
+     },
+     {
+      "period": "2023-12",
+      "value_norm": 20.8
+     },
+     {
+      "period": "2024-01",
+      "value_norm": 16.1
+     },
+     {
+      "period": "2024-02",
+      "value_norm": 20.2
+     },
+     {
+      "period": "2024-03",
+      "value_norm": 23.7
+     },
+     {
+      "period": "2024-04",
+      "value_norm": 20.9
+     },
+     {
+      "period": "2024-05",
+      "value_norm": 20.4
+     },
+     {
+      "period": "2024-06",
+      "value_norm": 15.3
+     },
+     {
+      "period": "2024-07",
+      "value_norm": 19.4
+     },
+     {
+      "period": "2024-08",
+      "value_norm": 20.1
+     },
+     {
+      "period": "2024-09",
+      "value_norm": 23.1
+     },
+     {
+      "period": "2024-10",
+      "value_norm": 31.2
+     },
+     {
+      "period": "2024-11",
+      "value_norm": 37.3
+     },
+     {
+      "period": "2024-12",
+      "value_norm": 33.4
+     },
+     {
+      "period": "2025-01",
+      "value_norm": 32.6
+     },
+     {
+      "period": "2025-02",
+      "value_norm": 49.8
+     },
+     {
+      "period": "2025-03",
+      "value_norm": 41.0
+     },
+     {
+      "period": "2025-04",
+      "value_norm": 40.6
+     },
+     {
+      "period": "2025-05",
+      "value_norm": 30.4
+     },
+     {
+      "period": "2025-06",
+      "value_norm": 26.3
+     },
+     {
+      "period": "2025-07",
+      "value_norm": 30.3
+     },
+     {
+      "period": "2025-08",
+      "value_norm": 29.6
+     },
+     {
+      "period": "2025-09",
+      "value_norm": 28.1
+     },
+     {
+      "period": "2025-10",
+      "value_norm": 34.7
+     },
+     {
+      "period": "2025-11",
+      "value_norm": 68.2
+     },
+     {
+      "period": "2025-12",
+      "value_norm": 68.7
+     },
+     {
+      "period": "2026-01",
+      "value_norm": 69.3
+     },
+     {
+      "period": "2026-02",
+      "value_norm": 67.0
+     },
+     {
+      "period": "2026-03",
+      "value_norm": 100.0
+     },
+     {
+      "period": "2026-04",
+      "value_norm": 85.8
+     },
+     {
+      "period": "2026-05",
+      "value_norm": 56.5
+     },
+     {
+      "period": "2026-06",
+      "value_norm": 43.5
+     },
+     {
+      "period": "2026-07",
+      "value_norm": 40.2
+     },
+     {
+      "period": "2026-08",
+      "value_norm": 49.7
+     },
+     {
+      "period": "2026-09",
+      "value_norm": 59.5
+     },
+     {
+      "period": "2026-10",
+      "value_norm": 58.8
+     },
+     {
+      "period": "2026-11",
+      "value_norm": 67.3
+     },
+     {
+      "period": "2026-12",
+      "value_norm": 54.7
+     }
+    ]
+   }
+  },
+  {
    "trend_id": "bbq_coreen",
    "trend_name": "BBQ coréen",
    "category": "Saveurs grillées",
@@ -1924,8 +2261,8 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 31,
-   "news_publishers_30d": 22,
+   "news_articles_30d": 28,
+   "news_publishers_30d": 18,
    "news_articles_365d": 55,
    "peak_period": "2026-02-01",
    "data_points": 61,
@@ -1936,11 +2273,11 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
-    "explication": "La tendance BBQ coréen a atteint son pic d'intérêt en 2026-02-001, ce qui signifie que l'engouement pour cette saveur est déjà au sommet. La croissance de l'intérêt reste positive, mais la tendance est en plateau, ce qui suggère qu'il est important d'activer rapidement pour profiter de la dernière vague de l'intérêt.",
-    "recommandation": "Utiliser l'arôme Arôme piment croustillant. Il est disponible rapidement et à un coût acceptable. Si l'engouement persiste, développer un arôme original pour rester compétitif.",
+    "explication": "La tendance du BBQ coréen a atteint son pic d'intérêt et la croissance s'est ralentie, indiquant que cette tendance est en phase de plateau. Cependant, l'intérêt persiste et pourrait se maintenir à ce niveau. Les sous-scores montrent une forte diffusion et une récurrence, ce qui suggère une stabilité de l'intérêt.",
+    "recommandation": "Utiliser l'arôme 'Arôme piment croustillant' car il est déjà au catalogue, disponible et à un coût raisonnable. Si une innovation est nécessaire, développer un arôme original pour le BBQ coréen, car les alternatives existantes sont déjà disponibles.",
     "modele": "qwen2.5:7b"
    },
    "aromes": {
@@ -2597,7 +2934,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance chili crisp est en phase émergente avec un pic d'intérêt déjà atteint, ce qui suggère qu'elle a déjà connu une forte croissance mais que cette croissance pourrait se stabiliser. Le score de durabilité est bas, ce qui pourrait indiquer une tendance à court terme.",
@@ -3166,339 +3503,6 @@
    }
   },
   {
-   "trend_id": "peptide_serum",
-   "trend_name": "peptide serum",
-   "category": "Beauté et actifs",
-   "score": 44,
-   "growth_5y": 1210,
-   "growth_12m": 11,
-   "evolution_score": 44,
-   "recurrence_score": 62,
-   "diffusion_score": 27,
-   "early_signal_score": null,
-   "stage": "plateau",
-   "confidence": "moyenne",
-   "sources": [
-    "google_trends",
-    "google_news"
-   ],
-   "n_sources": 2,
-   "news_articles_30d": 20,
-   "news_publishers_30d": 10,
-   "news_articles_365d": 53,
-   "peak_period": "2026-03-01",
-   "data_points": 61,
-   "wiki_articles": null,
-   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
-   "tiktok_comments": null,
-   "tiktok_authenticity": null,
-   "tiktok_moquerie_pct": null,
-   "tiktok_intention_pct": null,
-   "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
-   "score_version": "v2",
-   "ia": {
-    "explication": "La tendance du peptide serum a atteint son pic d'intérêt et la croissance est en décroissance, ce qui suggère qu'elle n'aura pas une longue durée. Les sous-scores sont faibles, indiquant une faible diffusion et une croissance en décroissance. La confiance des données est moyenne, ce qui ajoute une incertitude à l'interprétation.",
-    "recommandation": "Utilisez le Complexe peptides (actif beauté) de Givaudan. Il est disponible rapidement et présente un faible risque de récolte.",
-    "modele": "qwen2.5:7b"
-   },
-   "aromes": {
-    "trend_id": "peptide_serum",
-    "arome_principal": {
-     "arome_id": "peptides_actif",
-     "nom": "Complexe peptides (actif beauté)",
-     "famille": "actifs beauté",
-     "univers": "Beauté et actifs",
-     "tendances": [
-      "peptide_serum",
-      "pdrn"
-     ],
-     "au_catalogue": true,
-     "prix_kg_eur": 900.0,
-     "disponibilite": "moyenne",
-     "delai_mois": 1,
-     "origine_matiere": "Biotechnologie",
-     "saisonnalite": "toute l'année",
-     "risque_recolte": "faible",
-     "note": null,
-     "simule": true,
-     "score_faisabilite": 71
-    },
-    "aromes_lies": [
-     {
-      "arome_id": "peptides_actif",
-      "nom": "Complexe peptides (actif beauté)",
-      "famille": "actifs beauté",
-      "univers": "Beauté et actifs",
-      "tendances": [
-       "peptide_serum",
-       "pdrn"
-      ],
-      "au_catalogue": true,
-      "prix_kg_eur": 900.0,
-      "disponibilite": "moyenne",
-      "delai_mois": 1,
-      "origine_matiere": "Biotechnologie",
-      "saisonnalite": "toute l'année",
-      "risque_recolte": "faible",
-      "note": null,
-      "simule": true,
-      "score_faisabilite": 71
-     }
-    ],
-    "alternatives": [],
-    "matiere_sous_tension": false
-   },
-   "courbes": {
-    "google_trends": [
-     {
-      "period": "2021-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-02",
-      "value_norm": 3.2
-     },
-     {
-      "period": "2022-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-04",
-      "value_norm": 2.3
-     },
-     {
-      "period": "2022-05",
-      "value_norm": 2.1
-     },
-     {
-      "period": "2022-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-08",
-      "value_norm": 7.3
-     },
-     {
-      "period": "2022-09",
-      "value_norm": 4.4
-     },
-     {
-      "period": "2022-10",
-      "value_norm": 9.6
-     },
-     {
-      "period": "2022-11",
-      "value_norm": 10.0
-     },
-     {
-      "period": "2022-12",
-      "value_norm": 10.5
-     },
-     {
-      "period": "2023-01",
-      "value_norm": 12.9
-     },
-     {
-      "period": "2023-02",
-      "value_norm": 15.5
-     },
-     {
-      "period": "2023-03",
-      "value_norm": 12.3
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 14.5
-     },
-     {
-      "period": "2023-05",
-      "value_norm": 4.1
-     },
-     {
-      "period": "2023-06",
-      "value_norm": 9.4
-     },
-     {
-      "period": "2023-07",
-      "value_norm": 2.6
-     },
-     {
-      "period": "2023-08",
-      "value_norm": 14.1
-     },
-     {
-      "period": "2023-09",
-      "value_norm": 11.1
-     },
-     {
-      "period": "2023-10",
-      "value_norm": 11.5
-     },
-     {
-      "period": "2023-11",
-      "value_norm": 13.8
-     },
-     {
-      "period": "2023-12",
-      "value_norm": 20.4
-     },
-     {
-      "period": "2024-01",
-      "value_norm": 14.1
-     },
-     {
-      "period": "2024-02",
-      "value_norm": 20.8
-     },
-     {
-      "period": "2024-03",
-      "value_norm": 23.0
-     },
-     {
-      "period": "2024-04",
-      "value_norm": 20.8
-     },
-     {
-      "period": "2024-05",
-      "value_norm": 19.0
-     },
-     {
-      "period": "2024-06",
-      "value_norm": 13.8
-     },
-     {
-      "period": "2024-07",
-      "value_norm": 17.9
-     },
-     {
-      "period": "2024-08",
-      "value_norm": 20.5
-     },
-     {
-      "period": "2024-09",
-      "value_norm": 23.4
-     },
-     {
-      "period": "2024-10",
-      "value_norm": 29.3
-     },
-     {
-      "period": "2024-11",
-      "value_norm": 38.1
-     },
-     {
-      "period": "2024-12",
-      "value_norm": 34.4
-     },
-     {
-      "period": "2025-01",
-      "value_norm": 29.3
-     },
-     {
-      "period": "2025-02",
-      "value_norm": 49.5
-     },
-     {
-      "period": "2025-03",
-      "value_norm": 41.0
-     },
-     {
-      "period": "2025-04",
-      "value_norm": 37.5
-     },
-     {
-      "period": "2025-05",
-      "value_norm": 31.3
-     },
-     {
-      "period": "2025-06",
-      "value_norm": 26.9
-     },
-     {
-      "period": "2025-07",
-      "value_norm": 33.4
-     },
-     {
-      "period": "2025-08",
-      "value_norm": 26.5
-     },
-     {
-      "period": "2025-09",
-      "value_norm": 26.1
-     },
-     {
-      "period": "2025-10",
-      "value_norm": 34.0
-     },
-     {
-      "period": "2025-11",
-      "value_norm": 66.3
-     },
-     {
-      "period": "2025-12",
-      "value_norm": 65.6
-     },
-     {
-      "period": "2026-01",
-      "value_norm": 67.6
-     },
-     {
-      "period": "2026-02",
-      "value_norm": 64.7
-     },
-     {
-      "period": "2026-03",
-      "value_norm": 100.0
-     },
-     {
-      "period": "2026-04",
-      "value_norm": 78.2
-     },
-     {
-      "period": "2026-05",
-      "value_norm": 52.9
-     },
-     {
-      "period": "2026-06",
-      "value_norm": 40.1
-     },
-     {
-      "period": "2026-07",
-      "value_norm": 38.3
-     },
-     {
-      "period": "2026-08",
-      "value_norm": 46.6
-     },
-     {
-      "period": "2026-09",
-      "value_norm": 58.3
-     },
-     {
-      "period": "2026-10",
-      "value_norm": 53.6
-     },
-     {
-      "period": "2026-11",
-      "value_norm": 70.3
-     },
-     {
-      "period": "2026-12",
-      "value_norm": 60.9
-     }
-    ]
-   }
-  },
-  {
    "trend_id": "algues_nori",
    "trend_name": "algues nori",
    "category": "Produits de la mer",
@@ -3529,7 +3533,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance des algues nori est en croissance continue, avec un pic déjà atteint en 2024-02-01. Les sous-scores indiquent une forte récurrence et diffusion, ce qui suggère que cette tendance est probablement ici pour durer. Cependant, le score de durabilité est bas, ce qui pourrait être un facteur à surveiller.\n\nL'arôme algue nori de Givaudan est recommandé en raison de sa disponibilité et de son coût. Si la ligne 'matière sous tension' est présente, une alternative comme l'arôme umami marin (dashi) pourrait être envisagée pour sa meilleure faisabilité.",
@@ -4124,8 +4128,8 @@
    "trend_name": "matcha",
    "category": "Boissons et bien-être",
    "score": 41,
-   "growth_5y": 222,
-   "growth_12m": -28,
+   "growth_5y": 214,
+   "growth_12m": -29,
    "evolution_score": 19,
    "recurrence_score": 73,
    "diffusion_score": 40,
@@ -4138,8 +4142,8 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 68,
-   "news_publishers_30d": 51,
+   "news_articles_30d": 67,
+   "news_publishers_30d": 52,
    "news_articles_365d": 100,
    "peak_period": "2025-04-01",
    "data_points": 61,
@@ -4150,11 +4154,11 @@
    "tiktok_moquerie_pct": 13,
    "tiktok_intention_pct": 10,
    "tiktok_verdict": "accueil mitigé",
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
-    "explication": "La tendance du matcha est en déclin, avec un pic d'intérêt déjà atteint en 2025-04-01. L'intérêt a diminué de 28% sur 12 mois, ce qui suggère que la tendance est en phase de déclin. Les sources et médias montrent un pic d'intérêt passé, ce qui réduit la confiance des données à l'avenir.",
-    "recommandation": "Utilisez l'arôme thé matcha, mais envisagez de développer un arôme thé hojicha, qui a une faible faisabilité mais pourrait offrir un intérêt potentiel en tant qu'alternative.",
+    "explication": "La tendance du matcha est en déclin, avec un pic d'intérêt déjà atteint en 2025-04-01. L'intérêt a baissé de 29% sur 12 mois, ce qui suggère que cette tendance pourrait ne pas durer davantage. Cependant, l'intérêt reste élevé avec une croissance de 214% sur 5 ans, ce qui indique une certaine pérennité.",
+    "recommandation": "Utilisez l'arôme thé matcha, car il est déjà au catalogue et présente un bon équilibre entre coût et faisabilité. Si vous souhaitez diversifier, envisagez le développement de l'arôme thé hojicha, bien que sa faisabilité soit plus faible.",
     "modele": "qwen2.5:7b"
    },
    "aromes": {
@@ -4259,7 +4263,7 @@
       "risque_recolte": "faible",
       "note": "À développer : thé torréfié",
       "simule": true,
-      "score_faisabilite": 36
+      "score_faisabilite": 38
      }
     ],
     "matiere_sous_tension": false
@@ -4268,163 +4272,163 @@
     "google_trends": [
      {
       "period": "2021-12",
-      "value_norm": 19.8
+      "value_norm": 21.2
      },
      {
       "period": "2022-01",
-      "value_norm": 22.1
+      "value_norm": 22.6
      },
      {
       "period": "2022-02",
-      "value_norm": 26.8
+      "value_norm": 27.8
      },
      {
       "period": "2022-03",
-      "value_norm": 25.3
+      "value_norm": 25.9
      },
      {
       "period": "2022-04",
-      "value_norm": 24.0
+      "value_norm": 25.1
      },
      {
       "period": "2022-05",
-      "value_norm": 23.8
+      "value_norm": 24.1
      },
      {
       "period": "2022-06",
-      "value_norm": 23.2
+      "value_norm": 24.3
      },
      {
       "period": "2022-07",
-      "value_norm": 25.2
+      "value_norm": 26.0
      },
      {
       "period": "2022-08",
-      "value_norm": 28.6
+      "value_norm": 29.6
      },
      {
       "period": "2022-09",
-      "value_norm": 33.3
-     },
-     {
-      "period": "2022-10",
-      "value_norm": 36.0
-     },
-     {
-      "period": "2022-11",
-      "value_norm": 31.0
-     },
-     {
-      "period": "2022-12",
-      "value_norm": 32.0
-     },
-     {
-      "period": "2023-01",
-      "value_norm": 39.4
-     },
-     {
-      "period": "2023-02",
-      "value_norm": 42.2
-     },
-     {
-      "period": "2023-03",
-      "value_norm": 38.3
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 38.3
-     },
-     {
-      "period": "2023-05",
-      "value_norm": 37.8
-     },
-     {
-      "period": "2023-06",
       "value_norm": 34.1
      },
      {
+      "period": "2022-10",
+      "value_norm": 37.2
+     },
+     {
+      "period": "2022-11",
+      "value_norm": 31.7
+     },
+     {
+      "period": "2022-12",
+      "value_norm": 32.5
+     },
+     {
+      "period": "2023-01",
+      "value_norm": 40.6
+     },
+     {
+      "period": "2023-02",
+      "value_norm": 43.1
+     },
+     {
+      "period": "2023-03",
+      "value_norm": 38.9
+     },
+     {
+      "period": "2023-04",
+      "value_norm": 39.6
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 39.4
+     },
+     {
+      "period": "2023-06",
+      "value_norm": 34.9
+     },
+     {
       "period": "2023-07",
-      "value_norm": 35.6
+      "value_norm": 36.4
      },
      {
       "period": "2023-08",
-      "value_norm": 37.5
+      "value_norm": 38.6
      },
      {
       "period": "2023-09",
-      "value_norm": 35.9
+      "value_norm": 37.0
      },
      {
       "period": "2023-10",
-      "value_norm": 34.4
+      "value_norm": 35.3
      },
      {
       "period": "2023-11",
-      "value_norm": 46.6
+      "value_norm": 48.4
      },
      {
       "period": "2023-12",
-      "value_norm": 45.4
+      "value_norm": 47.0
      },
      {
       "period": "2024-01",
-      "value_norm": 41.4
+      "value_norm": 42.9
      },
      {
       "period": "2024-02",
-      "value_norm": 50.5
+      "value_norm": 52.1
      },
      {
       "period": "2024-03",
-      "value_norm": 45.4
+      "value_norm": 46.1
      },
      {
       "period": "2024-04",
-      "value_norm": 46.6
+      "value_norm": 48.1
      },
      {
       "period": "2024-05",
-      "value_norm": 43.0
+      "value_norm": 44.2
      },
      {
       "period": "2024-06",
-      "value_norm": 41.5
+      "value_norm": 43.4
      },
      {
       "period": "2024-07",
-      "value_norm": 47.4
+      "value_norm": 49.5
      },
      {
       "period": "2024-08",
-      "value_norm": 50.0
+      "value_norm": 52.1
      },
      {
       "period": "2024-09",
-      "value_norm": 51.0
+      "value_norm": 52.5
      },
      {
       "period": "2024-10",
-      "value_norm": 56.0
+      "value_norm": 57.7
      },
      {
       "period": "2024-11",
-      "value_norm": 58.9
+      "value_norm": 60.6
      },
      {
       "period": "2024-12",
-      "value_norm": 59.8
+      "value_norm": 62.4
      },
      {
       "period": "2025-01",
-      "value_norm": 70.1
+      "value_norm": 72.0
      },
      {
       "period": "2025-02",
-      "value_norm": 74.5
+      "value_norm": 76.7
      },
      {
       "period": "2025-03",
-      "value_norm": 92.7
+      "value_norm": 97.8
      },
      {
       "period": "2025-04",
@@ -4432,83 +4436,83 @@
      },
      {
       "period": "2025-05",
-      "value_norm": 90.4
+      "value_norm": 92.1
      },
      {
       "period": "2025-06",
-      "value_norm": 74.8
+      "value_norm": 77.2
      },
      {
       "period": "2025-07",
-      "value_norm": 76.6
+      "value_norm": 78.8
      },
      {
       "period": "2025-08",
-      "value_norm": 82.3
+      "value_norm": 84.9
      },
      {
       "period": "2025-09",
-      "value_norm": 77.6
+      "value_norm": 79.9
      },
      {
       "period": "2025-10",
-      "value_norm": 69.3
+      "value_norm": 71.2
      },
      {
       "period": "2025-11",
-      "value_norm": 79.0
+      "value_norm": 81.7
      },
      {
       "period": "2025-12",
-      "value_norm": 75.3
+      "value_norm": 77.2
      },
      {
       "period": "2026-01",
-      "value_norm": 65.4
+      "value_norm": 67.5
      },
      {
       "period": "2026-02",
-      "value_norm": 79.9
+      "value_norm": 82.3
      },
      {
       "period": "2026-03",
-      "value_norm": 72.9
+      "value_norm": 75.1
      },
      {
       "period": "2026-04",
-      "value_norm": 79.9
+      "value_norm": 82.5
      },
      {
       "period": "2026-05",
-      "value_norm": 80.8
+      "value_norm": 83.8
      },
      {
       "period": "2026-06",
-      "value_norm": 65.4
+      "value_norm": 66.7
      },
      {
       "period": "2026-07",
-      "value_norm": 74.2
+      "value_norm": 76.5
      },
      {
       "period": "2026-08",
-      "value_norm": 79.8
+      "value_norm": 82.1
      },
      {
       "period": "2026-09",
-      "value_norm": 83.6
+      "value_norm": 86.8
      },
      {
       "period": "2026-10",
-      "value_norm": 77.9
+      "value_norm": 79.1
      },
      {
       "period": "2026-11",
-      "value_norm": 69.4
+      "value_norm": 70.9
      },
      {
       "period": "2026-12",
-      "value_norm": 74.0
+      "value_norm": 75.1
      }
     ],
     "wikipedia": [
@@ -4756,299 +4760,6 @@
    }
   },
   {
-   "trend_id": "conserves_de_poisson",
-   "trend_name": "conserves de poisson",
-   "category": "Produits de la mer",
-   "score": 38,
-   "growth_5y": 389,
-   "growth_12m": 389,
-   "evolution_score": 52,
-   "recurrence_score": 16,
-   "diffusion_score": 41,
-   "early_signal_score": null,
-   "stage": "émergente",
-   "confidence": "moyenne",
-   "sources": [
-    "google_trends",
-    "google_news"
-   ],
-   "n_sources": 2,
-   "news_articles_30d": 5,
-   "news_publishers_30d": 4,
-   "news_articles_365d": 37,
-   "peak_period": "2026-07-01",
-   "data_points": 61,
-   "wiki_articles": null,
-   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
-   "tiktok_comments": null,
-   "tiktok_authenticity": null,
-   "tiktok_moquerie_pct": null,
-   "tiktok_intention_pct": null,
-   "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
-   "score_version": "v2",
-   "ia": {
-    "explication": "La tendance des conserves de poisson est en croissance continue, avec un pic d'intérêt déjà atteint en 2026. Cependant, la confiance des données est moyenne, ce qui remet en question la pérennité de cette tendance. Les sources et médias ne montrent pas une forte diffusion actuelle.",
-    "recommandation": "Il est recommandé de développer un arôme original pour cette tendance, car aucune correspondance n'a été trouvée dans le catalogue. Si la matière sous tension est présente, envisager un arôme de poisson mariné ou d'ail mariné pourrait être pertinent.",
-    "modele": "qwen2.5:7b"
-   },
-   "aromes": {
-    "trend_id": "conserves_de_poisson",
-    "arome_principal": null,
-    "aromes_lies": [],
-    "alternatives": [],
-    "matiere_sous_tension": false
-   },
-   "courbes": {
-    "google_trends": [
-     {
-      "period": "2021-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-04",
-      "value_norm": 69.0
-     },
-     {
-      "period": "2022-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-11",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-11",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-01",
-      "value_norm": 99.0
-     },
-     {
-      "period": "2024-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-11",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-07",
-      "value_norm": 91.0
-     },
-     {
-      "period": "2025-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-11",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-07",
-      "value_norm": 100.0
-     },
-     {
-      "period": "2026-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-11",
-      "value_norm": 6.4
-     },
-     {
-      "period": "2026-12",
-      "value_norm": 52.0
-     }
-    ]
-   }
-  },
-  {
    "trend_id": "vanille",
    "trend_name": "vanille",
    "category": "Parfumerie",
@@ -5067,8 +4778,8 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 47,
-   "news_publishers_30d": 24,
+   "news_articles_30d": 48,
+   "news_publishers_30d": 25,
    "news_articles_365d": 58,
    "peak_period": "2025-12-01",
    "data_points": 61,
@@ -5079,11 +4790,11 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
-    "explication": "La tendance de la vanille est en décroissance depuis 12 mois, mais reste stable sur le long terme. Le pic d'intérêt a été atteint en 2025, ce qui indique que la tendance est en phase de déclin. La diffusion médiatique reste importante, ce qui pourrait maintenir un intérêt certain.",
-    "recommandation": "Utiliser l'arôme vanille Bourbon de Givaudan, bien que la disponibilité soit faible et le risque de récolte élevé. En cas de problème de disponibilité, envisager l'alternative de vanilline naturelle (fermentation), qui est plus abordable et plus facilement disponible.",
+    "explication": "La tendance de la vanille est en plateau depuis 2025-12-01, avec une croissance limitée et une récurrence élevée. Cela suggère que l'intérêt pour la vanille a atteint son pic et qu'il est probable que la tendance se stabilise ou même déclinera. La diffusion dans les sources et médias est importante, ce qui pourrait maintenir une certaine demande.",
+    "recommandation": "Utilisez l'arôme vanille Bourbon de Givaudan, bien que la disponibilité soit faible et le risque de récolte élevé. Si la situation ne s'améliore pas, envisagez le développement d'un arôme de vanille alternative comme la vanilline naturelle.",
     "modele": "qwen2.5:7b"
    },
    "aromes": {
@@ -5666,6 +5377,935 @@
    }
   },
   {
+   "trend_id": "hojicha",
+   "trend_name": "hojicha",
+   "category": "Boissons et bien-être",
+   "score": 38,
+   "growth_5y": 571,
+   "growth_12m": 17,
+   "evolution_score": 34,
+   "recurrence_score": 48,
+   "diffusion_score": 33,
+   "early_signal_score": null,
+   "stage": "déclin",
+   "confidence": "élevée",
+   "sources": [
+    "google_trends",
+    "wikipedia",
+    "google_news"
+   ],
+   "n_sources": 3,
+   "news_articles_30d": 1,
+   "news_publishers_30d": 1,
+   "news_articles_365d": 21,
+   "peak_period": "2024-06-01",
+   "data_points": 61,
+   "wiki_articles": "fr:Hojicha;en:Hōjicha",
+   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
+   "tiktok_comments": null,
+   "tiktok_authenticity": null,
+   "tiktok_moquerie_pct": null,
+   "tiktok_intention_pct": null,
+   "tiktok_verdict": null,
+   "collected_at": "2026-12-12",
+   "score_version": "v2",
+   "ia": {
+    "explication": "La tendance hojicha a atteint son pic d'intérêt et la croissance s'est ralentie, ce qui suggère que cette tendance pourrait se décliner. Cependant, l'intérêt persiste et pourrait se maintenir à un niveau modéré. La disponibilité de l'arôme hojicha est moyenne, ce qui pourrait justifier son développement.",
+    "recommandation": "Il est recommandé de développer l'arôme thé hojicha. Si la disponibilité et la faisabilité le permettent, cela pourrait être une bonne stratégie pour répondre à la demande persistante. Si non, l'arôme thé vert pourrait être une alternative viable en raison de sa disponibilité élevée et de sa faible coûte d'utilisation.",
+    "modele": "qwen2.5:7b"
+   },
+   "aromes": {
+    "trend_id": "hojicha",
+    "arome_principal": {
+     "arome_id": "hojicha",
+     "nom": "Arôme thé hojicha",
+     "famille": "thés",
+     "univers": "Boissons et bien-être",
+     "tendances": [
+      "hojicha"
+     ],
+     "au_catalogue": false,
+     "prix_kg_eur": 150.0,
+     "disponibilite": "moyenne",
+     "delai_mois": 6,
+     "origine_matiere": "Japon",
+     "saisonnalite": "toute l'année",
+     "risque_recolte": "faible",
+     "note": "À développer : thé torréfié",
+     "simule": true,
+     "score_faisabilite": 38
+    },
+    "aromes_lies": [
+     {
+      "arome_id": "hojicha",
+      "nom": "Arôme thé hojicha",
+      "famille": "thés",
+      "univers": "Boissons et bien-être",
+      "tendances": [
+       "hojicha"
+      ],
+      "au_catalogue": false,
+      "prix_kg_eur": 150.0,
+      "disponibilite": "moyenne",
+      "delai_mois": 6,
+      "origine_matiere": "Japon",
+      "saisonnalite": "toute l'année",
+      "risque_recolte": "faible",
+      "note": "À développer : thé torréfié",
+      "simule": true,
+      "score_faisabilite": 38
+     },
+     {
+      "arome_id": "the_vert",
+      "nom": "Arôme thé vert",
+      "famille": "thés",
+      "univers": "Boissons et bien-être",
+      "tendances": [
+       "matcha",
+       "hojicha",
+       "kombucha"
+      ],
+      "au_catalogue": true,
+      "prix_kg_eur": 55.0,
+      "disponibilite": "élevée",
+      "delai_mois": 1,
+      "origine_matiere": "Chine / Japon",
+      "saisonnalite": "toute l'année",
+      "risque_recolte": "faible",
+      "note": null,
+      "simule": true,
+      "score_faisabilite": 88
+     }
+    ],
+    "alternatives": [
+     {
+      "arome_id": "the_vert",
+      "nom": "Arôme thé vert",
+      "famille": "thés",
+      "univers": "Boissons et bien-être",
+      "tendances": [
+       "matcha",
+       "hojicha",
+       "kombucha"
+      ],
+      "au_catalogue": true,
+      "prix_kg_eur": 55.0,
+      "disponibilite": "élevée",
+      "delai_mois": 1,
+      "origine_matiere": "Chine / Japon",
+      "saisonnalite": "toute l'année",
+      "risque_recolte": "faible",
+      "note": null,
+      "simule": true,
+      "score_faisabilite": 88
+     },
+     {
+      "arome_id": "matcha",
+      "nom": "Arôme thé matcha",
+      "famille": "thés",
+      "univers": "Boissons et bien-être",
+      "tendances": [
+       "matcha"
+      ],
+      "au_catalogue": true,
+      "prix_kg_eur": 180.0,
+      "disponibilite": "moyenne",
+      "delai_mois": 1,
+      "origine_matiere": "Japon (Uji)",
+      "saisonnalite": "mai-juin",
+      "risque_recolte": "moyen",
+      "note": null,
+      "simule": true,
+      "score_faisabilite": 68
+     }
+    ],
+    "matiere_sous_tension": false
+   },
+   "courbes": {
+    "google_trends": [
+     {
+      "period": "2021-12",
+      "value_norm": 3.9
+     },
+     {
+      "period": "2022-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-04",
+      "value_norm": 1.8
+     },
+     {
+      "period": "2022-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-10",
+      "value_norm": 1.9
+     },
+     {
+      "period": "2022-11",
+      "value_norm": 1.8
+     },
+     {
+      "period": "2022-12",
+      "value_norm": 2.4
+     },
+     {
+      "period": "2023-01",
+      "value_norm": 1.4
+     },
+     {
+      "period": "2023-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-03",
+      "value_norm": 1.8
+     },
+     {
+      "period": "2023-04",
+      "value_norm": 1.9
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 2.4
+     },
+     {
+      "period": "2023-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-07",
+      "value_norm": 1.9
+     },
+     {
+      "period": "2023-08",
+      "value_norm": 2.4
+     },
+     {
+      "period": "2023-09",
+      "value_norm": 1.8
+     },
+     {
+      "period": "2023-10",
+      "value_norm": 3.3
+     },
+     {
+      "period": "2023-11",
+      "value_norm": 7.1
+     },
+     {
+      "period": "2023-12",
+      "value_norm": 3.8
+     },
+     {
+      "period": "2024-01",
+      "value_norm": 5.9
+     },
+     {
+      "period": "2024-02",
+      "value_norm": 10.7
+     },
+     {
+      "period": "2024-03",
+      "value_norm": 6.2
+     },
+     {
+      "period": "2024-04",
+      "value_norm": 10.1
+     },
+     {
+      "period": "2024-05",
+      "value_norm": 27.3
+     },
+     {
+      "period": "2024-06",
+      "value_norm": 100.0
+     },
+     {
+      "period": "2024-07",
+      "value_norm": 13.0
+     },
+     {
+      "period": "2024-08",
+      "value_norm": 97.7
+     },
+     {
+      "period": "2024-09",
+      "value_norm": 33.6
+     },
+     {
+      "period": "2024-10",
+      "value_norm": 23.1
+     },
+     {
+      "period": "2024-11",
+      "value_norm": 24.3
+     },
+     {
+      "period": "2024-12",
+      "value_norm": 17.5
+     },
+     {
+      "period": "2025-01",
+      "value_norm": 18.4
+     },
+     {
+      "period": "2025-02",
+      "value_norm": 23.7
+     },
+     {
+      "period": "2025-03",
+      "value_norm": 20.9
+     },
+     {
+      "period": "2025-04",
+      "value_norm": 37.3
+     },
+     {
+      "period": "2025-05",
+      "value_norm": 19.0
+     },
+     {
+      "period": "2025-06",
+      "value_norm": 16.6
+     },
+     {
+      "period": "2025-07",
+      "value_norm": 23.7
+     },
+     {
+      "period": "2025-08",
+      "value_norm": 23.2
+     },
+     {
+      "period": "2025-09",
+      "value_norm": 22.5
+     },
+     {
+      "period": "2025-10",
+      "value_norm": 19.0
+     },
+     {
+      "period": "2025-11",
+      "value_norm": 20.9
+     },
+     {
+      "period": "2025-12",
+      "value_norm": 27.8
+     },
+     {
+      "period": "2026-01",
+      "value_norm": 25.5
+     },
+     {
+      "period": "2026-02",
+      "value_norm": 26.1
+     },
+     {
+      "period": "2026-03",
+      "value_norm": 25.1
+     },
+     {
+      "period": "2026-04",
+      "value_norm": 19.5
+     },
+     {
+      "period": "2026-05",
+      "value_norm": 28.0
+     },
+     {
+      "period": "2026-06",
+      "value_norm": 29.0
+     },
+     {
+      "period": "2026-07",
+      "value_norm": 27.8
+     },
+     {
+      "period": "2026-08",
+      "value_norm": 25.1
+     },
+     {
+      "period": "2026-09",
+      "value_norm": 23.7
+     },
+     {
+      "period": "2026-10",
+      "value_norm": 30.8
+     },
+     {
+      "period": "2026-11",
+      "value_norm": 30.3
+     },
+     {
+      "period": "2026-12",
+      "value_norm": 28.4
+     }
+    ],
+    "wikipedia": [
+     {
+      "period": "2021-12",
+      "value_norm": 27.6
+     },
+     {
+      "period": "2022-01",
+      "value_norm": 28.2
+     },
+     {
+      "period": "2022-02",
+      "value_norm": 26.6
+     },
+     {
+      "period": "2022-03",
+      "value_norm": 27.2
+     },
+     {
+      "period": "2022-04",
+      "value_norm": 27.1
+     },
+     {
+      "period": "2022-05",
+      "value_norm": 27.8
+     },
+     {
+      "period": "2022-06",
+      "value_norm": 25.2
+     },
+     {
+      "period": "2022-07",
+      "value_norm": 25.5
+     },
+     {
+      "period": "2022-08",
+      "value_norm": 28.1
+     },
+     {
+      "period": "2022-09",
+      "value_norm": 29.6
+     },
+     {
+      "period": "2022-10",
+      "value_norm": 30.5
+     },
+     {
+      "period": "2022-11",
+      "value_norm": 29.3
+     },
+     {
+      "period": "2022-12",
+      "value_norm": 32.0
+     },
+     {
+      "period": "2023-01",
+      "value_norm": 38.1
+     },
+     {
+      "period": "2023-02",
+      "value_norm": 33.6
+     },
+     {
+      "period": "2023-03",
+      "value_norm": 37.7
+     },
+     {
+      "period": "2023-04",
+      "value_norm": 35.6
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 43.0
+     },
+     {
+      "period": "2023-06",
+      "value_norm": 39.9
+     },
+     {
+      "period": "2023-07",
+      "value_norm": 42.6
+     },
+     {
+      "period": "2023-08",
+      "value_norm": 39.6
+     },
+     {
+      "period": "2023-09",
+      "value_norm": 40.2
+     },
+     {
+      "period": "2023-10",
+      "value_norm": 45.4
+     },
+     {
+      "period": "2023-11",
+      "value_norm": 48.7
+     },
+     {
+      "period": "2023-12",
+      "value_norm": 54.8
+     },
+     {
+      "period": "2024-01",
+      "value_norm": 60.4
+     },
+     {
+      "period": "2024-02",
+      "value_norm": 52.2
+     },
+     {
+      "period": "2024-03",
+      "value_norm": 56.6
+     },
+     {
+      "period": "2024-04",
+      "value_norm": 58.0
+     },
+     {
+      "period": "2024-05",
+      "value_norm": 60.5
+     },
+     {
+      "period": "2024-06",
+      "value_norm": 63.9
+     },
+     {
+      "period": "2024-07",
+      "value_norm": 47.9
+     },
+     {
+      "period": "2024-08",
+      "value_norm": 53.7
+     },
+     {
+      "period": "2024-09",
+      "value_norm": 53.2
+     },
+     {
+      "period": "2024-10",
+      "value_norm": 56.9
+     },
+     {
+      "period": "2024-11",
+      "value_norm": 58.6
+     },
+     {
+      "period": "2024-12",
+      "value_norm": 58.9
+     },
+     {
+      "period": "2025-01",
+      "value_norm": 65.1
+     },
+     {
+      "period": "2025-02",
+      "value_norm": 55.9
+     },
+     {
+      "period": "2025-03",
+      "value_norm": 100.0
+     },
+     {
+      "period": "2025-04",
+      "value_norm": 56.7
+     },
+     {
+      "period": "2025-05",
+      "value_norm": 53.7
+     },
+     {
+      "period": "2025-06",
+      "value_norm": 49.1
+     },
+     {
+      "period": "2025-07",
+      "value_norm": 48.9
+     },
+     {
+      "period": "2025-08",
+      "value_norm": 58.5
+     },
+     {
+      "period": "2025-09",
+      "value_norm": 53.7
+     },
+     {
+      "period": "2025-10",
+      "value_norm": 67.4
+     },
+     {
+      "period": "2025-11",
+      "value_norm": 57.7
+     },
+     {
+      "period": "2025-12",
+      "value_norm": 46.1
+     },
+     {
+      "period": "2026-01",
+      "value_norm": 52.1
+     },
+     {
+      "period": "2026-02",
+      "value_norm": 40.6
+     },
+     {
+      "period": "2026-03",
+      "value_norm": 53.5
+     },
+     {
+      "period": "2026-04",
+      "value_norm": 46.2
+     },
+     {
+      "period": "2026-05",
+      "value_norm": 57.7
+     },
+     {
+      "period": "2026-06",
+      "value_norm": 49.8
+     },
+     {
+      "period": "2026-07",
+      "value_norm": 47.0
+     },
+     {
+      "period": "2026-08",
+      "value_norm": 54.3
+     },
+     {
+      "period": "2026-09",
+      "value_norm": 60.3
+     },
+     {
+      "period": "2026-10",
+      "value_norm": 62.4
+     },
+     {
+      "period": "2026-11",
+      "value_norm": 57.8
+     }
+    ]
+   }
+  },
+  {
+   "trend_id": "conserves_de_poisson",
+   "trend_name": "conserves de poisson",
+   "category": "Produits de la mer",
+   "score": 37,
+   "growth_5y": 389,
+   "growth_12m": 389,
+   "evolution_score": 52,
+   "recurrence_score": 16,
+   "diffusion_score": 38,
+   "early_signal_score": null,
+   "stage": "émergente",
+   "confidence": "moyenne",
+   "sources": [
+    "google_trends",
+    "google_news"
+   ],
+   "n_sources": 2,
+   "news_articles_30d": 4,
+   "news_publishers_30d": 3,
+   "news_articles_365d": 33,
+   "peak_period": "2026-07-01",
+   "data_points": 61,
+   "wiki_articles": null,
+   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
+   "tiktok_comments": null,
+   "tiktok_authenticity": null,
+   "tiktok_moquerie_pct": null,
+   "tiktok_intention_pct": null,
+   "tiktok_verdict": null,
+   "collected_at": "2026-12-12",
+   "score_version": "v2",
+   "ia": {
+    "explication": "La tendance des conserves de poisson a atteint son pic d'intérêt en 2026, ce qui suggère que cette tendance a déjà été largement exploité. La croissance de l'intérêt reste élevée, mais la diffusion et la récurrence sont faibles, ce qui pourrait indiquer une saturation du marché. La confiance des données est moyenne, basée sur les sources Google Trends et Google News, ainsi que sur la presse.",
+    "recommandation": "Il est recommandé de développer un arôme original pour cette tendance, car aucune correspondance n'a été trouvée dans le catalogue. Si la ligne 'matière sous tension' est présente, envisager un arôme qui joue sur la fraîcheur et la saveur des poissons de haute mer.",
+    "modele": "qwen2.5:7b"
+   },
+   "aromes": {
+    "trend_id": "conserves_de_poisson",
+    "arome_principal": null,
+    "aromes_lies": [],
+    "alternatives": [],
+    "matiere_sous_tension": false
+   },
+   "courbes": {
+    "google_trends": [
+     {
+      "period": "2021-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-04",
+      "value_norm": 69.0
+     },
+     {
+      "period": "2022-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-11",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-04",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-11",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-01",
+      "value_norm": 99.0
+     },
+     {
+      "period": "2024-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-04",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-11",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-04",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-07",
+      "value_norm": 91.0
+     },
+     {
+      "period": "2025-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-11",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-04",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-07",
+      "value_norm": 100.0
+     },
+     {
+      "period": "2026-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-11",
+      "value_norm": 6.4
+     },
+     {
+      "period": "2026-12",
+      "value_norm": 52.0
+     }
+    ]
+   }
+  },
+  {
    "trend_id": "pistache",
    "trend_name": "pistache",
    "category": "Fruits et légumes",
@@ -5684,8 +6324,8 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 56,
-   "news_publishers_30d": 42,
+   "news_articles_30d": 54,
+   "news_publishers_30d": 41,
    "news_articles_365d": 100,
    "peak_period": "2025-03-01",
    "data_points": 61,
@@ -5696,11 +6336,11 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
-    "explication": "La tendance de l'intérêt pour la pistache a atteint son pic en 2025-03-01 et a depuis décliné, ce qui suggère que cette tendance est en déclin. La croissance de l'intérêt sur 5 ans est positive (43%), mais la récente baisse (-31% sur 12 mois) indique une perte d'intérêt. Les données sur la diffusion et la récurrence sont favorables, mais la durabilité est faible, ce qui pourrait limiter la longévité de cette tendance.",
-    "recommandation": "Utilisez l'arôme noisette torréfiée, qui est disponible et moins cher. Si vous souhaitez maintenir la pertinence de votre offre, envisagez de développer un arôme pistache original pour répondre à une éventuelle reprise de l'intérêt.",
+    "explication": "La tendance de l'arôme pistache a atteint son pic en 2025-03-01 et a connu une croissance modérée sur 5 ans, mais une baisse significative sur 12 mois. Le score de durabilité est bas, indiquant que cette tendance est en déclin. Les alternatives proposées sont plus abordables et plus faciles à obtenir en matière première.",
+    "recommandation": "Utiliser l'arôme noisette torréfiée. Il est au catalogue, a une disponibilité élevée et une faible matière sous tension.",
     "modele": "qwen2.5:7b"
    },
    "aromes": {
@@ -6361,7 +7001,7 @@
    "n_sources": 3,
    "news_articles_30d": 10,
    "news_publishers_30d": 10,
-   "news_articles_365d": 48,
+   "news_articles_365d": 47,
    "peak_period": "2026-11-01",
    "data_points": 61,
    "wiki_articles": "fr:Calambac;en:Agarwood",
@@ -6371,7 +7011,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance de l'oud est en décroissance depuis son pic d'intérêt en 2026, ce qui suggère que cette tendance pourrait ne pas durer davantage. Le score de durabilité bas et le risque de récolte élevé pour l'accord oud de Givaudan font craindre une pénurie future.",
@@ -7026,7 +7666,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance du sudachi a atteint son pic et est en déclin, ce qui suggère qu'il est préférable de ne pas investir trop de ressources dans ce produit. Cependant, l'arôme sudachi pourrait toujours être utilisé en petite quantité pour répondre à une demande ponctuelle.",
@@ -7668,9 +8308,9 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 43,
-   "news_publishers_30d": 28,
-   "news_articles_365d": 55,
+   "news_articles_30d": 45,
+   "news_publishers_30d": 30,
+   "news_articles_365d": 53,
    "peak_period": "2026-02-01",
    "data_points": 61,
    "wiki_articles": "fr:Miso;en:Miso",
@@ -7680,11 +8320,11 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
-    "explication": "La tendance miso a atteint son pic d'intérêt en 2026, et son score de durabilité est faible, indiquant une tendance de déclin. L'intérêt pour la miso a diminué de 20% sur un an, ce qui suggère que cette tendance pourrait ne pas durer. Les sources indiquent que l'intérêt pour la miso a déjà atteint son point culminant.",
-    "recommandation": "Utilisez l'arôme umami marin (dashi) car il est au catalogue, disponible et moins cher. Si la tendance continue de décliner, il faudra développer un arôme original pour la miso.",
+    "explication": "La tendance miso a atteint son pic d'intérêt en 2026-02-01 et a connu une croissance modérée sur 5 ans, mais une diminution sur 12 mois. Le score de durabilité est bas, indiquant que cette tendance pourrait ne pas durer. La diffusion est moyenne, avec une forte présence dans les médias et Google Trends.",
+    "recommandation": "Utiliser l'arôme umami marin (dashi) car il est disponible et à un coût plus bas. Si la demande persiste, développer un arôme nori pourrait être une alternative à considérer.",
     "modele": "qwen2.5:7b"
    },
    "aromes": {
@@ -8254,12 +8894,12 @@
    "trend_id": "parfum_solide",
    "trend_name": "parfum solide",
    "category": "Parfumerie",
-   "score": 33,
+   "score": 34,
    "growth_5y": 117,
    "growth_12m": 2,
    "evolution_score": 13,
    "recurrence_score": 57,
-   "diffusion_score": 35,
+   "diffusion_score": 40,
    "early_signal_score": null,
    "stage": "plateau",
    "confidence": "moyenne",
@@ -8268,8 +8908,8 @@
     "google_news"
    ],
    "n_sources": 2,
-   "news_articles_30d": 18,
-   "news_publishers_30d": 13,
+   "news_articles_30d": 20,
+   "news_publishers_30d": 15,
    "news_articles_365d": 59,
    "peak_period": "2026-12-01",
    "data_points": 61,
@@ -8280,11 +8920,11 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
-    "explication": "La tendance du parfum solide a atteint son pic d'intérêt et la croissance est en décroissance, ce qui suggère que cette tendance est probablement en phase de déclin. Les sous-scores sont bas, indiquant une faible durabilité et diffusion.",
-    "recommandation": "Utilisez l'Accord cèdre car il est disponible, de faible risque de récolte et moins coûteux. Si vous souhaitez maintenir la pertinence de votre offre, il serait recommandé de développer un arôme original pour cette tendance en déclin.",
+    "explication": "La tendance du parfum solide a atteint son pic d'intérêt en 2026 et a connu une croissance significative sur 5 ans, mais cette croissance s'est ralentie sur 12 mois. Avec un score de durabilité de 34/100, la tendance est en plateau et la confiance des données est moyenne, ce qui suggère que cette tendance pourrait ne pas durer davantage. L'arôme Accord cèdre de Givaudan est recommandé en raison de sa disponibilité élevée et de son coût plus abordable.",
+    "recommandation": "Utilisez l'arôme Accord cèdre de Givaudan. Il est disponible et offre un bon rapport qualité-prix.",
     "modele": "qwen2.5:7b"
    },
    "aromes": {
@@ -8607,12 +9247,12 @@
    "trend_id": "gochujang",
    "trend_name": "gochujang",
    "category": "Saveurs grillées",
-   "score": 32,
+   "score": 31,
    "growth_5y": 204,
    "growth_12m": -15,
    "evolution_score": 18,
    "recurrence_score": 72,
-   "diffusion_score": 11,
+   "diffusion_score": 8,
    "early_signal_score": null,
    "stage": "plateau",
    "confidence": "élevée",
@@ -8622,8 +9262,8 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 4,
-   "news_publishers_30d": 4,
+   "news_articles_30d": 3,
+   "news_publishers_30d": 3,
    "news_articles_365d": 26,
    "peak_period": "2026-02-01",
    "data_points": 61,
@@ -8634,11 +9274,11 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
-    "explication": "La tendance gochujang a atteint son pic d'intérêt et a connu une croissance significative sur 5 ans, mais a perdu de l'intérêt ces derniers mois. Cela suggère que la tendance est en phase de déclin. L'arôme Givaudan existe déjà et est disponible rapidement, ce qui pourrait être une option à considérer.",
-    "recommandation": "Utilisez l'arôme gochujang Givaudan. Il est disponible rapidement et à un coût acceptable. Si vous souhaitez une alternative, envisagez l'arôme piment croustillant, mais veillez à développer un arôme gochujang spécifique pour répondre à la demande potentielle.",
+    "explication": "La tendance gochujang a atteint son pic d'intérêt et a connu une croissance significative sur 5 ans, mais a récemment baissé. Cela suggère que la tendance est en phase de déclin. L'arôme Givaudan correspondant est disponible rapidement et à un coût élevé, ce qui pourrait être un facteur à considérer.",
+    "recommandation": "Utilisez l'arôme Givaudan gochujang. Si vous souhaitez une alternative, envisagez l'arôme piment croustillant, qui est moins coûteux et disponible immédiatement.",
     "modele": "qwen2.5:7b"
    },
    "aromes": {
@@ -9223,6 +9863,542 @@
    }
   },
   {
+   "trend_id": "ceramides",
+   "trend_name": "ceramides",
+   "category": "Beauté et actifs",
+   "score": 31,
+   "growth_5y": 288,
+   "growth_12m": -41,
+   "evolution_score": 22,
+   "recurrence_score": 35,
+   "diffusion_score": 37,
+   "early_signal_score": null,
+   "stage": "déclin",
+   "confidence": "élevée",
+   "sources": [
+    "google_trends",
+    "wikipedia",
+    "google_news"
+   ],
+   "n_sources": 3,
+   "news_articles_30d": 15,
+   "news_publishers_30d": 14,
+   "news_articles_365d": 49,
+   "peak_period": "2026-03-01",
+   "data_points": 61,
+   "wiki_articles": "fr:Céramide;en:Ceramide",
+   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
+   "tiktok_comments": null,
+   "tiktok_authenticity": null,
+   "tiktok_moquerie_pct": null,
+   "tiktok_intention_pct": null,
+   "tiktok_verdict": null,
+   "collected_at": "2026-12-12",
+   "score_version": "v2",
+   "ia": {
+    "explication": "La tendance des ceramides en beauté et actifs a atteint son pic en 2026-03-01 et a connu une croissance significative sur 5 ans, mais une baisse sur 12 mois. Le score de durabilité est bas, indiquant un déclin. Les sources sont fiables mais le pic a déjà été atteint.",
+    "recommandation": "Il n'y a pas d'arôme correspondant dans le catalogue. Il faudrait développer un arôme original pour répondre à cette tendance décroissante.",
+    "modele": "qwen2.5:7b"
+   },
+   "aromes": {
+    "trend_id": "ceramides",
+    "arome_principal": null,
+    "aromes_lies": [],
+    "alternatives": [],
+    "matiere_sous_tension": false
+   },
+   "courbes": {
+    "google_trends": [
+     {
+      "period": "2021-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-04",
+      "value_norm": 4.1
+     },
+     {
+      "period": "2022-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-07",
+      "value_norm": 3.1
+     },
+     {
+      "period": "2022-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-11",
+      "value_norm": 3.2
+     },
+     {
+      "period": "2022-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-02",
+      "value_norm": 8.0
+     },
+     {
+      "period": "2023-03",
+      "value_norm": 3.8
+     },
+     {
+      "period": "2023-04",
+      "value_norm": 3.1
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-08",
+      "value_norm": 3.5
+     },
+     {
+      "period": "2023-09",
+      "value_norm": 4.1
+     },
+     {
+      "period": "2023-10",
+      "value_norm": 2.8
+     },
+     {
+      "period": "2023-11",
+      "value_norm": 3.5
+     },
+     {
+      "period": "2023-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-01",
+      "value_norm": 3.5
+     },
+     {
+      "period": "2024-02",
+      "value_norm": 7.3
+     },
+     {
+      "period": "2024-03",
+      "value_norm": 6.4
+     },
+     {
+      "period": "2024-04",
+      "value_norm": 4.1
+     },
+     {
+      "period": "2024-05",
+      "value_norm": 7.3
+     },
+     {
+      "period": "2024-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-07",
+      "value_norm": 4.1
+     },
+     {
+      "period": "2024-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-11",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-12",
+      "value_norm": 7.6
+     },
+     {
+      "period": "2025-01",
+      "value_norm": 4.5
+     },
+     {
+      "period": "2025-02",
+      "value_norm": 4.8
+     },
+     {
+      "period": "2025-03",
+      "value_norm": 3.8
+     },
+     {
+      "period": "2025-04",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-06",
+      "value_norm": 3.8
+     },
+     {
+      "period": "2025-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-09",
+      "value_norm": 4.1
+     },
+     {
+      "period": "2025-10",
+      "value_norm": 7.3
+     },
+     {
+      "period": "2025-11",
+      "value_norm": 60.1
+     },
+     {
+      "period": "2025-12",
+      "value_norm": 41.7
+     },
+     {
+      "period": "2026-01",
+      "value_norm": 46.1
+     },
+     {
+      "period": "2026-02",
+      "value_norm": 56.9
+     },
+     {
+      "period": "2026-03",
+      "value_norm": 100.0
+     },
+     {
+      "period": "2026-04",
+      "value_norm": 45.8
+     },
+     {
+      "period": "2026-05",
+      "value_norm": 35.4
+     },
+     {
+      "period": "2026-06",
+      "value_norm": 27.7
+     },
+     {
+      "period": "2026-07",
+      "value_norm": 18.1
+     },
+     {
+      "period": "2026-08",
+      "value_norm": 3.6
+     },
+     {
+      "period": "2026-09",
+      "value_norm": 12.4
+     },
+     {
+      "period": "2026-10",
+      "value_norm": 17.5
+     },
+     {
+      "period": "2026-11",
+      "value_norm": 11.7
+     },
+     {
+      "period": "2026-12",
+      "value_norm": 14.0
+     }
+    ],
+    "wikipedia": [
+     {
+      "period": "2021-12",
+      "value_norm": 77.4
+     },
+     {
+      "period": "2022-01",
+      "value_norm": 83.1
+     },
+     {
+      "period": "2022-02",
+      "value_norm": 75.9
+     },
+     {
+      "period": "2022-03",
+      "value_norm": 82.5
+     },
+     {
+      "period": "2022-04",
+      "value_norm": 73.5
+     },
+     {
+      "period": "2022-05",
+      "value_norm": 71.9
+     },
+     {
+      "period": "2022-06",
+      "value_norm": 68.7
+     },
+     {
+      "period": "2022-07",
+      "value_norm": 68.9
+     },
+     {
+      "period": "2022-08",
+      "value_norm": 70.6
+     },
+     {
+      "period": "2022-09",
+      "value_norm": 73.4
+     },
+     {
+      "period": "2022-10",
+      "value_norm": 85.1
+     },
+     {
+      "period": "2022-11",
+      "value_norm": 99.9
+     },
+     {
+      "period": "2022-12",
+      "value_norm": 96.1
+     },
+     {
+      "period": "2023-01",
+      "value_norm": 99.5
+     },
+     {
+      "period": "2023-02",
+      "value_norm": 89.6
+     },
+     {
+      "period": "2023-03",
+      "value_norm": 100.0
+     },
+     {
+      "period": "2023-04",
+      "value_norm": 81.1
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 81.9
+     },
+     {
+      "period": "2023-06",
+      "value_norm": 79.6
+     },
+     {
+      "period": "2023-07",
+      "value_norm": 74.7
+     },
+     {
+      "period": "2023-08",
+      "value_norm": 72.6
+     },
+     {
+      "period": "2023-09",
+      "value_norm": 71.1
+     },
+     {
+      "period": "2023-10",
+      "value_norm": 84.6
+     },
+     {
+      "period": "2023-11",
+      "value_norm": 99.3
+     },
+     {
+      "period": "2023-12",
+      "value_norm": 85.6
+     },
+     {
+      "period": "2024-01",
+      "value_norm": 97.5
+     },
+     {
+      "period": "2024-02",
+      "value_norm": 95.6
+     },
+     {
+      "period": "2024-03",
+      "value_norm": 99.4
+     },
+     {
+      "period": "2024-04",
+      "value_norm": 84.6
+     },
+     {
+      "period": "2024-05",
+      "value_norm": 77.2
+     },
+     {
+      "period": "2024-06",
+      "value_norm": 65.9
+     },
+     {
+      "period": "2024-07",
+      "value_norm": 64.1
+     },
+     {
+      "period": "2024-08",
+      "value_norm": 57.6
+     },
+     {
+      "period": "2024-09",
+      "value_norm": 57.0
+     },
+     {
+      "period": "2024-10",
+      "value_norm": 69.0
+     },
+     {
+      "period": "2024-11",
+      "value_norm": 63.4
+     },
+     {
+      "period": "2024-12",
+      "value_norm": 59.3
+     },
+     {
+      "period": "2025-01",
+      "value_norm": 64.5
+     },
+     {
+      "period": "2025-02",
+      "value_norm": 57.8
+     },
+     {
+      "period": "2025-03",
+      "value_norm": 58.2
+     },
+     {
+      "period": "2025-04",
+      "value_norm": 54.2
+     },
+     {
+      "period": "2025-05",
+      "value_norm": 44.7
+     },
+     {
+      "period": "2025-06",
+      "value_norm": 39.8
+     },
+     {
+      "period": "2025-07",
+      "value_norm": 44.4
+     },
+     {
+      "period": "2025-08",
+      "value_norm": 39.2
+     },
+     {
+      "period": "2025-09",
+      "value_norm": 42.5
+     },
+     {
+      "period": "2025-10",
+      "value_norm": 43.7
+     },
+     {
+      "period": "2025-11",
+      "value_norm": 50.9
+     },
+     {
+      "period": "2025-12",
+      "value_norm": 47.6
+     },
+     {
+      "period": "2026-01",
+      "value_norm": 49.6
+     },
+     {
+      "period": "2026-02",
+      "value_norm": 43.9
+     },
+     {
+      "period": "2026-03",
+      "value_norm": 41.2
+     },
+     {
+      "period": "2026-04",
+      "value_norm": 40.0
+     },
+     {
+      "period": "2026-05",
+      "value_norm": 38.0
+     },
+     {
+      "period": "2026-06",
+      "value_norm": 33.1
+     },
+     {
+      "period": "2026-07",
+      "value_norm": 29.3
+     },
+     {
+      "period": "2026-08",
+      "value_norm": 30.9
+     },
+     {
+      "period": "2026-09",
+      "value_norm": 40.2
+     },
+     {
+      "period": "2026-10",
+      "value_norm": 34.3
+     },
+     {
+      "period": "2026-11",
+      "value_norm": 33.1
+     }
+    ]
+   }
+  },
+  {
    "trend_id": "furikake",
    "trend_name": "furikake",
    "category": "Ingrédients de cuisine",
@@ -9243,7 +10419,7 @@
    "n_sources": 3,
    "news_articles_30d": 4,
    "news_publishers_30d": 2,
-   "news_articles_365d": 9,
+   "news_articles_365d": 10,
    "peak_period": "2025-03-01",
    "data_points": 61,
    "wiki_articles": "en:Furikake",
@@ -9253,7 +10429,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance du furikake est en déclin, avec une croissance passée élevée mais une baisse récente. Le pic d'intérêt a été atteint en 2025-03-01, ce qui suggère que la tendance est en phase de déclin. Les sources de données sont fiables, ce qui confirme la tendance à la baisse.",
@@ -9881,542 +11057,6 @@
    }
   },
   {
-   "trend_id": "ceramides",
-   "trend_name": "ceramides",
-   "category": "Beauté et actifs",
-   "score": 29,
-   "growth_5y": 224,
-   "growth_12m": -46,
-   "evolution_score": 19,
-   "recurrence_score": 35,
-   "diffusion_score": 35,
-   "early_signal_score": null,
-   "stage": "déclin",
-   "confidence": "élevée",
-   "sources": [
-    "google_trends",
-    "wikipedia",
-    "google_news"
-   ],
-   "n_sources": 3,
-   "news_articles_30d": 14,
-   "news_publishers_30d": 13,
-   "news_articles_365d": 49,
-   "peak_period": "2026-03-01",
-   "data_points": 61,
-   "wiki_articles": "fr:Céramide;en:Ceramide",
-   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
-   "tiktok_comments": null,
-   "tiktok_authenticity": null,
-   "tiktok_moquerie_pct": null,
-   "tiktok_intention_pct": null,
-   "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
-   "score_version": "v2",
-   "ia": {
-    "explication": "La tendance des ceramides en beauté et actifs est en déclin, avec une croissance historique importante mais une baisse récente. Le pic d'intérêt a été atteint en 2026-03-01, ce qui suggère que cette tendance a probablement atteint son apogée et pourrait se stabiliser ou diminuer.",
-    "recommandation": "Il n'y a pas d'arôme correspondant dans le catalogue, donc il faudrait développer un arôme original pour cette tendance en déclin. Éviter d'utiliser des alternatives car la ligne 'matière sous tension' n'est pas mentionnée.",
-    "modele": "qwen2.5:7b"
-   },
-   "aromes": {
-    "trend_id": "ceramides",
-    "arome_principal": null,
-    "aromes_lies": [],
-    "alternatives": [],
-    "matiere_sous_tension": false
-   },
-   "courbes": {
-    "google_trends": [
-     {
-      "period": "2021-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-09",
-      "value_norm": 3.2
-     },
-     {
-      "period": "2022-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-11",
-      "value_norm": 3.5
-     },
-     {
-      "period": "2022-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-01",
-      "value_norm": 3.1
-     },
-     {
-      "period": "2023-02",
-      "value_norm": 8.4
-     },
-     {
-      "period": "2023-03",
-      "value_norm": 7.4
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-10",
-      "value_norm": 2.8
-     },
-     {
-      "period": "2023-11",
-      "value_norm": 7.0
-     },
-     {
-      "period": "2023-12",
-      "value_norm": 3.4
-     },
-     {
-      "period": "2024-01",
-      "value_norm": 4.2
-     },
-     {
-      "period": "2024-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-03",
-      "value_norm": 3.1
-     },
-     {
-      "period": "2024-04",
-      "value_norm": 9.5
-     },
-     {
-      "period": "2024-05",
-      "value_norm": 3.9
-     },
-     {
-      "period": "2024-06",
-      "value_norm": 2.8
-     },
-     {
-      "period": "2024-07",
-      "value_norm": 3.9
-     },
-     {
-      "period": "2024-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-11",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-12",
-      "value_norm": 5.3
-     },
-     {
-      "period": "2025-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-02",
-      "value_norm": 9.1
-     },
-     {
-      "period": "2025-03",
-      "value_norm": 3.4
-     },
-     {
-      "period": "2025-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-05",
-      "value_norm": 4.6
-     },
-     {
-      "period": "2025-06",
-      "value_norm": 3.7
-     },
-     {
-      "period": "2025-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-10",
-      "value_norm": 6.7
-     },
-     {
-      "period": "2025-11",
-      "value_norm": 61.0
-     },
-     {
-      "period": "2025-12",
-      "value_norm": 44.9
-     },
-     {
-      "period": "2026-01",
-      "value_norm": 47.1
-     },
-     {
-      "period": "2026-02",
-      "value_norm": 57.6
-     },
-     {
-      "period": "2026-03",
-      "value_norm": 100.0
-     },
-     {
-      "period": "2026-04",
-      "value_norm": 44.6
-     },
-     {
-      "period": "2026-05",
-      "value_norm": 36.8
-     },
-     {
-      "period": "2026-06",
-      "value_norm": 23.9
-     },
-     {
-      "period": "2026-07",
-      "value_norm": 22.1
-     },
-     {
-      "period": "2026-08",
-      "value_norm": 8.4
-     },
-     {
-      "period": "2026-09",
-      "value_norm": 18.3
-     },
-     {
-      "period": "2026-10",
-      "value_norm": 11.9
-     },
-     {
-      "period": "2026-11",
-      "value_norm": 11.8
-     },
-     {
-      "period": "2026-12",
-      "value_norm": 9.8
-     }
-    ],
-    "wikipedia": [
-     {
-      "period": "2021-12",
-      "value_norm": 77.4
-     },
-     {
-      "period": "2022-01",
-      "value_norm": 83.1
-     },
-     {
-      "period": "2022-02",
-      "value_norm": 75.9
-     },
-     {
-      "period": "2022-03",
-      "value_norm": 82.5
-     },
-     {
-      "period": "2022-04",
-      "value_norm": 73.5
-     },
-     {
-      "period": "2022-05",
-      "value_norm": 71.9
-     },
-     {
-      "period": "2022-06",
-      "value_norm": 68.7
-     },
-     {
-      "period": "2022-07",
-      "value_norm": 68.9
-     },
-     {
-      "period": "2022-08",
-      "value_norm": 70.6
-     },
-     {
-      "period": "2022-09",
-      "value_norm": 73.4
-     },
-     {
-      "period": "2022-10",
-      "value_norm": 85.1
-     },
-     {
-      "period": "2022-11",
-      "value_norm": 99.9
-     },
-     {
-      "period": "2022-12",
-      "value_norm": 96.1
-     },
-     {
-      "period": "2023-01",
-      "value_norm": 99.5
-     },
-     {
-      "period": "2023-02",
-      "value_norm": 89.6
-     },
-     {
-      "period": "2023-03",
-      "value_norm": 100.0
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 81.1
-     },
-     {
-      "period": "2023-05",
-      "value_norm": 81.9
-     },
-     {
-      "period": "2023-06",
-      "value_norm": 79.6
-     },
-     {
-      "period": "2023-07",
-      "value_norm": 74.7
-     },
-     {
-      "period": "2023-08",
-      "value_norm": 72.6
-     },
-     {
-      "period": "2023-09",
-      "value_norm": 71.1
-     },
-     {
-      "period": "2023-10",
-      "value_norm": 84.6
-     },
-     {
-      "period": "2023-11",
-      "value_norm": 99.3
-     },
-     {
-      "period": "2023-12",
-      "value_norm": 85.6
-     },
-     {
-      "period": "2024-01",
-      "value_norm": 97.5
-     },
-     {
-      "period": "2024-02",
-      "value_norm": 95.6
-     },
-     {
-      "period": "2024-03",
-      "value_norm": 99.4
-     },
-     {
-      "period": "2024-04",
-      "value_norm": 84.6
-     },
-     {
-      "period": "2024-05",
-      "value_norm": 77.2
-     },
-     {
-      "period": "2024-06",
-      "value_norm": 65.9
-     },
-     {
-      "period": "2024-07",
-      "value_norm": 64.1
-     },
-     {
-      "period": "2024-08",
-      "value_norm": 57.6
-     },
-     {
-      "period": "2024-09",
-      "value_norm": 57.0
-     },
-     {
-      "period": "2024-10",
-      "value_norm": 69.0
-     },
-     {
-      "period": "2024-11",
-      "value_norm": 63.4
-     },
-     {
-      "period": "2024-12",
-      "value_norm": 59.3
-     },
-     {
-      "period": "2025-01",
-      "value_norm": 64.5
-     },
-     {
-      "period": "2025-02",
-      "value_norm": 57.8
-     },
-     {
-      "period": "2025-03",
-      "value_norm": 58.2
-     },
-     {
-      "period": "2025-04",
-      "value_norm": 54.2
-     },
-     {
-      "period": "2025-05",
-      "value_norm": 44.7
-     },
-     {
-      "period": "2025-06",
-      "value_norm": 39.8
-     },
-     {
-      "period": "2025-07",
-      "value_norm": 44.4
-     },
-     {
-      "period": "2025-08",
-      "value_norm": 39.2
-     },
-     {
-      "period": "2025-09",
-      "value_norm": 42.5
-     },
-     {
-      "period": "2025-10",
-      "value_norm": 43.7
-     },
-     {
-      "period": "2025-11",
-      "value_norm": 50.9
-     },
-     {
-      "period": "2025-12",
-      "value_norm": 47.6
-     },
-     {
-      "period": "2026-01",
-      "value_norm": 49.6
-     },
-     {
-      "period": "2026-02",
-      "value_norm": 43.9
-     },
-     {
-      "period": "2026-03",
-      "value_norm": 41.2
-     },
-     {
-      "period": "2026-04",
-      "value_norm": 40.0
-     },
-     {
-      "period": "2026-05",
-      "value_norm": 38.0
-     },
-     {
-      "period": "2026-06",
-      "value_norm": 33.1
-     },
-     {
-      "period": "2026-07",
-      "value_norm": 29.3
-     },
-     {
-      "period": "2026-08",
-      "value_norm": 30.9
-     },
-     {
-      "period": "2026-09",
-      "value_norm": 40.2
-     },
-     {
-      "period": "2026-10",
-      "value_norm": 34.3
-     },
-     {
-      "period": "2026-11",
-      "value_norm": 33.1
-     }
-    ]
-   }
-  },
-  {
    "trend_id": "sauce_de_poisson",
    "trend_name": "sauce de poisson",
    "category": "Produits de la mer",
@@ -10435,8 +11075,8 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 57,
-   "news_publishers_30d": 30,
+   "news_articles_30d": 59,
+   "news_publishers_30d": 28,
    "news_articles_365d": 74,
    "peak_period": "2022-12-01",
    "data_points": 61,
@@ -10447,11 +11087,11 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
-    "explication": "La tendance de la sauce de poisson a atteint son pic et est en déclin, avec une croissance négative sur les cinq dernières années et les douze derniers mois. Cette tendance est probablement en phase de récession, ce qui suggère qu'elle ne va pas durer davantage.",
-    "recommandation": "Utiliser l'arôme umami marin (dashi) de Givaudan. Il est disponible rapidement et à un coût plus bas par rapport à l'alternative proposée.",
+    "explication": "La tendance de la sauce de poisson a atteint son pic et est en déclin depuis 2022. Cette tendance va probablement se poursuivre en raison de la saturation du marché et de l'attrait des consommateurs vers de nouvelles innovations culinaires.",
+    "recommandation": "Utilisez l'arôme umami marin (dashi) de Givaudan. Il est disponible rapidement et à un coût compétitif. Évitez l'arôme algue nori, qui est plus cher et moins disponible.",
     "modele": "qwen2.5:7b"
    },
    "aromes": {
@@ -11018,642 +11658,6 @@
    }
   },
   {
-   "trend_id": "hojicha",
-   "trend_name": "hojicha",
-   "category": "Boissons et bien-être",
-   "score": 28,
-   "growth_5y": 537,
-   "growth_12m": 7,
-   "evolution_score": 31,
-   "recurrence_score": 47,
-   "diffusion_score": 3,
-   "early_signal_score": null,
-   "stage": "déclin",
-   "confidence": "élevée",
-   "sources": [
-    "google_trends",
-    "wikipedia",
-    "google_news"
-   ],
-   "n_sources": 3,
-   "news_articles_30d": 1,
-   "news_publishers_30d": 1,
-   "news_articles_365d": 20,
-   "peak_period": "2024-06-01",
-   "data_points": 61,
-   "wiki_articles": "fr:Hojicha;en:Hōjicha",
-   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
-   "tiktok_comments": null,
-   "tiktok_authenticity": null,
-   "tiktok_moquerie_pct": null,
-   "tiktok_intention_pct": null,
-   "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
-   "score_version": "v2",
-   "ia": {
-    "explication": "La tendance hojicha a atteint son pic d'intérêt en 2024-06-01 et a connu une croissance significative sur 5 ans, mais elle est en déclin. La confiance des données est élevée, basée sur les sources fournis. Cela suggère que l'intérêt pour hojicha pourrait diminuer dans les prochaines années.",
-    "recommandation": "Il est recommandé de développer l'arôme thé hojicha. Avec un score de durabilité bas, il serait prudent de ne pas utiliser une alternative pour l'instant.",
-    "modele": "qwen2.5:7b"
-   },
-   "aromes": {
-    "trend_id": "hojicha",
-    "arome_principal": {
-     "arome_id": "hojicha",
-     "nom": "Arôme thé hojicha",
-     "famille": "thés",
-     "univers": "Boissons et bien-être",
-     "tendances": [
-      "hojicha"
-     ],
-     "au_catalogue": false,
-     "prix_kg_eur": 150.0,
-     "disponibilite": "moyenne",
-     "delai_mois": 6,
-     "origine_matiere": "Japon",
-     "saisonnalite": "toute l'année",
-     "risque_recolte": "faible",
-     "note": "À développer : thé torréfié",
-     "simule": true,
-     "score_faisabilite": 36
-    },
-    "aromes_lies": [
-     {
-      "arome_id": "hojicha",
-      "nom": "Arôme thé hojicha",
-      "famille": "thés",
-      "univers": "Boissons et bien-être",
-      "tendances": [
-       "hojicha"
-      ],
-      "au_catalogue": false,
-      "prix_kg_eur": 150.0,
-      "disponibilite": "moyenne",
-      "delai_mois": 6,
-      "origine_matiere": "Japon",
-      "saisonnalite": "toute l'année",
-      "risque_recolte": "faible",
-      "note": "À développer : thé torréfié",
-      "simule": true,
-      "score_faisabilite": 36
-     },
-     {
-      "arome_id": "the_vert",
-      "nom": "Arôme thé vert",
-      "famille": "thés",
-      "univers": "Boissons et bien-être",
-      "tendances": [
-       "matcha",
-       "hojicha",
-       "kombucha"
-      ],
-      "au_catalogue": true,
-      "prix_kg_eur": 55.0,
-      "disponibilite": "élevée",
-      "delai_mois": 1,
-      "origine_matiere": "Chine / Japon",
-      "saisonnalite": "toute l'année",
-      "risque_recolte": "faible",
-      "note": null,
-      "simule": true,
-      "score_faisabilite": 88
-     }
-    ],
-    "alternatives": [
-     {
-      "arome_id": "the_vert",
-      "nom": "Arôme thé vert",
-      "famille": "thés",
-      "univers": "Boissons et bien-être",
-      "tendances": [
-       "matcha",
-       "hojicha",
-       "kombucha"
-      ],
-      "au_catalogue": true,
-      "prix_kg_eur": 55.0,
-      "disponibilite": "élevée",
-      "delai_mois": 1,
-      "origine_matiere": "Chine / Japon",
-      "saisonnalite": "toute l'année",
-      "risque_recolte": "faible",
-      "note": null,
-      "simule": true,
-      "score_faisabilite": 88
-     },
-     {
-      "arome_id": "matcha",
-      "nom": "Arôme thé matcha",
-      "famille": "thés",
-      "univers": "Boissons et bien-être",
-      "tendances": [
-       "matcha"
-      ],
-      "au_catalogue": true,
-      "prix_kg_eur": 180.0,
-      "disponibilite": "moyenne",
-      "delai_mois": 1,
-      "origine_matiere": "Japon (Uji)",
-      "saisonnalite": "mai-juin",
-      "risque_recolte": "moyen",
-      "note": null,
-      "simule": true,
-      "score_faisabilite": 68
-     }
-    ],
-    "matiere_sous_tension": false
-   },
-   "courbes": {
-    "google_trends": [
-     {
-      "period": "2021-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-01",
-      "value_norm": 2.4
-     },
-     {
-      "period": "2022-02",
-      "value_norm": 4.9
-     },
-     {
-      "period": "2022-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-11",
-      "value_norm": 1.8
-     },
-     {
-      "period": "2022-12",
-      "value_norm": 1.8
-     },
-     {
-      "period": "2023-01",
-      "value_norm": 3.9
-     },
-     {
-      "period": "2023-02",
-      "value_norm": 4.9
-     },
-     {
-      "period": "2023-03",
-      "value_norm": 1.8
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 1.5
-     },
-     {
-      "period": "2023-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-08",
-      "value_norm": 2.4
-     },
-     {
-      "period": "2023-09",
-      "value_norm": 6.7
-     },
-     {
-      "period": "2023-10",
-      "value_norm": 3.4
-     },
-     {
-      "period": "2023-11",
-      "value_norm": 7.9
-     },
-     {
-      "period": "2023-12",
-      "value_norm": 3.9
-     },
-     {
-      "period": "2024-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-02",
-      "value_norm": 4.9
-     },
-     {
-      "period": "2024-03",
-      "value_norm": 2.4
-     },
-     {
-      "period": "2024-04",
-      "value_norm": 13.4
-     },
-     {
-      "period": "2024-05",
-      "value_norm": 30.5
-     },
-     {
-      "period": "2024-06",
-      "value_norm": 100.0
-     },
-     {
-      "period": "2024-07",
-      "value_norm": 14.6
-     },
-     {
-      "period": "2024-08",
-      "value_norm": 99.4
-     },
-     {
-      "period": "2024-09",
-      "value_norm": 37.1
-     },
-     {
-      "period": "2024-10",
-      "value_norm": 23.8
-     },
-     {
-      "period": "2024-11",
-      "value_norm": 25.0
-     },
-     {
-      "period": "2024-12",
-      "value_norm": 20.0
-     },
-     {
-      "period": "2025-01",
-      "value_norm": 17.7
-     },
-     {
-      "period": "2025-02",
-      "value_norm": 24.4
-     },
-     {
-      "period": "2025-03",
-      "value_norm": 20.5
-     },
-     {
-      "period": "2025-04",
-      "value_norm": 35.4
-     },
-     {
-      "period": "2025-05",
-      "value_norm": 19.5
-     },
-     {
-      "period": "2025-06",
-      "value_norm": 16.6
-     },
-     {
-      "period": "2025-07",
-      "value_norm": 20.7
-     },
-     {
-      "period": "2025-08",
-      "value_norm": 24.4
-     },
-     {
-      "period": "2025-09",
-      "value_norm": 23.8
-     },
-     {
-      "period": "2025-10",
-      "value_norm": 26.8
-     },
-     {
-      "period": "2025-11",
-      "value_norm": 21.0
-     },
-     {
-      "period": "2025-12",
-      "value_norm": 30.5
-     },
-     {
-      "period": "2026-01",
-      "value_norm": 25.0
-     },
-     {
-      "period": "2026-02",
-      "value_norm": 25.6
-     },
-     {
-      "period": "2026-03",
-      "value_norm": 24.9
-     },
-     {
-      "period": "2026-04",
-      "value_norm": 18.9
-     },
-     {
-      "period": "2026-05",
-      "value_norm": 26.3
-     },
-     {
-      "period": "2026-06",
-      "value_norm": 31.1
-     },
-     {
-      "period": "2026-07",
-      "value_norm": 28.0
-     },
-     {
-      "period": "2026-08",
-      "value_norm": 26.3
-     },
-     {
-      "period": "2026-09",
-      "value_norm": 20.1
-     },
-     {
-      "period": "2026-10",
-      "value_norm": 26.8
-     },
-     {
-      "period": "2026-11",
-      "value_norm": 29.3
-     },
-     {
-      "period": "2026-12",
-      "value_norm": 31.7
-     }
-    ],
-    "wikipedia": [
-     {
-      "period": "2021-12",
-      "value_norm": 27.6
-     },
-     {
-      "period": "2022-01",
-      "value_norm": 28.2
-     },
-     {
-      "period": "2022-02",
-      "value_norm": 26.6
-     },
-     {
-      "period": "2022-03",
-      "value_norm": 27.2
-     },
-     {
-      "period": "2022-04",
-      "value_norm": 27.1
-     },
-     {
-      "period": "2022-05",
-      "value_norm": 27.8
-     },
-     {
-      "period": "2022-06",
-      "value_norm": 25.2
-     },
-     {
-      "period": "2022-07",
-      "value_norm": 25.5
-     },
-     {
-      "period": "2022-08",
-      "value_norm": 28.1
-     },
-     {
-      "period": "2022-09",
-      "value_norm": 29.6
-     },
-     {
-      "period": "2022-10",
-      "value_norm": 30.5
-     },
-     {
-      "period": "2022-11",
-      "value_norm": 29.3
-     },
-     {
-      "period": "2022-12",
-      "value_norm": 32.0
-     },
-     {
-      "period": "2023-01",
-      "value_norm": 38.1
-     },
-     {
-      "period": "2023-02",
-      "value_norm": 33.6
-     },
-     {
-      "period": "2023-03",
-      "value_norm": 37.7
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 35.6
-     },
-     {
-      "period": "2023-05",
-      "value_norm": 43.0
-     },
-     {
-      "period": "2023-06",
-      "value_norm": 39.9
-     },
-     {
-      "period": "2023-07",
-      "value_norm": 42.6
-     },
-     {
-      "period": "2023-08",
-      "value_norm": 39.6
-     },
-     {
-      "period": "2023-09",
-      "value_norm": 40.2
-     },
-     {
-      "period": "2023-10",
-      "value_norm": 45.4
-     },
-     {
-      "period": "2023-11",
-      "value_norm": 48.7
-     },
-     {
-      "period": "2023-12",
-      "value_norm": 54.8
-     },
-     {
-      "period": "2024-01",
-      "value_norm": 60.4
-     },
-     {
-      "period": "2024-02",
-      "value_norm": 52.2
-     },
-     {
-      "period": "2024-03",
-      "value_norm": 56.6
-     },
-     {
-      "period": "2024-04",
-      "value_norm": 58.0
-     },
-     {
-      "period": "2024-05",
-      "value_norm": 60.5
-     },
-     {
-      "period": "2024-06",
-      "value_norm": 63.9
-     },
-     {
-      "period": "2024-07",
-      "value_norm": 47.9
-     },
-     {
-      "period": "2024-08",
-      "value_norm": 53.7
-     },
-     {
-      "period": "2024-09",
-      "value_norm": 53.2
-     },
-     {
-      "period": "2024-10",
-      "value_norm": 56.9
-     },
-     {
-      "period": "2024-11",
-      "value_norm": 58.6
-     },
-     {
-      "period": "2024-12",
-      "value_norm": 58.9
-     },
-     {
-      "period": "2025-01",
-      "value_norm": 65.1
-     },
-     {
-      "period": "2025-02",
-      "value_norm": 55.9
-     },
-     {
-      "period": "2025-03",
-      "value_norm": 100.0
-     },
-     {
-      "period": "2025-04",
-      "value_norm": 56.7
-     },
-     {
-      "period": "2025-05",
-      "value_norm": 53.7
-     },
-     {
-      "period": "2025-06",
-      "value_norm": 49.1
-     },
-     {
-      "period": "2025-07",
-      "value_norm": 48.9
-     },
-     {
-      "period": "2025-08",
-      "value_norm": 58.5
-     },
-     {
-      "period": "2025-09",
-      "value_norm": 53.7
-     },
-     {
-      "period": "2025-10",
-      "value_norm": 67.4
-     },
-     {
-      "period": "2025-11",
-      "value_norm": 57.7
-     },
-     {
-      "period": "2025-12",
-      "value_norm": 46.1
-     },
-     {
-      "period": "2026-01",
-      "value_norm": 52.1
-     },
-     {
-      "period": "2026-02",
-      "value_norm": 40.6
-     },
-     {
-      "period": "2026-03",
-      "value_norm": 53.5
-     },
-     {
-      "period": "2026-04",
-      "value_norm": 46.2
-     },
-     {
-      "period": "2026-05",
-      "value_norm": 57.7
-     },
-     {
-      "period": "2026-06",
-      "value_norm": 49.8
-     },
-     {
-      "period": "2026-07",
-      "value_norm": 47.0
-     },
-     {
-      "period": "2026-08",
-      "value_norm": 54.3
-     },
-     {
-      "period": "2026-09",
-      "value_norm": 60.3
-     },
-     {
-      "period": "2026-10",
-      "value_norm": 62.4
-     },
-     {
-      "period": "2026-11",
-      "value_norm": 57.8
-     }
-    ]
-   }
-  },
-  {
    "trend_id": "harissa",
    "trend_name": "harissa",
    "category": "Ingrédients de cuisine",
@@ -11674,7 +11678,7 @@
    "n_sources": 3,
    "news_articles_30d": 9,
    "news_publishers_30d": 9,
-   "news_articles_365d": 52,
+   "news_articles_365d": 50,
    "peak_period": "2024-09-01",
    "data_points": 61,
    "wiki_articles": "fr:Harissa;en:Harissa",
@@ -11684,7 +11688,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance de l'harissa semble en déclin, avec une croissance négative sur 12 mois. Le pic d'intérêt a été atteint en 2024-09-01, et l'intérêt général a diminué de 29 % sur cette période. Bien que les sources soient fiables, la tendance semble se stabiliser ou même reculer.",
@@ -12219,7 +12223,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance hot honey a atteint son pic d'intérêt il y a déjà un certain temps, ce qui suggère qu'elle est en déclin. La croissance de l'intérêt a été significative sur 5 ans, mais elle a ralenti sur 12 mois. Les sources et médias ne montrent pas une grande attention récente à ce sujet, ce qui confirme la tendance à la baisse.",
@@ -12521,6 +12525,542 @@
    }
   },
   {
+   "trend_id": "niacinamide",
+   "trend_name": "niacinamide",
+   "category": "Beauté et actifs",
+   "score": 24,
+   "growth_5y": 75,
+   "growth_12m": -47,
+   "evolution_score": 9,
+   "recurrence_score": 27,
+   "diffusion_score": 40,
+   "early_signal_score": null,
+   "stage": "déclin",
+   "confidence": "élevée",
+   "sources": [
+    "google_trends",
+    "wikipedia",
+    "google_news"
+   ],
+   "n_sources": 3,
+   "news_articles_30d": 19,
+   "news_publishers_30d": 15,
+   "news_articles_365d": 50,
+   "peak_period": "2026-03-01",
+   "data_points": 61,
+   "wiki_articles": "fr:Nicotinamide;en:Nicotinamide",
+   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
+   "tiktok_comments": null,
+   "tiktok_authenticity": null,
+   "tiktok_moquerie_pct": null,
+   "tiktok_intention_pct": null,
+   "tiktok_verdict": null,
+   "collected_at": "2026-12-12",
+   "score_version": "v2",
+   "ia": {
+    "explication": "La tendance de l'niacinamide est en déclin, avec une croissance passée mais une baisse récente. Le pic d'intérêt a été atteint en 2026-03-01, ce qui suggère que la tendance est en phase de déclin. Les sources et médias montrent un intérêt persistant mais en diminution.",
+    "recommandation": "Il n'y a pas d'arôme correspondant dans le catalogue. Il faudrait développer un arôme original pour cette actif, car la tendance est en déclin et aucune alternative n'est proposée dans les sources.",
+    "modele": "qwen2.5:7b"
+   },
+   "aromes": {
+    "trend_id": "niacinamide",
+    "arome_principal": null,
+    "aromes_lies": [],
+    "alternatives": [],
+    "matiere_sous_tension": false
+   },
+   "courbes": {
+    "google_trends": [
+     {
+      "period": "2021-12",
+      "value_norm": 18.1
+     },
+     {
+      "period": "2022-01",
+      "value_norm": 19.9
+     },
+     {
+      "period": "2022-02",
+      "value_norm": 21.3
+     },
+     {
+      "period": "2022-03",
+      "value_norm": 24.6
+     },
+     {
+      "period": "2022-04",
+      "value_norm": 24.1
+     },
+     {
+      "period": "2022-05",
+      "value_norm": 24.1
+     },
+     {
+      "period": "2022-06",
+      "value_norm": 20.5
+     },
+     {
+      "period": "2022-07",
+      "value_norm": 20.1
+     },
+     {
+      "period": "2022-08",
+      "value_norm": 23.2
+     },
+     {
+      "period": "2022-09",
+      "value_norm": 23.0
+     },
+     {
+      "period": "2022-10",
+      "value_norm": 25.9
+     },
+     {
+      "period": "2022-11",
+      "value_norm": 25.4
+     },
+     {
+      "period": "2022-12",
+      "value_norm": 26.5
+     },
+     {
+      "period": "2023-01",
+      "value_norm": 29.2
+     },
+     {
+      "period": "2023-02",
+      "value_norm": 33.5
+     },
+     {
+      "period": "2023-03",
+      "value_norm": 30.7
+     },
+     {
+      "period": "2023-04",
+      "value_norm": 32.5
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 35.7
+     },
+     {
+      "period": "2023-06",
+      "value_norm": 30.1
+     },
+     {
+      "period": "2023-07",
+      "value_norm": 30.3
+     },
+     {
+      "period": "2023-08",
+      "value_norm": 36.2
+     },
+     {
+      "period": "2023-09",
+      "value_norm": 30.1
+     },
+     {
+      "period": "2023-10",
+      "value_norm": 33.0
+     },
+     {
+      "period": "2023-11",
+      "value_norm": 32.4
+     },
+     {
+      "period": "2023-12",
+      "value_norm": 37.4
+     },
+     {
+      "period": "2024-01",
+      "value_norm": 38.2
+     },
+     {
+      "period": "2024-02",
+      "value_norm": 47.8
+     },
+     {
+      "period": "2024-03",
+      "value_norm": 48.2
+     },
+     {
+      "period": "2024-04",
+      "value_norm": 48.7
+     },
+     {
+      "period": "2024-05",
+      "value_norm": 39.5
+     },
+     {
+      "period": "2024-06",
+      "value_norm": 36.1
+     },
+     {
+      "period": "2024-07",
+      "value_norm": 33.5
+     },
+     {
+      "period": "2024-08",
+      "value_norm": 35.4
+     },
+     {
+      "period": "2024-09",
+      "value_norm": 32.5
+     },
+     {
+      "period": "2024-10",
+      "value_norm": 36.2
+     },
+     {
+      "period": "2024-11",
+      "value_norm": 36.5
+     },
+     {
+      "period": "2024-12",
+      "value_norm": 34.1
+     },
+     {
+      "period": "2025-01",
+      "value_norm": 32.9
+     },
+     {
+      "period": "2025-02",
+      "value_norm": 39.3
+     },
+     {
+      "period": "2025-03",
+      "value_norm": 42.7
+     },
+     {
+      "period": "2025-04",
+      "value_norm": 41.5
+     },
+     {
+      "period": "2025-05",
+      "value_norm": 39.0
+     },
+     {
+      "period": "2025-06",
+      "value_norm": 37.2
+     },
+     {
+      "period": "2025-07",
+      "value_norm": 38.2
+     },
+     {
+      "period": "2025-08",
+      "value_norm": 37.8
+     },
+     {
+      "period": "2025-09",
+      "value_norm": 33.2
+     },
+     {
+      "period": "2025-10",
+      "value_norm": 40.7
+     },
+     {
+      "period": "2025-11",
+      "value_norm": 80.3
+     },
+     {
+      "period": "2025-12",
+      "value_norm": 64.7
+     },
+     {
+      "period": "2026-01",
+      "value_norm": 63.1
+     },
+     {
+      "period": "2026-02",
+      "value_norm": 68.6
+     },
+     {
+      "period": "2026-03",
+      "value_norm": 100.0
+     },
+     {
+      "period": "2026-04",
+      "value_norm": 82.1
+     },
+     {
+      "period": "2026-05",
+      "value_norm": 61.1
+     },
+     {
+      "period": "2026-06",
+      "value_norm": 44.2
+     },
+     {
+      "period": "2026-07",
+      "value_norm": 42.3
+     },
+     {
+      "period": "2026-08",
+      "value_norm": 38.3
+     },
+     {
+      "period": "2026-09",
+      "value_norm": 35.1
+     },
+     {
+      "period": "2026-10",
+      "value_norm": 35.1
+     },
+     {
+      "period": "2026-11",
+      "value_norm": 36.7
+     },
+     {
+      "period": "2026-12",
+      "value_norm": 32.1
+     }
+    ],
+    "wikipedia": [
+     {
+      "period": "2021-12",
+      "value_norm": 35.2
+     },
+     {
+      "period": "2022-01",
+      "value_norm": 40.4
+     },
+     {
+      "period": "2022-02",
+      "value_norm": 38.3
+     },
+     {
+      "period": "2022-03",
+      "value_norm": 44.3
+     },
+     {
+      "period": "2022-04",
+      "value_norm": 39.6
+     },
+     {
+      "period": "2022-05",
+      "value_norm": 37.9
+     },
+     {
+      "period": "2022-06",
+      "value_norm": 36.0
+     },
+     {
+      "period": "2022-07",
+      "value_norm": 32.9
+     },
+     {
+      "period": "2022-08",
+      "value_norm": 35.4
+     },
+     {
+      "period": "2022-09",
+      "value_norm": 36.5
+     },
+     {
+      "period": "2022-10",
+      "value_norm": 36.6
+     },
+     {
+      "period": "2022-11",
+      "value_norm": 40.1
+     },
+     {
+      "period": "2022-12",
+      "value_norm": 35.7
+     },
+     {
+      "period": "2023-01",
+      "value_norm": 40.1
+     },
+     {
+      "period": "2023-02",
+      "value_norm": 39.2
+     },
+     {
+      "period": "2023-03",
+      "value_norm": 45.7
+     },
+     {
+      "period": "2023-04",
+      "value_norm": 40.6
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 40.1
+     },
+     {
+      "period": "2023-06",
+      "value_norm": 38.5
+     },
+     {
+      "period": "2023-07",
+      "value_norm": 39.6
+     },
+     {
+      "period": "2023-08",
+      "value_norm": 42.0
+     },
+     {
+      "period": "2023-09",
+      "value_norm": 41.8
+     },
+     {
+      "period": "2023-10",
+      "value_norm": 41.0
+     },
+     {
+      "period": "2023-11",
+      "value_norm": 43.5
+     },
+     {
+      "period": "2023-12",
+      "value_norm": 48.7
+     },
+     {
+      "period": "2024-01",
+      "value_norm": 56.5
+     },
+     {
+      "period": "2024-02",
+      "value_norm": 55.9
+     },
+     {
+      "period": "2024-03",
+      "value_norm": 98.8
+     },
+     {
+      "period": "2024-04",
+      "value_norm": 98.0
+     },
+     {
+      "period": "2024-05",
+      "value_norm": 92.7
+     },
+     {
+      "period": "2024-06",
+      "value_norm": 86.0
+     },
+     {
+      "period": "2024-07",
+      "value_norm": 92.9
+     },
+     {
+      "period": "2024-08",
+      "value_norm": 100.0
+     },
+     {
+      "period": "2024-09",
+      "value_norm": 95.6
+     },
+     {
+      "period": "2024-10",
+      "value_norm": 86.5
+     },
+     {
+      "period": "2024-11",
+      "value_norm": 69.7
+     },
+     {
+      "period": "2024-12",
+      "value_norm": 60.4
+     },
+     {
+      "period": "2025-01",
+      "value_norm": 63.3
+     },
+     {
+      "period": "2025-02",
+      "value_norm": 35.9
+     },
+     {
+      "period": "2025-03",
+      "value_norm": 44.1
+     },
+     {
+      "period": "2025-04",
+      "value_norm": 34.5
+     },
+     {
+      "period": "2025-05",
+      "value_norm": 33.2
+     },
+     {
+      "period": "2025-06",
+      "value_norm": 34.5
+     },
+     {
+      "period": "2025-07",
+      "value_norm": 38.8
+     },
+     {
+      "period": "2025-08",
+      "value_norm": 28.4
+     },
+     {
+      "period": "2025-09",
+      "value_norm": 26.9
+     },
+     {
+      "period": "2025-10",
+      "value_norm": 27.9
+     },
+     {
+      "period": "2025-11",
+      "value_norm": 20.1
+     },
+     {
+      "period": "2025-12",
+      "value_norm": 18.0
+     },
+     {
+      "period": "2026-01",
+      "value_norm": 30.7
+     },
+     {
+      "period": "2026-02",
+      "value_norm": 22.0
+     },
+     {
+      "period": "2026-03",
+      "value_norm": 22.3
+     },
+     {
+      "period": "2026-04",
+      "value_norm": 22.1
+     },
+     {
+      "period": "2026-05",
+      "value_norm": 20.2
+     },
+     {
+      "period": "2026-06",
+      "value_norm": 14.6
+     },
+     {
+      "period": "2026-07",
+      "value_norm": 12.5
+     },
+     {
+      "period": "2026-08",
+      "value_norm": 12.7
+     },
+     {
+      "period": "2026-09",
+      "value_norm": 13.1
+     },
+     {
+      "period": "2026-10",
+      "value_norm": 12.7
+     },
+     {
+      "period": "2026-11",
+      "value_norm": 12.1
+     }
+    ]
+   }
+  },
+  {
    "trend_id": "kombucha",
    "trend_name": "kombucha",
    "category": "Boissons et bien-être",
@@ -12539,8 +13079,8 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 33,
-   "news_publishers_30d": 24,
+   "news_articles_30d": 32,
+   "news_publishers_30d": 25,
    "news_articles_365d": 100,
    "peak_period": "2025-05-01",
    "data_points": 61,
@@ -12551,7 +13091,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance du kombucha est en déclin depuis 2025-05-01, avec une croissance de l'intérêt qui a baissé de 53% sur 12 mois. Cela suggère que le pic d'intérêt a été atteint et que la tendance est en phase de déclin.",
@@ -12641,7 +13181,7 @@
       "risque_recolte": "faible",
       "note": "À développer : thé torréfié",
       "simule": true,
-      "score_faisabilite": 36
+      "score_faisabilite": 38
      }
     ],
     "matiere_sous_tension": false
@@ -13156,9 +13696,9 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 44,
+   "news_articles_30d": 43,
    "news_publishers_30d": 39,
-   "news_articles_365d": 60,
+   "news_articles_365d": 58,
    "peak_period": "2023-05-01",
    "data_points": 61,
    "wiki_articles": "fr:Yuzu;en:Yuzu",
@@ -13168,7 +13708,7 @@
    "tiktok_moquerie_pct": 19,
    "tiktok_intention_pct": 15,
    "tiktok_verdict": "accueil mitigé",
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance yuzu est en déclin, avec une croissance négative sur les derniers mois. Le pic d'intérêt a été atteint en 2023-05-01 et l'intérêt général diminue. La confiance des données est élevée, basée sur plusieurs sources solides.",
@@ -13812,6 +14352,341 @@
    }
   },
   {
+   "trend_id": "saveur_fumee",
+   "trend_name": "saveur fumée",
+   "category": "Saveurs grillées",
+   "score": 23,
+   "growth_5y": 37,
+   "growth_12m": 37,
+   "evolution_score": 10,
+   "recurrence_score": 3,
+   "diffusion_score": 59,
+   "early_signal_score": null,
+   "stage": "émergente",
+   "confidence": "moyenne",
+   "sources": [
+    "google_trends",
+    "google_news"
+   ],
+   "n_sources": 2,
+   "news_articles_30d": 15,
+   "news_publishers_30d": 11,
+   "news_articles_365d": 74,
+   "peak_period": "2026-06-01",
+   "data_points": 61,
+   "wiki_articles": null,
+   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
+   "tiktok_comments": null,
+   "tiktok_authenticity": null,
+   "tiktok_moquerie_pct": null,
+   "tiktok_intention_pct": null,
+   "tiktok_verdict": null,
+   "collected_at": "2026-12-12",
+   "score_version": "v2",
+   "ia": {
+    "explication": "La tendance de la saveur fumée se situe dans une phase de déclin depuis plusieurs années. Les données montrent que l'intérêt pour cette saveur a stagné et ne devrait pas connaître de croissance significative à court terme, ce qui suggère qu'il est préférable d'orienter les efforts vers des tendances en hausse.",
+    "recommandation": "Utilisez l'arôme fumé naturel Givaudan actuellement disponible. Si la matière devient sous tension, développez un arôme synthétique ou attendez une possible reprise de l'intérêt pour cette saveur.",
+    "modele": "qwen2.5:7b"
+   },
+   "aromes": {
+    "trend_id": "saveur_fumee",
+    "arome_principal": {
+     "arome_id": "fume",
+     "nom": "Arôme fumé naturel",
+     "famille": "fumés",
+     "univers": "Saveurs grillées",
+     "tendances": [
+      "saveur_fumee",
+      "yakitori",
+      "bbq_coreen"
+     ],
+     "au_catalogue": true,
+     "prix_kg_eur": 40.0,
+     "disponibilite": "élevée",
+     "delai_mois": 1,
+     "origine_matiere": "Europe",
+     "saisonnalite": "toute l'année",
+     "risque_recolte": "faible",
+     "note": null,
+     "simule": true,
+     "score_faisabilite": 89
+    },
+    "aromes_lies": [
+     {
+      "arome_id": "fume",
+      "nom": "Arôme fumé naturel",
+      "famille": "fumés",
+      "univers": "Saveurs grillées",
+      "tendances": [
+       "saveur_fumee",
+       "yakitori",
+       "bbq_coreen"
+      ],
+      "au_catalogue": true,
+      "prix_kg_eur": 40.0,
+      "disponibilite": "élevée",
+      "delai_mois": 1,
+      "origine_matiere": "Europe",
+      "saisonnalite": "toute l'année",
+      "risque_recolte": "faible",
+      "note": null,
+      "simule": true,
+      "score_faisabilite": 89
+     }
+    ],
+    "alternatives": [],
+    "matiere_sous_tension": false
+   },
+   "courbes": {
+    "google_trends": [
+     {
+      "period": "2021-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-04",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-11",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2022-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-04",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-11",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2023-12",
+      "value_norm": 52.0
+     },
+     {
+      "period": "2024-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-04",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-11",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2024-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-04",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-06",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-11",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2025-12",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-01",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-02",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-03",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-04",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-05",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-06",
+      "value_norm": 100.0
+     },
+     {
+      "period": "2026-07",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-08",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-09",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-10",
+      "value_norm": 0.0
+     },
+     {
+      "period": "2026-11",
+      "value_norm": 5.6
+     },
+     {
+      "period": "2026-12",
+      "value_norm": 0.0
+     }
+    ]
+   }
+  },
+  {
    "trend_id": "tahini",
    "trend_name": "tahini",
    "category": "Ingrédients de cuisine",
@@ -13820,7 +14695,7 @@
    "growth_12m": -33,
    "evolution_score": 4,
    "recurrence_score": 59,
-   "diffusion_score": 13,
+   "diffusion_score": 11,
    "early_signal_score": null,
    "stage": "déclin",
    "confidence": "élevée",
@@ -13830,9 +14705,9 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 6,
-   "news_publishers_30d": 5,
-   "news_articles_365d": 49,
+   "news_articles_30d": 5,
+   "news_publishers_30d": 4,
+   "news_articles_365d": 48,
    "peak_period": "2023-08-01",
    "data_points": 61,
    "wiki_articles": "fr:Tahin;en:Tahini",
@@ -13842,7 +14717,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance du tahini est en déclin, avec une croissance négative sur 12 mois. Bien que l'intérêt ait atteint son pic en 2023, l'évolution est négative, ce qui suggère une perte d'intérêt. La confiance des données est élevée, basée sur plusieurs sources fiables.\n\nLe score de durabilité est bas, ce qui ne justifie pas l'introduction d'un arôme tahini. Cependant, pour diversifier les offres, l'arôme sésame grillé pourrait être envisagé.",
@@ -14448,877 +15323,6 @@
    }
   },
   {
-   "trend_id": "niacinamide",
-   "trend_name": "niacinamide",
-   "category": "Beauté et actifs",
-   "score": 22,
-   "growth_5y": 74,
-   "growth_12m": -47,
-   "evolution_score": 9,
-   "recurrence_score": 27,
-   "diffusion_score": 35,
-   "early_signal_score": null,
-   "stage": "déclin",
-   "confidence": "élevée",
-   "sources": [
-    "google_trends",
-    "wikipedia",
-    "google_news"
-   ],
-   "n_sources": 3,
-   "news_articles_30d": 19,
-   "news_publishers_30d": 13,
-   "news_articles_365d": 50,
-   "peak_period": "2026-03-01",
-   "data_points": 61,
-   "wiki_articles": "fr:Nicotinamide;en:Nicotinamide",
-   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
-   "tiktok_comments": null,
-   "tiktok_authenticity": null,
-   "tiktok_moquerie_pct": null,
-   "tiktok_intention_pct": null,
-   "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
-   "score_version": "v2",
-   "ia": {
-    "explication": "La tendance de l'niacinamide est en déclin depuis son pic d'intérêt en 2026-03-01, avec une croissance de l'intérêt de 98% sur 5 ans mais une baisse de -41% sur 12 mois. Les sources et médias montrent un pic atteint, donc cette tendance ne devrait pas durer.",
-    "recommandation": "Il n'y a pas d'arôme correspondant dans le catalogue, et aucune matière sous tension. Il faudrait donc développer un nouveau parfum pour cette actif.",
-    "modele": "qwen2.5:7b"
-   },
-   "aromes": {
-    "trend_id": "niacinamide",
-    "arome_principal": null,
-    "aromes_lies": [],
-    "alternatives": [],
-    "matiere_sous_tension": false
-   },
-   "courbes": {
-    "google_trends": [
-     {
-      "period": "2021-12",
-      "value_norm": 17.5
-     },
-     {
-      "period": "2022-01",
-      "value_norm": 19.6
-     },
-     {
-      "period": "2022-02",
-      "value_norm": 21.4
-     },
-     {
-      "period": "2022-03",
-      "value_norm": 25.1
-     },
-     {
-      "period": "2022-04",
-      "value_norm": 23.7
-     },
-     {
-      "period": "2022-05",
-      "value_norm": 23.8
-     },
-     {
-      "period": "2022-06",
-      "value_norm": 20.0
-     },
-     {
-      "period": "2022-07",
-      "value_norm": 21.6
-     },
-     {
-      "period": "2022-08",
-      "value_norm": 23.4
-     },
-     {
-      "period": "2022-09",
-      "value_norm": 23.1
-     },
-     {
-      "period": "2022-10",
-      "value_norm": 25.6
-     },
-     {
-      "period": "2022-11",
-      "value_norm": 25.6
-     },
-     {
-      "period": "2022-12",
-      "value_norm": 27.3
-     },
-     {
-      "period": "2023-01",
-      "value_norm": 30.1
-     },
-     {
-      "period": "2023-02",
-      "value_norm": 33.4
-     },
-     {
-      "period": "2023-03",
-      "value_norm": 30.6
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 33.2
-     },
-     {
-      "period": "2023-05",
-      "value_norm": 34.8
-     },
-     {
-      "period": "2023-06",
-      "value_norm": 30.6
-     },
-     {
-      "period": "2023-07",
-      "value_norm": 31.0
-     },
-     {
-      "period": "2023-08",
-      "value_norm": 36.7
-     },
-     {
-      "period": "2023-09",
-      "value_norm": 30.1
-     },
-     {
-      "period": "2023-10",
-      "value_norm": 33.4
-     },
-     {
-      "period": "2023-11",
-      "value_norm": 33.4
-     },
-     {
-      "period": "2023-12",
-      "value_norm": 37.9
-     },
-     {
-      "period": "2024-01",
-      "value_norm": 38.7
-     },
-     {
-      "period": "2024-02",
-      "value_norm": 47.6
-     },
-     {
-      "period": "2024-03",
-      "value_norm": 49.2
-     },
-     {
-      "period": "2024-04",
-      "value_norm": 48.7
-     },
-     {
-      "period": "2024-05",
-      "value_norm": 39.5
-     },
-     {
-      "period": "2024-06",
-      "value_norm": 37.2
-     },
-     {
-      "period": "2024-07",
-      "value_norm": 33.7
-     },
-     {
-      "period": "2024-08",
-      "value_norm": 35.6
-     },
-     {
-      "period": "2024-09",
-      "value_norm": 32.5
-     },
-     {
-      "period": "2024-10",
-      "value_norm": 35.9
-     },
-     {
-      "period": "2024-11",
-      "value_norm": 37.6
-     },
-     {
-      "period": "2024-12",
-      "value_norm": 34.7
-     },
-     {
-      "period": "2025-01",
-      "value_norm": 33.7
-     },
-     {
-      "period": "2025-02",
-      "value_norm": 38.4
-     },
-     {
-      "period": "2025-03",
-      "value_norm": 43.4
-     },
-     {
-      "period": "2025-04",
-      "value_norm": 41.8
-     },
-     {
-      "period": "2025-05",
-      "value_norm": 38.4
-     },
-     {
-      "period": "2025-06",
-      "value_norm": 37.4
-     },
-     {
-      "period": "2025-07",
-      "value_norm": 38.4
-     },
-     {
-      "period": "2025-08",
-      "value_norm": 38.8
-     },
-     {
-      "period": "2025-09",
-      "value_norm": 33.7
-     },
-     {
-      "period": "2025-10",
-      "value_norm": 40.9
-     },
-     {
-      "period": "2025-11",
-      "value_norm": 82.0
-     },
-     {
-      "period": "2025-12",
-      "value_norm": 63.5
-     },
-     {
-      "period": "2026-01",
-      "value_norm": 63.8
-     },
-     {
-      "period": "2026-02",
-      "value_norm": 69.0
-     },
-     {
-      "period": "2026-03",
-      "value_norm": 100.0
-     },
-     {
-      "period": "2026-04",
-      "value_norm": 83.2
-     },
-     {
-      "period": "2026-05",
-      "value_norm": 60.6
-     },
-     {
-      "period": "2026-06",
-      "value_norm": 44.0
-     },
-     {
-      "period": "2026-07",
-      "value_norm": 42.6
-     },
-     {
-      "period": "2026-08",
-      "value_norm": 38.3
-     },
-     {
-      "period": "2026-09",
-      "value_norm": 35.6
-     },
-     {
-      "period": "2026-10",
-      "value_norm": 35.4
-     },
-     {
-      "period": "2026-11",
-      "value_norm": 37.6
-     },
-     {
-      "period": "2026-12",
-      "value_norm": 29.0
-     }
-    ],
-    "wikipedia": [
-     {
-      "period": "2021-12",
-      "value_norm": 35.2
-     },
-     {
-      "period": "2022-01",
-      "value_norm": 40.4
-     },
-     {
-      "period": "2022-02",
-      "value_norm": 38.3
-     },
-     {
-      "period": "2022-03",
-      "value_norm": 44.3
-     },
-     {
-      "period": "2022-04",
-      "value_norm": 39.6
-     },
-     {
-      "period": "2022-05",
-      "value_norm": 37.9
-     },
-     {
-      "period": "2022-06",
-      "value_norm": 36.0
-     },
-     {
-      "period": "2022-07",
-      "value_norm": 32.9
-     },
-     {
-      "period": "2022-08",
-      "value_norm": 35.4
-     },
-     {
-      "period": "2022-09",
-      "value_norm": 36.5
-     },
-     {
-      "period": "2022-10",
-      "value_norm": 36.6
-     },
-     {
-      "period": "2022-11",
-      "value_norm": 40.1
-     },
-     {
-      "period": "2022-12",
-      "value_norm": 35.7
-     },
-     {
-      "period": "2023-01",
-      "value_norm": 40.1
-     },
-     {
-      "period": "2023-02",
-      "value_norm": 39.2
-     },
-     {
-      "period": "2023-03",
-      "value_norm": 45.7
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 40.6
-     },
-     {
-      "period": "2023-05",
-      "value_norm": 40.1
-     },
-     {
-      "period": "2023-06",
-      "value_norm": 38.5
-     },
-     {
-      "period": "2023-07",
-      "value_norm": 39.6
-     },
-     {
-      "period": "2023-08",
-      "value_norm": 42.0
-     },
-     {
-      "period": "2023-09",
-      "value_norm": 41.8
-     },
-     {
-      "period": "2023-10",
-      "value_norm": 41.0
-     },
-     {
-      "period": "2023-11",
-      "value_norm": 43.5
-     },
-     {
-      "period": "2023-12",
-      "value_norm": 48.7
-     },
-     {
-      "period": "2024-01",
-      "value_norm": 56.5
-     },
-     {
-      "period": "2024-02",
-      "value_norm": 55.9
-     },
-     {
-      "period": "2024-03",
-      "value_norm": 98.8
-     },
-     {
-      "period": "2024-04",
-      "value_norm": 98.0
-     },
-     {
-      "period": "2024-05",
-      "value_norm": 92.7
-     },
-     {
-      "period": "2024-06",
-      "value_norm": 86.0
-     },
-     {
-      "period": "2024-07",
-      "value_norm": 92.9
-     },
-     {
-      "period": "2024-08",
-      "value_norm": 100.0
-     },
-     {
-      "period": "2024-09",
-      "value_norm": 95.6
-     },
-     {
-      "period": "2024-10",
-      "value_norm": 86.5
-     },
-     {
-      "period": "2024-11",
-      "value_norm": 69.7
-     },
-     {
-      "period": "2024-12",
-      "value_norm": 60.4
-     },
-     {
-      "period": "2025-01",
-      "value_norm": 63.3
-     },
-     {
-      "period": "2025-02",
-      "value_norm": 35.9
-     },
-     {
-      "period": "2025-03",
-      "value_norm": 44.1
-     },
-     {
-      "period": "2025-04",
-      "value_norm": 34.5
-     },
-     {
-      "period": "2025-05",
-      "value_norm": 33.2
-     },
-     {
-      "period": "2025-06",
-      "value_norm": 34.5
-     },
-     {
-      "period": "2025-07",
-      "value_norm": 38.8
-     },
-     {
-      "period": "2025-08",
-      "value_norm": 28.4
-     },
-     {
-      "period": "2025-09",
-      "value_norm": 26.9
-     },
-     {
-      "period": "2025-10",
-      "value_norm": 27.9
-     },
-     {
-      "period": "2025-11",
-      "value_norm": 20.1
-     },
-     {
-      "period": "2025-12",
-      "value_norm": 18.0
-     },
-     {
-      "period": "2026-01",
-      "value_norm": 30.7
-     },
-     {
-      "period": "2026-02",
-      "value_norm": 22.0
-     },
-     {
-      "period": "2026-03",
-      "value_norm": 22.3
-     },
-     {
-      "period": "2026-04",
-      "value_norm": 22.1
-     },
-     {
-      "period": "2026-05",
-      "value_norm": 20.2
-     },
-     {
-      "period": "2026-06",
-      "value_norm": 14.6
-     },
-     {
-      "period": "2026-07",
-      "value_norm": 12.5
-     },
-     {
-      "period": "2026-08",
-      "value_norm": 12.7
-     },
-     {
-      "period": "2026-09",
-      "value_norm": 13.1
-     },
-     {
-      "period": "2026-10",
-      "value_norm": 12.7
-     },
-     {
-      "period": "2026-11",
-      "value_norm": 12.1
-     }
-    ]
-   }
-  },
-  {
-   "trend_id": "saveur_fumee",
-   "trend_name": "saveur fumée",
-   "category": "Saveurs grillées",
-   "score": 21,
-   "growth_5y": 37,
-   "growth_12m": 37,
-   "evolution_score": 10,
-   "recurrence_score": 3,
-   "diffusion_score": 54,
-   "early_signal_score": null,
-   "stage": "émergente",
-   "confidence": "moyenne",
-   "sources": [
-    "google_trends",
-    "google_news"
-   ],
-   "n_sources": 2,
-   "news_articles_30d": 13,
-   "news_publishers_30d": 9,
-   "news_articles_365d": 73,
-   "peak_period": "2026-06-01",
-   "data_points": 61,
-   "wiki_articles": null,
-   "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
-   "tiktok_comments": null,
-   "tiktok_authenticity": null,
-   "tiktok_moquerie_pct": null,
-   "tiktok_intention_pct": null,
-   "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
-   "score_version": "v2",
-   "ia": {
-    "explication": "La tendance de la saveur fumée se situe dans une phase de déclin depuis plusieurs années. Les données montrent que l'intérêt pour cette saveur a stagné et ne devrait pas connaître de croissance significative à court terme, ce qui suggère qu'il est préférable d'orienter les efforts vers des tendances en hausse.",
-    "recommandation": "Utilisez l'arôme fumé naturel Givaudan actuellement disponible. Si la matière devient sous tension, développez un arôme synthétique ou attendez une possible reprise de l'intérêt pour cette saveur.",
-    "modele": "qwen2.5:7b"
-   },
-   "aromes": {
-    "trend_id": "saveur_fumee",
-    "arome_principal": {
-     "arome_id": "fume",
-     "nom": "Arôme fumé naturel",
-     "famille": "fumés",
-     "univers": "Saveurs grillées",
-     "tendances": [
-      "saveur_fumee",
-      "yakitori",
-      "bbq_coreen"
-     ],
-     "au_catalogue": true,
-     "prix_kg_eur": 40.0,
-     "disponibilite": "élevée",
-     "delai_mois": 1,
-     "origine_matiere": "Europe",
-     "saisonnalite": "toute l'année",
-     "risque_recolte": "faible",
-     "note": null,
-     "simule": true,
-     "score_faisabilite": 89
-    },
-    "aromes_lies": [
-     {
-      "arome_id": "fume",
-      "nom": "Arôme fumé naturel",
-      "famille": "fumés",
-      "univers": "Saveurs grillées",
-      "tendances": [
-       "saveur_fumee",
-       "yakitori",
-       "bbq_coreen"
-      ],
-      "au_catalogue": true,
-      "prix_kg_eur": 40.0,
-      "disponibilite": "élevée",
-      "delai_mois": 1,
-      "origine_matiere": "Europe",
-      "saisonnalite": "toute l'année",
-      "risque_recolte": "faible",
-      "note": null,
-      "simule": true,
-      "score_faisabilite": 89
-     }
-    ],
-    "alternatives": [],
-    "matiere_sous_tension": false
-   },
-   "courbes": {
-    "google_trends": [
-     {
-      "period": "2021-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-11",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2022-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-11",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2023-12",
-      "value_norm": 52.0
-     },
-     {
-      "period": "2024-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-11",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2024-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-06",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-11",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2025-12",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-01",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-02",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-03",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-04",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-05",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-06",
-      "value_norm": 100.0
-     },
-     {
-      "period": "2026-07",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-08",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-09",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-10",
-      "value_norm": 0.0
-     },
-     {
-      "period": "2026-11",
-      "value_norm": 5.6
-     },
-     {
-      "period": "2026-12",
-      "value_norm": 0.0
-     }
-    ]
-   }
-  },
-  {
    "trend_id": "yakitori",
    "trend_name": "yakitori",
    "category": "Saveurs grillées",
@@ -15339,7 +15343,7 @@
    "n_sources": 3,
    "news_articles_30d": 2,
    "news_publishers_30d": 2,
-   "news_articles_365d": 29,
+   "news_articles_365d": 28,
    "peak_period": "2026-02-01",
    "data_points": 61,
    "wiki_articles": "fr:Yakitori;en:Yakitori",
@@ -15349,7 +15353,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance yakitori semble être en déclin selon les données de Google Trends. L'intérêt a diminué de -18% sur 5 ans et -15% sur 12 mois, avec son pic d'intérêt passé en février 2026. Les sources sont limitées, ce qui réduit la confiance des données mais ne change pas le score.",
@@ -15900,12 +15904,12 @@
    "trend_id": "surimi",
    "trend_name": "surimi",
    "category": "Produits de la mer",
-   "score": 21,
+   "score": 20,
    "growth_5y": -30,
    "growth_12m": -16,
    "evolution_score": 0,
    "recurrence_score": 55,
-   "diffusion_score": 16,
+   "diffusion_score": 11,
    "early_signal_score": null,
    "stage": "déclin",
    "confidence": "élevée",
@@ -15915,8 +15919,8 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 7,
-   "news_publishers_30d": 6,
+   "news_articles_30d": 6,
+   "news_publishers_30d": 4,
    "news_articles_365d": 43,
    "peak_period": "2023-06-01",
    "data_points": 61,
@@ -15927,7 +15931,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance sur l'arôme du surimi est en déclin depuis plusieurs années. Google Trends montre une baisse de 23% sur cinq ans et -7% sur douze mois, indiquant que cette tendance n'est pas durable. Le pic d'intérêt a été atteint le 1er juin 2023.",
@@ -16501,12 +16505,12 @@
    "trend_id": "bakuchiol",
    "trend_name": "bakuchiol",
    "category": "Beauté et actifs",
-   "score": 21,
-   "growth_5y": 119,
+   "score": 20,
+   "growth_5y": 113,
    "growth_12m": -28,
-   "evolution_score": 13,
-   "recurrence_score": 51,
-   "diffusion_score": 3,
+   "evolution_score": 12,
+   "recurrence_score": 50,
+   "diffusion_score": 0,
    "early_signal_score": null,
    "stage": "déclin",
    "confidence": "élevée",
@@ -16516,10 +16520,10 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 1,
-   "news_publishers_30d": 1,
-   "news_articles_365d": 26,
-   "peak_period": "2023-02-01",
+   "news_articles_30d": 0,
+   "news_publishers_30d": 0,
+   "news_articles_365d": 24,
+   "peak_period": "2023-04-01",
    "data_points": 61,
    "wiki_articles": "fr:Bakuchiol;en:Bakuchiol",
    "recommendation": "Signal faible : pas de lancement de produit pour l'instant",
@@ -16528,7 +16532,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance du bakuchiol est en déclin, avec une croissance passée mais une baisse récente. Le pic d'intérêt a été atteint en avril 2023, ce qui suggère que la tendance est probablement en phase de récession. Les sources sont limitées, ce qui peut affecter la confiance dans les chiffres, mais les données sont néanmoins solides.",
@@ -16546,247 +16550,247 @@
     "google_trends": [
      {
       "period": "2021-12",
-      "value_norm": 11.5
+      "value_norm": 14.4
      },
      {
       "period": "2022-01",
-      "value_norm": 22.6
+      "value_norm": 23.1
      },
      {
       "period": "2022-02",
-      "value_norm": 29.4
+      "value_norm": 27.4
      },
      {
       "period": "2022-03",
-      "value_norm": 43.5
+      "value_norm": 41.3
      },
      {
       "period": "2022-04",
-      "value_norm": 36.6
+      "value_norm": 35.9
      },
      {
       "period": "2022-05",
-      "value_norm": 32.1
+      "value_norm": 30.9
      },
      {
       "period": "2022-06",
-      "value_norm": 27.5
+      "value_norm": 20.4
      },
      {
       "period": "2022-07",
-      "value_norm": 26.0
+      "value_norm": 20.1
      },
      {
       "period": "2022-08",
-      "value_norm": 32.8
+      "value_norm": 34.7
      },
      {
       "period": "2022-09",
-      "value_norm": 40.1
+      "value_norm": 39.7
      },
      {
       "period": "2022-10",
-      "value_norm": 36.6
+      "value_norm": 34.6
      },
      {
       "period": "2022-11",
-      "value_norm": 40.1
+      "value_norm": 36.7
      },
      {
       "period": "2022-12",
-      "value_norm": 57.3
+      "value_norm": 52.9
      },
      {
       "period": "2023-01",
-      "value_norm": 59.2
+      "value_norm": 55.2
      },
      {
       "period": "2023-02",
-      "value_norm": 100.0
+      "value_norm": 91.8
      },
      {
       "period": "2023-03",
-      "value_norm": 79.8
-     },
-     {
-      "period": "2023-04",
-      "value_norm": 99.8
-     },
-     {
-      "period": "2023-05",
       "value_norm": 77.5
      },
      {
+      "period": "2023-04",
+      "value_norm": 100.0
+     },
+     {
+      "period": "2023-05",
+      "value_norm": 74.5
+     },
+     {
       "period": "2023-06",
-      "value_norm": 48.5
+      "value_norm": 46.3
      },
      {
       "period": "2023-07",
-      "value_norm": 42.1
+      "value_norm": 43.5
      },
      {
       "period": "2023-08",
-      "value_norm": 90.5
+      "value_norm": 86.8
      },
      {
       "period": "2023-09",
-      "value_norm": 54.6
+      "value_norm": 52.9
      },
      {
       "period": "2023-10",
-      "value_norm": 58.9
-     },
-     {
-      "period": "2023-11",
-      "value_norm": 40.8
-     },
-     {
-      "period": "2023-12",
-      "value_norm": 57.4
-     },
-     {
-      "period": "2024-01",
-      "value_norm": 80.9
-     },
-     {
-      "period": "2024-02",
-      "value_norm": 79.0
-     },
-     {
-      "period": "2024-03",
-      "value_norm": 86.7
-     },
-     {
-      "period": "2024-04",
-      "value_norm": 72.5
-     },
-     {
-      "period": "2024-05",
-      "value_norm": 56.1
-     },
-     {
-      "period": "2024-06",
-      "value_norm": 58.6
-     },
-     {
-      "period": "2024-07",
-      "value_norm": 54.2
-     },
-     {
-      "period": "2024-08",
-      "value_norm": 56.1
-     },
-     {
-      "period": "2024-09",
-      "value_norm": 56.8
-     },
-     {
-      "period": "2024-10",
-      "value_norm": 72.5
-     },
-     {
-      "period": "2024-11",
-      "value_norm": 56.9
-     },
-     {
-      "period": "2024-12",
-      "value_norm": 65.6
-     },
-     {
-      "period": "2025-01",
-      "value_norm": 69.1
-     },
-     {
-      "period": "2025-02",
-      "value_norm": 72.9
-     },
-     {
-      "period": "2025-03",
-      "value_norm": 76.6
-     },
-     {
-      "period": "2025-04",
-      "value_norm": 72.9
-     },
-     {
-      "period": "2025-05",
-      "value_norm": 67.2
-     },
-     {
-      "period": "2025-06",
-      "value_norm": 41.8
-     },
-     {
-      "period": "2025-07",
-      "value_norm": 51.5
-     },
-     {
-      "period": "2025-08",
-      "value_norm": 54.0
-     },
-     {
-      "period": "2025-09",
-      "value_norm": 54.2
-     },
-     {
-      "period": "2025-10",
-      "value_norm": 56.9
-     },
-     {
-      "period": "2025-11",
-      "value_norm": 65.6
-     },
-     {
-      "period": "2025-12",
-      "value_norm": 64.5
-     },
-     {
-      "period": "2026-01",
-      "value_norm": 68.7
-     },
-     {
-      "period": "2026-02",
-      "value_norm": 59.5
-     },
-     {
-      "period": "2026-03",
-      "value_norm": 82.1
-     },
-     {
-      "period": "2026-04",
-      "value_norm": 74.4
-     },
-     {
-      "period": "2026-05",
       "value_norm": 56.5
      },
      {
+      "period": "2023-11",
+      "value_norm": 40.1
+     },
+     {
+      "period": "2023-12",
+      "value_norm": 56.8
+     },
+     {
+      "period": "2024-01",
+      "value_norm": 74.5
+     },
+     {
+      "period": "2024-02",
+      "value_norm": 69.4
+     },
+     {
+      "period": "2024-03",
+      "value_norm": 75.6
+     },
+     {
+      "period": "2024-04",
+      "value_norm": 68.7
+     },
+     {
+      "period": "2024-05",
+      "value_norm": 54.0
+     },
+     {
+      "period": "2024-06",
+      "value_norm": 55.2
+     },
+     {
+      "period": "2024-07",
+      "value_norm": 47.8
+     },
+     {
+      "period": "2024-08",
+      "value_norm": 51.7
+     },
+     {
+      "period": "2024-09",
+      "value_norm": 55.9
+     },
+     {
+      "period": "2024-10",
+      "value_norm": 70.2
+     },
+     {
+      "period": "2024-11",
+      "value_norm": 52.9
+     },
+     {
+      "period": "2024-12",
+      "value_norm": 62.3
+     },
+     {
+      "period": "2025-01",
+      "value_norm": 66.7
+     },
+     {
+      "period": "2025-02",
+      "value_norm": 70.2
+     },
+     {
+      "period": "2025-03",
+      "value_norm": 70.1
+     },
+     {
+      "period": "2025-04",
+      "value_norm": 73.7
+     },
+     {
+      "period": "2025-05",
+      "value_norm": 62.1
+     },
+     {
+      "period": "2025-06",
+      "value_norm": 38.6
+     },
+     {
+      "period": "2025-07",
+      "value_norm": 49.0
+     },
+     {
+      "period": "2025-08",
+      "value_norm": 53.4
+     },
+     {
+      "period": "2025-09",
+      "value_norm": 50.9
+     },
+     {
+      "period": "2025-10",
+      "value_norm": 57.9
+     },
+     {
+      "period": "2025-11",
+      "value_norm": 64.2
+     },
+     {
+      "period": "2025-12",
+      "value_norm": 64.0
+     },
+     {
+      "period": "2026-01",
+      "value_norm": 66.7
+     },
+     {
+      "period": "2026-02",
+      "value_norm": 57.1
+     },
+     {
+      "period": "2026-03",
+      "value_norm": 79.9
+     },
+     {
+      "period": "2026-04",
+      "value_norm": 67.5
+     },
+     {
+      "period": "2026-05",
+      "value_norm": 58.6
+     },
+     {
       "period": "2026-06",
-      "value_norm": 38.2
+      "value_norm": 30.1
      },
      {
       "period": "2026-07",
-      "value_norm": 38.2
+      "value_norm": 27.4
      },
      {
       "period": "2026-08",
-      "value_norm": 52.5
+      "value_norm": 44.8
      },
      {
       "period": "2026-09",
-      "value_norm": 59.5
+      "value_norm": 57.5
      },
      {
       "period": "2026-10",
-      "value_norm": 46.2
+      "value_norm": 43.6
      },
      {
       "period": "2026-11",
-      "value_norm": 52.8
+      "value_norm": 55.9
      },
      {
       "period": "2026-12",
-      "value_norm": 39.7
+      "value_norm": 38.6
      }
     ],
     "wikipedia": [
@@ -17052,7 +17056,7 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 5,
+   "news_articles_30d": 4,
    "news_publishers_30d": 4,
    "news_articles_365d": 34,
    "peak_period": "2025-05-01",
@@ -17064,7 +17068,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance des adaptogènes dans le secteur des boissons et du bien-être a connu une croissance significative sur 5 ans mais est en déclin depuis 12 mois. Le pic d'intérêt prévu pour août 2025 suggère que cette tendance pourrait connaître un regain, mais les sources actuelles sont limitées.",
@@ -17588,9 +17592,9 @@
     "google_news"
    ],
    "n_sources": 3,
-   "news_articles_30d": 18,
-   "news_publishers_30d": 17,
-   "news_articles_365d": 72,
+   "news_articles_30d": 16,
+   "news_publishers_30d": 15,
+   "news_articles_365d": 74,
    "peak_period": "2025-04-01",
    "data_points": 61,
    "wiki_articles": "fr:Chocolat Dubaï",
@@ -17600,7 +17604,7 @@
    "tiktok_moquerie_pct": 17,
    "tiktok_intention_pct": 23,
    "tiktok_verdict": "accueil plutôt sincère",
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance du chocolat de Dubaï semble en déclin selon les données fournies. L'intérêt a diminué de -79% sur 12 mois et le pic d'intérêt est passé, ce qui suggère que cette tendance pourrait ne pas être durable. Cependant, la croissance de l'intérêt sur 5 ans reste positive à 55%, indiquant une certaine stabilité dans l'avenir proche.",
@@ -18116,7 +18120,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance du calamansi est en déclin avec une croissance négative sur les 12 derniers mois (-24 %), ce qui suggère que l'intérêt pour ce fruit pourrait diminuer. Le pic d'intérêt a été atteint récemment, en décembre 2023, et la faible diffusion dans les sources et médias (0 articles sur 30 jours) indique une faible actualité actuelle.",
@@ -18770,7 +18774,7 @@
    "tiktok_moquerie_pct": null,
    "tiktok_intention_pct": null,
    "tiktok_verdict": null,
-   "collected_at": "2026-12-11",
+   "collected_at": "2026-12-12",
    "score_version": "v2",
    "ia": {
     "explication": "La tendance du jackfruit semble en déclin depuis son pic d'intérêt en avril 2022. L'indice de croissance négatif sur les cinq dernières années et l'érosion récente (-22 % sur un an) suggèrent une perte d'intérêt des consommateurs. Les sources disponibles ne montrent aucune activité médiatique récente, ce qui conforte cette tendance.",
