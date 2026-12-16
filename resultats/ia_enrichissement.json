@@ -21,18 +21,18 @@
   "hash": "cd11bd6d4701"
  },
  "peptide_serum": {
-  "explication": "La tendance du peptide serum a atteint son pic d'intérêt en 2026, ce qui indique que la croissance est probablement en phase de décroissance. Cependant, l'intérêt persiste avec une croissance annuelle de 5 %, ce qui suggère qu'il reste une certaine durabilité. Les sources et médias ne sont pas très nombreux, ce qui remet en question la confiance des données.",
-  "recommandation": "Utilisez le Complexe peptides (actif beauté) de Givaudan. Il est disponible rapidement et présente un faible risque de récolte.",
+  "explication": "La tendance du peptide serum a atteint son pic d'intérêt en 2026, indiquant que l'engouement pour ce produit est déjà passé. La croissance de l'intérêt a été significative sur 5 ans, mais est en baisse récente. Cela suggère que cette tendance est en phase de déclin.",
+  "recommandation": "Utilisez le Complexe peptides (actif beauté) de Givaudan. Il est disponible dans le catalogue et présente un risque de récolte faible.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:22",
-  "hash": "b67ba3880186"
+  "genere_le": "2026-12-16T01:14",
+  "hash": "3624d64628c0"
  },
  "algues_nori": {
-  "explication": "La tendance des algues nori est en croissance continue, avec un pic déjà atteint en 2024-02-01. Les sous-scores indiquent une forte récurrence et diffusion, ce qui suggère que cette tendance est probablement ici pour durer. Cependant, le score de durabilité est bas, ce qui pourrait être un facteur à surveiller.\n\nL'arôme algue nori de Givaudan est recommandé en raison de sa disponibilité et de son coût. Si la ligne 'matière sous tension' est présente, une alternative comme l'arôme umami marin (dashi) pourrait être envisagée pour sa meilleure faisabilité.",
-  "recommandation": "Utilisez l'arôme algue nori de Givaudan. Si la ligne 'matière sous tension' est présente, envisagez l'arôme umami marin (dashi) comme alternative.",
+  "explication": "La tendance algues nori est en phase émergente avec un pic d'intérêt déjà atteint, ce qui suggère qu'elle a déjà connu une forte croissance et pourrait se stabiliser. Cependant, l'intérêt persiste, ce qui pourrait maintenir la tendance à un niveau élevé pour un certain temps.",
+  "recommandation": "Utiliser l'arôme algue nori. Il convient mieux à la tendance actuelle. Si la matière sous tension devient un problème, envisager l'arôme umami marin (dashi) comme alternative.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-11T22:00",
-  "hash": "b5f7dd947c34"
+  "genere_le": "2026-12-16T01:15",
+  "hash": "c73003048991"
  },
  "chili_crisp": {
   "explication": "La tendance chili crisp est en phase émergente avec un pic d'intérêt déjà atteint, ce qui suggère qu'elle a déjà connu une forte croissance mais que cette croissance pourrait se stabiliser. Le score de durabilité est bas, ce qui pourrait indiquer une tendance à court terme.",
@@ -42,11 +42,11 @@
   "hash": "2899fe5b24fa"
  },
  "matcha": {
-  "explication": "La tendance du matcha est en déclin, avec un pic d'intérêt déjà atteint en 2025-04-01. L'intérêt a diminué de 30% sur 12 mois, ce qui suggère que la tendance est en phase descendante. Les commentaires sur TikTok montrent un accueil mitigé, avec une faible intention d'achat, ce qui peut indiquer une saturation du marché.",
-  "recommandation": "Il est recommandé d'utiliser l'arôme thé matcha, car il est déjà au catalogue et présente un bon équilibre entre coût et faisabilité. Si une alternative est nécessaire, il faudrait développer l'arôme thé hojicha, bien que sa faisabilité soit limitée.",
+  "explication": "La tendance du matcha semble avoir atteint son pic d'intérêt, avec une croissance de l'intérêt qui a fortement diminué ces 12 mois. Cependant, l'intérêt reste élevé et pourrait se maintenir à un niveau stable. Le score de durabilité est bas, ce qui suggère que cette tendance pourrait ne pas durer longtemps.",
+  "recommandation": "Utilisez l'arôme thé matcha, qui est déjà au catalogue. Si vous souhaitez maximiser la durabilité et la rentabilité, envisagez le développement de l'arôme thé hojicha, qui pourrait offrir un intérêt croissant dans le futur.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:23",
-  "hash": "4c370433a289"
+  "genere_le": "2026-12-16T01:16",
+  "hash": "b9af68f96ca0"
  },
  "hot_honey": {
   "explication": "La tendance hot honey a atteint son pic d'intérêt il y a déjà un certain temps, ce qui suggère qu'elle est en déclin. La croissance de l'intérêt a été significative sur 5 ans, mais elle a ralenti sur 12 mois. Les sources et médias ne montrent pas une grande attention récente à ce sujet, ce qui confirme la tendance à la baisse.",
@@ -63,11 +63,11 @@
   "hash": "cf0936600398"
  },
  "parfum_gourmand": {
-  "explication": "La tendance parfum gourmand a atteint son pic d'intérêt et la croissance est en décroissance, ce qui suggère que cette tendance est en phase de déclin. Le score de durabilité est faible, indiquant que cette tendance pourrait ne pas être rentable à long terme.",
-  "recommandation": "Utilisez l'arôme vanille Bourbon, bien que sa disponibilité soit faible et sa récolte à risque. En cas de pénurie, envisagez l'alternative de la vanilline naturelle, qui est plus abordable et plus facilement disponible.",
+  "explication": "La tendance parfum gourmand est en plateau depuis 2026-12-01, indiquant que l'intérêt maximal a été atteint. La croissance de 539% sur 5 ans et 22% sur 12 mois suggère une forte croissance initiale, mais la tendance est maintenant stable. La confiance des données est moyenne, ce qui peut introduire des incertitudes.",
+  "recommandation": "Utilisez l'arôme vanille Bourbon, bien que sa disponibilité soit faible et sa récolte risquée. En cas de pénurie, envisagez l'alternative de la vanilline naturelle, qui est plus abordable et plus facilement disponible.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:21",
-  "hash": "ed44f7e00be6"
+  "genere_le": "2026-12-16T01:13",
+  "hash": "ee2b31c3baee"
  },
  "vanille": {
   "explication": "La tendance de la vanille est en décroissance depuis 12 mois, mais elle a atteint son pic d'intérêt en 2025. Les données sont solides, donc la tendance pourrait se stabiliser à un niveau élevé. Cependant, la croissance est négative ces derniers mois, ce qui pourrait indiquer une phase de déclin.",
@@ -77,18 +77,18 @@
   "hash": "af0e55a55d4d"
  },
  "pistache": {
-  "explication": "La tendance de l'intérêt pour la pistache a atteint son pic en 2025-03-01 et a connu une croissance modérée sur 5 ans, mais une baisse significative sur 12 mois. Le score de durabilité est faible, indiquant un déclin. Les données sont solides, provenant de sources fiables comme Google Trends et Wikipedia.",
-  "recommandation": "Il est préférable d'utiliser l'arôme noisette torréfiée, qui est disponible en grande quantité et moins coûteux. Si la matière première pour la pistache reste sous tension, il serait judicieux de développer un arôme de pistache avec une matière première alternative.",
+  "explication": "La tendance pistache a atteint son pic d'intérêt en 2025-03-01 et a connu une croissance modérée sur 5 ans, mais une diminution sur 12 mois. Le score de durabilité est bas, indiquant un déclin. La matière principale (pistache) est sous tension, ce qui augmente le risque de pénurie et de hausse des coûts.",
+  "recommandation": "Utilisez l'arôme noisette torréfiée en tant qu'alternative, car elle est disponible en grande quantité et moins coûteuse. Si possible, développer un arôme pistache pour répondre aux besoins spécifiques du marché, même si le risque est élevé.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:26",
-  "hash": "abb03fcfb10d"
+  "genere_le": "2026-12-16T01:17",
+  "hash": "d03e458fa96c"
  },
  "oud": {
-  "explication": "La tendance de l'oud est en phase de plateau, avec un pic d'intérêt déjà atteint. L'intérêt a diminué de 12% sur 12 mois, indiquant que cette tendance est en déclin. La matière principale pour l'oud est sous tension, avec un risque de récolte élevé et une disponibilité faible.",
-  "recommandation": "Il est recommandé d'utiliser l'ambroxan (ambre boisé) en alternative, car il est disponible en grande quantité et a une faible faisabilité de risque. Si l'oud reste une priorité, il serait sage de développer un accord original pour éviter les tensions de marché.",
+  "explication": "La tendance de l'oud est en plateau, avec un pic d'intérêt déjà atteint. L'intérêt a diminué de 12% sur un an, ce qui suggère que la tendance est en déclin. Les données sur la diffusion et l'évolution sont faibles, ce qui ne favorise pas une croissance future importante.",
+  "recommandation": "Il est recommandé d'utiliser l'Accord oud, bien que sa disponibilité soit faible et le risque de récolte élevé. Si la disponibilité et le risque ne peuvent pas être gérés, il serait préférable de développer un arôme original pour l'oud, en utilisant des alternatives comme l'Ambroxan ou l'Accord cèdre comme base.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:26",
-  "hash": "c56d392fba0a"
+  "genere_le": "2026-12-16T01:18",
+  "hash": "200c64d764c1"
  },
  "gochujang": {
   "explication": "La tendance du gochujang est en décroissance depuis 2026, indiquant que le pic d'intérêt a été atteint. Cependant, l'intérêt reste élevé avec une croissance historique importante. L'arôme Givaudan existe déjà, ce qui est un atout.",
@@ -98,18 +98,18 @@
   "hash": "2b65a47e1f3a"
  },
  "bbq_coreen": {
-  "explication": "La tendance BBQ coréen a atteint son pic d'intérêt et la croissance s'est ralentie, ce qui indique que cette tendance est en phase de plateau. Cependant, l'intérêt persiste et pourrait se maintenir à ce niveau. Les sources et médias continuent d'attester de son intérêt.",
-  "recommandation": "Utiliser l'arôme Arôme piment croustillant. Il est au catalogue, disponible et ne comporte pas de risque de récolte élevé. Si l'arôme ne répond pas aux besoins spécifiques, il serait judicieux de développer un arôme original pour répondre aux spécificités du BBQ coréen.",
+  "explication": "La tendance du BBQ coréen est en plateau avec un pic d'intérêt déjà atteint. Google Trends montre une croissance modérée sur 5 ans, mais cette tendance s'est stabilisée ces derniers mois. Cela suggère que le marché a atteint un stade où l'intérêt reste constant, mais sans croissance significative.",
+  "recommandation": "Il est recommandé d'utiliser l'arôme 'Arôme piment croustillant' de Givaudan. Il est disponible et le risque de récolte est faible. Si une alternative est nécessaire, envisager l'arôme 'Arôme fumé naturel' qui est moins cher et aussi disponible.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:22",
-  "hash": "016877473546"
+  "genere_le": "2026-12-16T01:14",
+  "hash": "7183f46b505c"
  },
  "harissa": {
-  "explication": "La tendance de l'harissa est en déclin, avec une croissance négative sur 12 mois. Bien que l'intérêt ait été élevé en 2024, il semble que ce pic ait été atteint. Les sources de données sont fiables, ce qui confirme la tendance à la baisse.",
-  "recommandation": "Il n'y a pas de matière sous tension, donc il est recommandé de développer un arôme original pour l'harissa. Cette innovation permettrait de répondre à la demande en évolution négative.",
+  "explication": "La tendance de l'harissa est en déclin depuis 2024-09-01, avec une croissance négative sur 12 mois (-29 %). Les sources indiquent que l'intérêt maximal a été atteint, ce qui suggère que cette tendance est probablement passée son apogée.",
+  "recommandation": "Il n'y a pas de matière sous tension dans le catalogue, donc il est recommandé de développer un arôme original basé sur l'harissa pour répondre à cette tendance en déclin.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-13T20:06",
-  "hash": "b0abf6014ebd"
+  "genere_le": "2026-12-16T01:22",
+  "hash": "20b2d05ce36d"
  },
  "hojicha": {
   "explication": "La tendance hojicha a atteint son pic d'intérêt en 2024-06-001, ce qui signifie que l'intérêt pour cette boisson est probablement en déclin. La croissance de l'intérêt sur 5 ans est importante (633 %), mais la tendance est en déclin, indiquant que l'intérêt pourrait se stabiliser ou diminuer. Le faible score de durabilité (38/100) suggère que cette tendance pourrait ne pas être durable à long terme.",
@@ -119,18 +119,18 @@
   "hash": "077461003eb2"
  },
  "furikake": {
-  "explication": "La tendance du furikake est en déclin, avec une croissance historique importante mais une baisse récente. Le pic d'intérêt a été atteint en mars 2025, ce qui suggère que la tendance est passée son apogée. Les sources de données sont fiables, ce qui confirme la stabilité de cette tendance.",
-  "recommandation": "Il est préférable d'utiliser l'arôme algue nori, car il correspond directement à l'univers furikake. Si la ligne « matière sous tension » est présente, envisagez d'explorer une alternative plus polyvalente comme l'arôme umami marin (dashi), qui peut offrir une touche umami similaire à l'algue nori mais avec une meilleure faisabilité et disponibilité.",
+  "explication": "La tendance du furikake est en déclin, avec une croissance de l'intérêt qui a déjà atteint son pic en 2025-03-01. Cette tendance est probablement en phase de déclin car l'intérêt a diminué de -13% sur 12 mois, ce qui indique une perte de popularité.",
+  "recommandation": "Il est préférable d'utiliser l'arôme algue nori, car il correspond directement à l'univers furikake. Si la tendance continue son déclin, il serait judicieux de développer une alternative unique à furikake pour diversifier nos offres.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:31",
-  "hash": "a7707487793a"
+  "genere_le": "2026-12-16T01:21",
+  "hash": "ee10fa27c50b"
  },
  "parfum_solide": {
-  "explication": "La tendance du parfum solide a atteint son pic d'intérêt en 2026, ce qui suggère que la croissance est probablement en déclin. Les sous-scores indiquent une croissance modérée sur 5 ans mais une stagnation sur 12 mois, ce qui confirme la phase de plateau. La confiance des données est moyenne, donc il faut être prudent dans les prévisions.",
-  "recommandation": "Utilisez l'Accord cèdre. Il est disponible et à un coût raisonnable. Évitez l'Accord oud en raison de sa disponibilité faible et de son coût élevé. Si la tendance ne montre pas de signes de reprise, il faudra développer un nouvel arôme pour maintenir la présence de Givaudan dans ce marché.",
+  "explication": "La tendance du parfum solide a atteint son pic d'intérêt et la croissance est en décroissance, ce qui suggère que cette tendance est probablement en phase de déclin. Le score de durabilité est faible, indiquant une instabilité de la tendance.",
+  "recommandation": "Utilisez l'accord cèdre, qui est disponible et moins coûteux. Si la tendance perdure, envisagez de développer un nouvel accord pour rester compétitif.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:28",
-  "hash": "19f60a23ea8a"
+  "genere_le": "2026-12-16T01:19",
+  "hash": "7e0d055d1097"
  },
  "bakuchiol": {
   "explication": "La tendance du bakuchiol est en déclin, avec une croissance passée mais une baisse récente. Le pic d'intérêt a été atteint en avril 2023, ce qui suggère que la tendance est probablement en phase de récession. Les sources sont limitées, ce qui peut affecter la confiance dans les chiffres, mais les données sont néanmoins solides.",
@@ -140,11 +140,11 @@
   "hash": "6f5a9ec43e6f"
  },
  "miso": {
-  "explication": "La tendance miso a atteint son pic d'intérêt et est en déclin, avec une croissance de l'intérêt qui a baissé de 20% sur 12 mois. Cela suggère que cette tendance pourrait ne pas durer davantage. Les sources et la diffusion sont relativement faibles, ce qui pourrait limiter l'impact à long terme.",
-  "recommandation": "Il est recommandé d'utiliser l'arôme umami marin (dashi) car il est au catalogue, disponible et moins cher. Si la tendance persiste, développer un arôme nori pourrait être une alternative à considérer.",
+  "explication": "La tendance miso a atteint son pic d'intérêt et est en déclin, ce qui suggère que l'engouement pour ce goût umami pourrait se calmer. Cependant, l'intérêt persiste et la croissance de l'intérêt sur 5 ans reste positive, ce qui indique une certaine durabilité.",
+  "recommandation": "Utilisez l'arôme umami marin (dashi) pour capitaliser sur la tendance existante. Si la disponibilité et le coût sont des préoccupations, envisagez l'arôme algue nori comme alternative, mais veillez à surveiller de près les tendances pour éviter un risque de récolte.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:27",
-  "hash": "c811a60eb631"
+  "genere_le": "2026-12-16T01:19",
+  "hash": "80afe4065a5a"
  },
  "kombucha": {
   "explication": "La tendance du kombucha est en déclin depuis 2025-05-01, avec une croissance de l'intérêt qui a baissé de 53% sur 12 mois. Cela suggère que le pic d'intérêt a été atteint et que la tendance est en phase de déclin.",
@@ -161,11 +161,11 @@
   "hash": "1e733d87d59a"
  },
  "ceramides": {
-  "explication": "La tendance des ceramides en beauté et actifs a atteint son pic en 2026-03-01 et a connu une croissance significative sur 5 ans, mais une baisse sur 12 mois. Le score de durabilité est bas, indiquant un déclin. Les données sont cependant fiables.",
-  "recommandation": "Il n'y a pas d'arôme correspondant dans le catalogue. Il faudrait développer un arôme original pour répondre à cette tendance en pleine décrue.",
+  "explication": "La tendance des ceramides en beauté et actifs a atteint son pic en 2026-03-01 et a connu une croissance significative sur 5 ans, mais une diminution sur 12 mois. Avec un score de durabilité de 32/100, la tendance est en déclin et la confiance des données est élevée, ce qui suggère qu'il est préférable de ne pas investir trop de ressources dans cette tendance actuelle.",
+  "recommandation": "Il n'y a pas de matière sous tension dans le catalogue simulé, donc il est recommandé de développer un arôme original pour cette tendance en déclin.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:29",
-  "hash": "080f55f84d54"
+  "genere_le": "2026-12-16T01:20",
+  "hash": "5336fb4e83f1"
  },
  "surimi": {
   "explication": "La tendance sur l'arôme du surimi est en déclin depuis plusieurs années. Google Trends montre une baisse de 23% sur cinq ans et -7% sur douze mois, indiquant que cette tendance n'est pas durable. Le pic d'intérêt a été atteint le 1er juin 2023.",
@@ -182,18 +182,18 @@
   "hash": "531d0350a9a4"
  },
  "sauce_de_poisson": {
-  "explication": "La tendance de la sauce de poisson est en déclin depuis plusieurs années, avec une croissance négative constante. Le pic d'intérêt a été atteint en 2022, ce qui suggère que cette tendance est probablement passée son apogée. Les sous-scores indiquent une récurrence modérée mais une diffusion limitée, ce qui pourrait expliquer la baisse de l'intérêt.\n\nLe score de durabilité bas et le pic d'intérêt déjà atteint suggèrent que cette tendance ne va pas durer.",
-  "recommandation": "Il est recommandé d'utiliser l'arôme umami marin (dashi) de Givaudan. Bien que l'alternative algue nori soit disponible, elle présente un risque de récolte plus élevé et un coût plus élevé, ce qui n'est pas justifié par la tendance actuelle.",
+  "explication": "La tendance de la sauce de poisson est en déclin depuis plusieurs années, avec une croissance négative constante. Le pic d'intérêt a été atteint en 2022, ce qui suggère que cette tendance est probablement passée son apogée. Les sources de données sont fiables, ce qui renforce cette interprétation.",
+  "recommandation": "Il est recommandé d'utiliser l'arôme umami marin (dashi) de Givaudan. Il est disponible rapidement et à un coût plus bas que l'alternative proposée.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-14T22:30",
-  "hash": "733046f917aa"
+  "genere_le": "2026-12-16T01:21",
+  "hash": "81278dc73b99"
  },
  "yuzu": {
-  "explication": "La tendance yuzu est en déclin, avec une croissance négative sur les 5 dernières années et les 12 derniers mois. Le pic d'intérêt a été atteint en mai 2023, ce qui suggère que cette tendance est en phase descendante. La confiance des données est élevée, basée sur les sources Google Trends, Wikipedia, Google News et la presse.",
-  "recommandation": "Il est préférable d'utiliser l'arôme bergamote, qui est disponible en grande quantité et moins cher. Si la matière yuzu reste sous tension, il faudra développer un arôme yuzu pour répondre à la demande potentielle.",
+  "explication": "La tendance du yuzu est en déclin depuis plusieurs années, avec une baisse de l'intérêt constatée sur les derniers mois. Cette tendance est confirmée par les sources et les commentaires sur les réseaux sociaux. La confiance des données est élevée, basée sur les sources fiables comme Google Trends et les articles de presse.",
+  "recommandation": "Il est recommandé d'utiliser l'arôme bergamote, qui est disponible en grande quantité et moins coûteux. Si la matière yuzu reste sous tension, il faudra envisager le développement d'un arôme yuzu pour répondre à la demande potentielle.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-13T20:07",
-  "hash": "b007e8b120d5"
+  "genere_le": "2026-12-16T01:22",
+  "hash": "66aa19030f50"
  },
  "niacinamide": {
   "explication": "La tendance de l'niacinamide est en déclin, avec une croissance passée mais une baisse récente. Le pic d'intérêt a été atteint en 2026-03-01, ce qui suggère que la tendance est en phase de déclin. Les sources et médias montrent un intérêt persistant mais en diminution.",
@@ -231,11 +231,11 @@
   "hash": "73d2cd181f38"
  },
  "conserves_de_poisson": {
-  "explication": "La tendance des conserves de poisson est en croissance constante, avec un pic atteint en 2026. Cependant, la confiance des données est moyenne et les sources de diffusion limitées. Cette tendance pourrait durer si elle est soutenue par d'autres facteurs non mesurés ici.",
-  "recommandation": "Développer un arôme original pour répondre à cette nouvelle demande. Évitez de proposer une alternative basée sur une matière sous tension car elle n'est pas mentionnée.",
+  "explication": "La tendance des conserves de poisson est forte et a atteint son pic d'intérêt, ce qui suggère qu'elle pourrait se stabiliser ou même décroître. La croissance de 389% sur 5 ans et 12 mois est impressionnante, mais le pic d'intérêt ayant déjà été atteint, cela pourrait indiquer une saturation du marché.",
+  "recommandation": "Il n'y a pas de matière sous tension dans le catalogue, donc il faudrait développer un arôme original pour cette tendance.",
   "modele": "qwen2.5:7b",
-  "genere_le": "2026-12-13T20:03",
-  "hash": "28738891439d"
+  "genere_le": "2026-12-16T01:16",
+  "hash": "fb45ba74e474"
  },
  "jackfruit": {
   "explication": "La tendance du jackfruit semble en déclin depuis son pic d'intérêt en avril 2022. L'indice de croissance négatif sur les cinq dernières années et l'érosion récente (-22 % sur un an) suggèrent une perte d'intérêt des consommateurs. Les sources disponibles ne montrent aucune activité médiatique récente, ce qui conforte cette tendance.",
