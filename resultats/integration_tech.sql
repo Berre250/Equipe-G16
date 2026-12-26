@@ -1,5 +1,5 @@
 -- Vrais résultats de l'équipe Data (généré par exporter_sql_tech.py, dépôt Equipe-G16).
--- Sources : Google Trends France, Wikipedia, Google News. Collecte : 2026-12-25.
+-- Sources : Google Trends France, Wikipedia, Google News. Collecte : 2026-12-26.
 BEGIN;
 UPDATE trends SET score = 23, score_veille = 23, evolution = 0, recurrence = 37, diffusion = 40, courbe = ARRAY[55,40,36,34,34,31,32,37,34,28,34,50,54,41,38,31,45,100,49,42,38,31,43,44,56,40,45,50,39,37,34,36,38,32,39,40,51,36,36,37,40,36,38,37,38,30,42,42,49,33,32,34,40,35,30,34,32,29,30,35], simule = false WHERE id = 'yuzu';
 UPDATE trends SET score = 45, score_veille = 55, evolution = 42, recurrence = 66, diffusion = 27, courbe = ARRAY[2,0,5,5,5,3,5,5,10,8,10,15,11,16,15,15,14,11,9,10,15,12,13,17,21,16,20,24,21,20,15,19,20,23,31,37,33,33,50,41,41,30,26,30,30,28,35,68,69,69,67,100,86,56,44,40,50,59,59,67], simule = false WHERE id = 'serum-peptides';
