@@ -60,7 +60,6 @@ yuzu,yuzu,Fruits et légumes,google_trends,2026-09-01,20.75,28.7
 yuzu,yuzu,Fruits et légumes,google_trends,2026-10-01,21.75,30.1
 yuzu,yuzu,Fruits et légumes,google_trends,2026-11-01,25.2,34.9
 yuzu,yuzu,Fruits et légumes,google_trends,2026-12-01,28.33,39.2
-yuzu,yuzu,Fruits et légumes,wikipedia,2021-12-01,52867.0,52.3
 yuzu,yuzu,Fruits et légumes,wikipedia,2022-01-01,46634.0,46.2
 yuzu,yuzu,Fruits et légumes,wikipedia,2022-02-01,39857.0,39.4
 yuzu,yuzu,Fruits et légumes,wikipedia,2022-03-01,49508.0,49.0
@@ -120,6 +119,7 @@ yuzu,yuzu,Fruits et légumes,wikipedia,2026-08-01,39454.0,39.0
 yuzu,yuzu,Fruits et légumes,wikipedia,2026-09-01,33107.0,32.8
 yuzu,yuzu,Fruits et légumes,wikipedia,2026-10-01,32793.0,32.5
 yuzu,yuzu,Fruits et légumes,wikipedia,2026-11-01,31551.0,31.2
+yuzu,yuzu,Fruits et légumes,wikipedia,2026-12-01,31378.0,31.1
 sudachi,sudachi,Fruits et légumes,google_trends,2021-12-01,0.0,0.0
 sudachi,sudachi,Fruits et légumes,google_trends,2022-01-01,0.0,0.0
 sudachi,sudachi,Fruits et légumes,google_trends,2022-02-01,0.0,0.0
@@ -181,7 +181,6 @@ sudachi,sudachi,Fruits et légumes,google_trends,2026-09-01,43.5,64.7
 sudachi,sudachi,Fruits et légumes,google_trends,2026-10-01,28.0,41.6
 sudachi,sudachi,Fruits et légumes,google_trends,2026-11-01,7.2,10.7
 sudachi,sudachi,Fruits et légumes,google_trends,2026-12-01,29.33,43.6
-sudachi,sudachi,Fruits et légumes,wikipedia,2021-12-01,2993.0,5.7
 sudachi,sudachi,Fruits et légumes,wikipedia,2022-01-01,3601.0,6.9
 sudachi,sudachi,Fruits et légumes,wikipedia,2022-02-01,2564.0,4.9
 sudachi,sudachi,Fruits et légumes,wikipedia,2022-03-01,2931.0,5.6
@@ -241,6 +240,7 @@ sudachi,sudachi,Fruits et légumes,wikipedia,2026-08-01,12381.0,23.7
 sudachi,sudachi,Fruits et légumes,wikipedia,2026-09-01,6885.0,13.2
 sudachi,sudachi,Fruits et légumes,wikipedia,2026-10-01,6831.0,13.1
 sudachi,sudachi,Fruits et légumes,wikipedia,2026-11-01,5699.0,10.9
+sudachi,sudachi,Fruits et légumes,wikipedia,2026-12-01,4318.0,8.3
 ube,ube,Fruits et légumes,google_trends,2021-12-01,16.0,17.2
 ube,ube,Fruits et légumes,google_trends,2022-01-01,14.6,15.7
 ube,ube,Fruits et légumes,google_trends,2022-02-01,14.5,15.6
@@ -302,7 +302,6 @@ ube,ube,Fruits et légumes,google_trends,2026-09-01,93.0,100.0
 ube,ube,Fruits et légumes,google_trends,2026-10-01,88.75,95.4
 ube,ube,Fruits et légumes,google_trends,2026-11-01,86.2,92.7
 ube,ube,Fruits et légumes,google_trends,2026-12-01,77.67,83.5
-ube,ube,Fruits et légumes,wikipedia,2021-12-01,11044.0,31.9
 ube,ube,Fruits et légumes,wikipedia,2022-01-01,14651.0,42.3
 ube,ube,Fruits et légumes,wikipedia,2022-02-01,10819.0,31.2
 ube,ube,Fruits et légumes,wikipedia,2022-03-01,10994.0,31.7
@@ -362,6 +361,7 @@ ube,ube,Fruits et légumes,wikipedia,2026-08-01,22531.0,65.0
 ube,ube,Fruits et légumes,wikipedia,2026-09-01,23235.0,67.1
 ube,ube,Fruits et légumes,wikipedia,2026-10-01,27713.0,80.0
 ube,ube,Fruits et légumes,wikipedia,2026-11-01,21121.0,61.0
+ube,ube,Fruits et légumes,wikipedia,2026-12-01,16431.0,47.4
 pistache,pistache,Fruits et légumes,google_trends,2021-12-01,38.0,45.1
 pistache,pistache,Fruits et légumes,google_trends,2022-01-01,23.2,27.6
 pistache,pistache,Fruits et légumes,google_trends,2022-02-01,24.25,28.8
@@ -423,7 +423,6 @@ pistache,pistache,Fruits et légumes,google_trends,2026-09-01,43.75,52.0
 pistache,pistache,Fruits et légumes,google_trends,2026-10-01,34.75,41.3
 pistache,pistache,Fruits et légumes,google_trends,2026-11-01,38.2,45.4
 pistache,pistache,Fruits et légumes,google_trends,2026-12-01,62.0,73.6
-pistache,pistache,Fruits et légumes,wikipedia,2021-12-01,53003.0,75.0
 pistache,pistache,Fruits et légumes,wikipedia,2022-01-01,64427.0,91.2
 pistache,pistache,Fruits et légumes,wikipedia,2022-02-01,51987.0,73.6
 pistache,pistache,Fruits et légumes,wikipedia,2022-03-01,52951.0,75.0
@@ -483,6 +482,7 @@ pistache,pistache,Fruits et légumes,wikipedia,2026-08-01,38217.0,54.1
 pistache,pistache,Fruits et légumes,wikipedia,2026-09-01,31719.0,44.9
 pistache,pistache,Fruits et légumes,wikipedia,2026-10-01,29019.0,41.1
 pistache,pistache,Fruits et légumes,wikipedia,2026-11-01,25959.0,36.7
+pistache,pistache,Fruits et légumes,wikipedia,2026-12-01,23523.0,33.3
 calamansi,calamansi,Fruits et légumes,google_trends,2021-12-01,0.0,0.0
 calamansi,calamansi,Fruits et légumes,google_trends,2022-01-01,3.8,10.2
 calamansi,calamansi,Fruits et légumes,google_trends,2022-02-01,6.5,17.5
@@ -544,7 +544,6 @@ calamansi,calamansi,Fruits et légumes,google_trends,2026-09-01,0.0,0.0
 calamansi,calamansi,Fruits et légumes,google_trends,2026-10-01,12.0,32.3
 calamansi,calamansi,Fruits et légumes,google_trends,2026-11-01,0.0,0.0
 calamansi,calamansi,Fruits et légumes,google_trends,2026-12-01,16.67,44.8
-calamansi,calamansi,Fruits et légumes,wikipedia,2021-12-01,17649.0,43.4
 calamansi,calamansi,Fruits et légumes,wikipedia,2022-01-01,21178.0,52.1
 calamansi,calamansi,Fruits et légumes,wikipedia,2022-02-01,18923.0,46.5
 calamansi,calamansi,Fruits et légumes,wikipedia,2022-03-01,21541.0,53.0
@@ -604,6 +603,7 @@ calamansi,calamansi,Fruits et légumes,wikipedia,2026-08-01,17868.0,43.9
 calamansi,calamansi,Fruits et légumes,wikipedia,2026-09-01,17116.0,42.1
 calamansi,calamansi,Fruits et légumes,wikipedia,2026-10-01,16066.0,39.5
 calamansi,calamansi,Fruits et légumes,wikipedia,2026-11-01,14551.0,35.8
+calamansi,calamansi,Fruits et légumes,wikipedia,2026-12-01,12746.0,31.3
 jackfruit,jackfruit,Fruits et légumes,google_trends,2021-12-01,8.0,24.4
 jackfruit,jackfruit,Fruits et légumes,google_trends,2022-01-01,4.4,13.4
 jackfruit,jackfruit,Fruits et légumes,google_trends,2022-02-01,8.25,25.2
@@ -665,7 +665,6 @@ jackfruit,jackfruit,Fruits et légumes,google_trends,2026-09-01,6.5,19.8
 jackfruit,jackfruit,Fruits et légumes,google_trends,2026-10-01,5.75,17.6
 jackfruit,jackfruit,Fruits et légumes,google_trends,2026-11-01,8.4,25.6
 jackfruit,jackfruit,Fruits et légumes,google_trends,2026-12-01,7.0,21.4
-jackfruit,jackfruit,Fruits et légumes,wikipedia,2021-12-01,66111.0,51.1
 jackfruit,jackfruit,Fruits et légumes,wikipedia,2022-01-01,78441.0,60.6
 jackfruit,jackfruit,Fruits et légumes,wikipedia,2022-02-01,73485.0,56.8
 jackfruit,jackfruit,Fruits et légumes,wikipedia,2022-03-01,85396.0,66.0
@@ -725,6 +724,7 @@ jackfruit,jackfruit,Fruits et légumes,wikipedia,2026-08-01,34885.0,27.0
 jackfruit,jackfruit,Fruits et légumes,wikipedia,2026-09-01,31854.0,24.6
 jackfruit,jackfruit,Fruits et légumes,wikipedia,2026-10-01,29657.0,22.9
 jackfruit,jackfruit,Fruits et légumes,wikipedia,2026-11-01,29673.0,22.9
+jackfruit,jackfruit,Fruits et légumes,wikipedia,2026-12-01,23926.0,18.5
 gochujang,gochujang,Saveurs grillées,google_trends,2021-12-01,19.0,24.1
 gochujang,gochujang,Saveurs grillées,google_trends,2022-01-01,25.0,31.6
 gochujang,gochujang,Saveurs grillées,google_trends,2022-02-01,26.75,33.9
@@ -786,7 +786,6 @@ gochujang,gochujang,Saveurs grillées,google_trends,2026-09-01,57.25,72.5
 gochujang,gochujang,Saveurs grillées,google_trends,2026-10-01,59.5,75.3
 gochujang,gochujang,Saveurs grillées,google_trends,2026-11-01,72.0,91.1
 gochujang,gochujang,Saveurs grillées,google_trends,2026-12-01,60.33,76.4
-gochujang,gochujang,Saveurs grillées,wikipedia,2021-12-01,24706.0,45.4
 gochujang,gochujang,Saveurs grillées,wikipedia,2022-01-01,34616.0,63.6
 gochujang,gochujang,Saveurs grillées,wikipedia,2022-02-01,29693.0,54.6
 gochujang,gochujang,Saveurs grillées,wikipedia,2022-03-01,28848.0,53.0
@@ -846,6 +845,7 @@ gochujang,gochujang,Saveurs grillées,wikipedia,2026-08-01,20506.0,37.7
 gochujang,gochujang,Saveurs grillées,wikipedia,2026-09-01,21075.0,38.7
 gochujang,gochujang,Saveurs grillées,wikipedia,2026-10-01,20799.0,38.2
 gochujang,gochujang,Saveurs grillées,wikipedia,2026-11-01,19714.0,36.2
+gochujang,gochujang,Saveurs grillées,wikipedia,2026-12-01,16603.0,30.5
 bbq_coreen,BBQ coréen,Saveurs grillées,google_trends,2021-12-01,0.0,0.0
 bbq_coreen,BBQ coréen,Saveurs grillées,google_trends,2022-01-01,41.2,60.8
 bbq_coreen,BBQ coréen,Saveurs grillées,google_trends,2022-02-01,37.0,54.6
@@ -907,7 +907,6 @@ bbq_coreen,BBQ coréen,Saveurs grillées,google_trends,2026-09-01,46.75,69.0
 bbq_coreen,BBQ coréen,Saveurs grillées,google_trends,2026-10-01,46.5,68.6
 bbq_coreen,BBQ coréen,Saveurs grillées,google_trends,2026-11-01,24.4,36.0
 bbq_coreen,BBQ coréen,Saveurs grillées,google_trends,2026-12-01,67.75,100.0
-bbq_coreen,BBQ coréen,Saveurs grillées,wikipedia,2021-12-01,9646.0,67.0
 bbq_coreen,BBQ coréen,Saveurs grillées,wikipedia,2022-01-01,10030.0,69.6
 bbq_coreen,BBQ coréen,Saveurs grillées,wikipedia,2022-02-01,8934.0,62.0
 bbq_coreen,BBQ coréen,Saveurs grillées,wikipedia,2022-03-01,9765.0,67.8
@@ -967,6 +966,7 @@ bbq_coreen,BBQ coréen,Saveurs grillées,wikipedia,2026-08-01,5180.0,36.0
 bbq_coreen,BBQ coréen,Saveurs grillées,wikipedia,2026-09-01,4669.0,32.4
 bbq_coreen,BBQ coréen,Saveurs grillées,wikipedia,2026-10-01,4785.0,33.2
 bbq_coreen,BBQ coréen,Saveurs grillées,wikipedia,2026-11-01,5507.0,38.2
+bbq_coreen,BBQ coréen,Saveurs grillées,wikipedia,2026-12-01,4907.0,34.1
 saveur_fumee,saveur fumée,Saveurs grillées,google_trends,2021-12-01,0.0,0.0
 saveur_fumee,saveur fumée,Saveurs grillées,google_trends,2022-01-01,0.0,0.0
 saveur_fumee,saveur fumée,Saveurs grillées,google_trends,2022-02-01,0.0,0.0
@@ -1089,66 +1089,66 @@ chili_crisp,chili crisp,Saveurs grillées,google_trends,2026-09-01,0.0,0.0
 chili_crisp,chili crisp,Saveurs grillées,google_trends,2026-10-01,0.0,0.0
 chili_crisp,chili crisp,Saveurs grillées,google_trends,2026-11-01,0.0,0.0
 chili_crisp,chili crisp,Saveurs grillées,google_trends,2026-12-01,16.5,66.0
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2021-12-01,12359.0,100.0
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-01-01,2082.0,16.8
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-02-01,1834.0,14.8
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-03-01,1629.0,13.2
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-04-01,1827.0,14.8
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-05-01,2543.0,20.6
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-06-01,1813.0,14.7
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-07-01,1933.0,15.6
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-08-01,2243.0,18.1
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-09-01,2127.0,17.2
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-10-01,3349.0,27.1
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-11-01,3034.0,24.5
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-12-01,2725.0,22.0
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-01-01,2882.0,23.3
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-02-01,2361.0,19.1
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-03-01,3061.0,24.8
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-04-01,2355.0,19.1
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-05-01,2903.0,23.5
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-06-01,3112.0,25.2
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-07-01,3346.0,27.1
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-08-01,3449.0,27.9
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-09-01,2705.0,21.9
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-10-01,3080.0,24.9
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-11-01,2755.0,22.3
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-12-01,2528.0,20.5
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-01-01,3889.0,31.5
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-02-01,2957.0,23.9
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-03-01,3295.0,26.7
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-04-01,8462.0,68.5
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-05-01,4464.0,36.1
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-06-01,4139.0,33.5
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-07-01,3892.0,31.5
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-08-01,4746.0,38.4
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-09-01,5920.0,47.9
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-10-01,7625.0,61.7
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-11-01,6402.0,51.8
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-12-01,5922.0,47.9
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-01-01,9335.0,75.5
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-02-01,7116.0,57.6
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-03-01,6473.0,52.4
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-04-01,5439.0,44.0
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-05-01,6346.0,51.3
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-06-01,7244.0,58.6
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-07-01,7914.0,64.0
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-08-01,8253.0,66.8
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-09-01,6094.0,49.3
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-10-01,5622.0,45.5
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-11-01,5274.0,42.7
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-12-01,4301.0,34.8
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-01-01,5270.0,42.6
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-02-01,4550.0,36.8
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-03-01,4526.0,36.6
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-04-01,3926.0,31.8
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-05-01,4378.0,35.4
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-06-01,3822.0,30.9
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-07-01,4035.0,32.6
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-08-01,4620.0,37.4
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-09-01,4332.0,35.1
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-10-01,4196.0,34.0
-chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-11-01,3898.0,31.5
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-01-01,2082.0,22.3
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-02-01,1834.0,19.6
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-03-01,1629.0,17.5
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-04-01,1827.0,19.6
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-05-01,2543.0,27.2
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-06-01,1813.0,19.4
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-07-01,1933.0,20.7
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-08-01,2243.0,24.0
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-09-01,2127.0,22.8
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-10-01,3349.0,35.9
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-11-01,3034.0,32.5
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2022-12-01,2725.0,29.2
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-01-01,2882.0,30.9
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-02-01,2361.0,25.3
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-03-01,3061.0,32.8
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-04-01,2355.0,25.2
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-05-01,2903.0,31.1
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-06-01,3112.0,33.3
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-07-01,3346.0,35.8
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-08-01,3449.0,36.9
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-09-01,2705.0,29.0
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-10-01,3080.0,33.0
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-11-01,2755.0,29.5
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2023-12-01,2528.0,27.1
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-01-01,3889.0,41.7
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-02-01,2957.0,31.7
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-03-01,3295.0,35.3
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-04-01,8462.0,90.6
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-05-01,4464.0,47.8
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-06-01,4139.0,44.3
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-07-01,3892.0,41.7
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-08-01,4746.0,50.8
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-09-01,5920.0,63.4
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-10-01,7625.0,81.7
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-11-01,6402.0,68.6
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2024-12-01,5922.0,63.4
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-01-01,9335.0,100.0
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-02-01,7116.0,76.2
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-03-01,6473.0,69.3
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-04-01,5439.0,58.3
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-05-01,6346.0,68.0
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-06-01,7244.0,77.6
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-07-01,7914.0,84.8
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-08-01,8253.0,88.4
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-09-01,6094.0,65.3
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-10-01,5622.0,60.2
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-11-01,5274.0,56.5
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2025-12-01,4301.0,46.1
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-01-01,5270.0,56.5
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-02-01,4550.0,48.7
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-03-01,4526.0,48.5
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-04-01,3926.0,42.1
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-05-01,4378.0,46.9
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-06-01,3822.0,40.9
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-07-01,4035.0,43.2
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-08-01,4620.0,49.5
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-09-01,4332.0,46.4
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-10-01,4196.0,44.9
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-11-01,3898.0,41.8
+chili_crisp,chili crisp,Saveurs grillées,wikipedia,2026-12-01,3375.0,36.2
 yakitori,yakitori,Saveurs grillées,google_trends,2021-12-01,44.0,51.6
 yakitori,yakitori,Saveurs grillées,google_trends,2022-01-01,52.0,61.0
 yakitori,yakitori,Saveurs grillées,google_trends,2022-02-01,53.5,62.8
@@ -1210,7 +1210,6 @@ yakitori,yakitori,Saveurs grillées,google_trends,2026-09-01,41.5,48.7
 yakitori,yakitori,Saveurs grillées,google_trends,2026-10-01,32.75,38.4
 yakitori,yakitori,Saveurs grillées,google_trends,2026-11-01,31.2,36.6
 yakitori,yakitori,Saveurs grillées,google_trends,2026-12-01,33.0,38.7
-yakitori,yakitori,Saveurs grillées,wikipedia,2021-12-01,11600.0,56.2
 yakitori,yakitori,Saveurs grillées,wikipedia,2022-01-01,12970.0,62.8
 yakitori,yakitori,Saveurs grillées,wikipedia,2022-02-01,12317.0,59.7
 yakitori,yakitori,Saveurs grillées,wikipedia,2022-03-01,12253.0,59.4
@@ -1270,6 +1269,7 @@ yakitori,yakitori,Saveurs grillées,wikipedia,2026-08-01,9295.0,45.0
 yakitori,yakitori,Saveurs grillées,wikipedia,2026-09-01,8789.0,42.6
 yakitori,yakitori,Saveurs grillées,wikipedia,2026-10-01,8767.0,42.5
 yakitori,yakitori,Saveurs grillées,wikipedia,2026-11-01,8343.0,40.4
+yakitori,yakitori,Saveurs grillées,wikipedia,2026-12-01,7409.0,35.9
 algues_nori,algues nori,Produits de la mer,google_trends,2021-12-01,0.0,0.0
 algues_nori,algues nori,Produits de la mer,google_trends,2022-01-01,0.0,0.0
 algues_nori,algues nori,Produits de la mer,google_trends,2022-02-01,11.75,31.2
@@ -1331,7 +1331,6 @@ algues_nori,algues nori,Produits de la mer,google_trends,2026-09-01,0.0,0.0
 algues_nori,algues nori,Produits de la mer,google_trends,2026-10-01,19.25,51.2
 algues_nori,algues nori,Produits de la mer,google_trends,2026-11-01,0.0,0.0
 algues_nori,algues nori,Produits de la mer,google_trends,2026-12-01,22.25,59.2
-algues_nori,algues nori,Produits de la mer,wikipedia,2021-12-01,12853.0,59.4
 algues_nori,algues nori,Produits de la mer,wikipedia,2022-01-01,15194.0,70.2
 algues_nori,algues nori,Produits de la mer,wikipedia,2022-02-01,12896.0,59.6
 algues_nori,algues nori,Produits de la mer,wikipedia,2022-03-01,13441.0,62.1
@@ -1391,68 +1390,68 @@ algues_nori,algues nori,Produits de la mer,wikipedia,2026-08-01,11575.0,53.5
 algues_nori,algues nori,Produits de la mer,wikipedia,2026-09-01,10353.0,47.8
 algues_nori,algues nori,Produits de la mer,wikipedia,2026-10-01,9600.0,44.3
 algues_nori,algues nori,Produits de la mer,wikipedia,2026-11-01,8505.0,39.3
-surimi,surimi,Produits de la mer,google_trends,2021-12-01,64.0,72.3
-surimi,surimi,Produits de la mer,google_trends,2022-01-01,37.2,42.0
-surimi,surimi,Produits de la mer,google_trends,2022-02-01,42.25,47.7
-surimi,surimi,Produits de la mer,google_trends,2022-03-01,45.75,51.7
-surimi,surimi,Produits de la mer,google_trends,2022-04-01,54.25,61.3
-surimi,surimi,Produits de la mer,google_trends,2022-05-01,67.6,76.4
-surimi,surimi,Produits de la mer,google_trends,2022-06-01,75.75,85.6
-surimi,surimi,Produits de la mer,google_trends,2022-07-01,85.6,96.7
-surimi,surimi,Produits de la mer,google_trends,2022-08-01,67.25,76.0
-surimi,surimi,Produits de la mer,google_trends,2022-09-01,50.5,57.1
-surimi,surimi,Produits de la mer,google_trends,2022-10-01,43.2,48.8
-surimi,surimi,Produits de la mer,google_trends,2022-11-01,43.75,49.4
-surimi,surimi,Produits de la mer,google_trends,2022-12-01,66.5,75.1
-surimi,surimi,Produits de la mer,google_trends,2023-01-01,41.8,47.2
-surimi,surimi,Produits de la mer,google_trends,2023-02-01,45.25,51.1
-surimi,surimi,Produits de la mer,google_trends,2023-03-01,49.0,55.4
-surimi,surimi,Produits de la mer,google_trends,2023-04-01,54.2,61.2
-surimi,surimi,Produits de la mer,google_trends,2023-05-01,67.5,76.3
-surimi,surimi,Produits de la mer,google_trends,2023-06-01,88.5,100.0
-surimi,surimi,Produits de la mer,google_trends,2023-07-01,68.4,77.3
-surimi,surimi,Produits de la mer,google_trends,2023-08-01,63.0,71.2
-surimi,surimi,Produits de la mer,google_trends,2023-09-01,47.75,54.0
-surimi,surimi,Produits de la mer,google_trends,2023-10-01,38.2,43.2
-surimi,surimi,Produits de la mer,google_trends,2023-11-01,34.75,39.3
-surimi,surimi,Produits de la mer,google_trends,2023-12-01,51.6,58.3
-surimi,surimi,Produits de la mer,google_trends,2024-01-01,37.0,41.8
-surimi,surimi,Produits de la mer,google_trends,2024-02-01,40.0,45.2
-surimi,surimi,Produits de la mer,google_trends,2024-03-01,42.4,47.9
-surimi,surimi,Produits de la mer,google_trends,2024-04-01,44.0,49.7
-surimi,surimi,Produits de la mer,google_trends,2024-05-01,46.25,52.3
-surimi,surimi,Produits de la mer,google_trends,2024-06-01,49.0,55.4
-surimi,surimi,Produits de la mer,google_trends,2024-07-01,56.25,63.6
-surimi,surimi,Produits de la mer,google_trends,2024-08-01,55.75,63.0
-surimi,surimi,Produits de la mer,google_trends,2024-09-01,36.6,41.4
-surimi,surimi,Produits de la mer,google_trends,2024-10-01,33.25,37.6
-surimi,surimi,Produits de la mer,google_trends,2024-11-01,29.75,33.6
-surimi,surimi,Produits de la mer,google_trends,2024-12-01,43.6,49.3
-surimi,surimi,Produits de la mer,google_trends,2025-01-01,28.75,32.5
-surimi,surimi,Produits de la mer,google_trends,2025-02-01,32.75,37.0
-surimi,surimi,Produits de la mer,google_trends,2025-03-01,37.2,42.0
-surimi,surimi,Produits de la mer,google_trends,2025-04-01,45.25,51.1
-surimi,surimi,Produits de la mer,google_trends,2025-05-01,49.75,56.2
-surimi,surimi,Produits de la mer,google_trends,2025-06-01,65.4,73.9
-surimi,surimi,Produits de la mer,google_trends,2025-07-01,60.25,68.1
-surimi,surimi,Produits de la mer,google_trends,2025-08-01,50.2,56.7
-surimi,surimi,Produits de la mer,google_trends,2025-09-01,35.5,40.1
-surimi,surimi,Produits de la mer,google_trends,2025-10-01,31.0,35.0
-surimi,surimi,Produits de la mer,google_trends,2025-11-01,29.4,33.2
-surimi,surimi,Produits de la mer,google_trends,2025-12-01,47.75,54.0
-surimi,surimi,Produits de la mer,google_trends,2026-01-01,28.5,32.2
-surimi,surimi,Produits de la mer,google_trends,2026-02-01,30.25,34.2
-surimi,surimi,Produits de la mer,google_trends,2026-03-01,37.2,42.0
-surimi,surimi,Produits de la mer,google_trends,2026-04-01,45.25,51.1
-surimi,surimi,Produits de la mer,google_trends,2026-05-01,54.4,61.5
-surimi,surimi,Produits de la mer,google_trends,2026-06-01,65.0,73.4
-surimi,surimi,Produits de la mer,google_trends,2026-07-01,63.75,72.0
-surimi,surimi,Produits de la mer,google_trends,2026-08-01,52.8,59.7
-surimi,surimi,Produits de la mer,google_trends,2026-09-01,40.5,45.8
-surimi,surimi,Produits de la mer,google_trends,2026-10-01,32.5,36.7
-surimi,surimi,Produits de la mer,google_trends,2026-11-01,30.2,34.1
-surimi,surimi,Produits de la mer,google_trends,2026-12-01,47.25,53.4
-surimi,surimi,Produits de la mer,wikipedia,2021-12-01,21076.0,65.6
+algues_nori,algues nori,Produits de la mer,wikipedia,2026-12-01,8020.0,37.1
+surimi,surimi,Produits de la mer,google_trends,2021-12-01,63.0,72.0
+surimi,surimi,Produits de la mer,google_trends,2022-01-01,36.8,42.1
+surimi,surimi,Produits de la mer,google_trends,2022-02-01,42.25,48.3
+surimi,surimi,Produits de la mer,google_trends,2022-03-01,45.75,52.3
+surimi,surimi,Produits de la mer,google_trends,2022-04-01,55.25,63.1
+surimi,surimi,Produits de la mer,google_trends,2022-05-01,67.2,76.8
+surimi,surimi,Produits de la mer,google_trends,2022-06-01,75.25,86.0
+surimi,surimi,Produits de la mer,google_trends,2022-07-01,85.8,98.1
+surimi,surimi,Produits de la mer,google_trends,2022-08-01,67.0,76.6
+surimi,surimi,Produits de la mer,google_trends,2022-09-01,50.75,58.0
+surimi,surimi,Produits de la mer,google_trends,2022-10-01,42.4,48.5
+surimi,surimi,Produits de la mer,google_trends,2022-11-01,44.5,50.9
+surimi,surimi,Produits de la mer,google_trends,2022-12-01,66.25,75.7
+surimi,surimi,Produits de la mer,google_trends,2023-01-01,41.4,47.3
+surimi,surimi,Produits de la mer,google_trends,2023-02-01,45.5,52.0
+surimi,surimi,Produits de la mer,google_trends,2023-03-01,48.5,55.4
+surimi,surimi,Produits de la mer,google_trends,2023-04-01,54.0,61.7
+surimi,surimi,Produits de la mer,google_trends,2023-05-01,67.25,76.9
+surimi,surimi,Produits de la mer,google_trends,2023-06-01,87.5,100.0
+surimi,surimi,Produits de la mer,google_trends,2023-07-01,69.0,78.9
+surimi,surimi,Produits de la mer,google_trends,2023-08-01,63.0,72.0
+surimi,surimi,Produits de la mer,google_trends,2023-09-01,47.0,53.7
+surimi,surimi,Produits de la mer,google_trends,2023-10-01,38.0,43.4
+surimi,surimi,Produits de la mer,google_trends,2023-11-01,34.0,38.9
+surimi,surimi,Produits de la mer,google_trends,2023-12-01,51.6,59.0
+surimi,surimi,Produits de la mer,google_trends,2024-01-01,37.0,42.3
+surimi,surimi,Produits de la mer,google_trends,2024-02-01,39.5,45.1
+surimi,surimi,Produits de la mer,google_trends,2024-03-01,42.2,48.2
+surimi,surimi,Produits de la mer,google_trends,2024-04-01,43.25,49.4
+surimi,surimi,Produits de la mer,google_trends,2024-05-01,46.25,52.9
+surimi,surimi,Produits de la mer,google_trends,2024-06-01,48.6,55.5
+surimi,surimi,Produits de la mer,google_trends,2024-07-01,56.25,64.3
+surimi,surimi,Produits de la mer,google_trends,2024-08-01,56.25,64.3
+surimi,surimi,Produits de la mer,google_trends,2024-09-01,36.8,42.1
+surimi,surimi,Produits de la mer,google_trends,2024-10-01,33.0,37.7
+surimi,surimi,Produits de la mer,google_trends,2024-11-01,30.25,34.6
+surimi,surimi,Produits de la mer,google_trends,2024-12-01,43.2,49.4
+surimi,surimi,Produits de la mer,google_trends,2025-01-01,28.5,32.6
+surimi,surimi,Produits de la mer,google_trends,2025-02-01,32.75,37.4
+surimi,surimi,Produits de la mer,google_trends,2025-03-01,38.2,43.7
+surimi,surimi,Produits de la mer,google_trends,2025-04-01,45.5,52.0
+surimi,surimi,Produits de la mer,google_trends,2025-05-01,49.25,56.3
+surimi,surimi,Produits de la mer,google_trends,2025-06-01,65.8,75.2
+surimi,surimi,Produits de la mer,google_trends,2025-07-01,60.5,69.1
+surimi,surimi,Produits de la mer,google_trends,2025-08-01,50.6,57.8
+surimi,surimi,Produits de la mer,google_trends,2025-09-01,34.75,39.7
+surimi,surimi,Produits de la mer,google_trends,2025-10-01,31.25,35.7
+surimi,surimi,Produits de la mer,google_trends,2025-11-01,28.4,32.5
+surimi,surimi,Produits de la mer,google_trends,2025-12-01,48.0,54.9
+surimi,surimi,Produits de la mer,google_trends,2026-01-01,28.25,32.3
+surimi,surimi,Produits de la mer,google_trends,2026-02-01,30.5,34.9
+surimi,surimi,Produits de la mer,google_trends,2026-03-01,37.2,42.5
+surimi,surimi,Produits de la mer,google_trends,2026-04-01,44.75,51.1
+surimi,surimi,Produits de la mer,google_trends,2026-05-01,55.0,62.9
+surimi,surimi,Produits de la mer,google_trends,2026-06-01,65.25,74.6
+surimi,surimi,Produits de la mer,google_trends,2026-07-01,63.25,72.3
+surimi,surimi,Produits de la mer,google_trends,2026-08-01,52.4,59.9
+surimi,surimi,Produits de la mer,google_trends,2026-09-01,40.0,45.7
+surimi,surimi,Produits de la mer,google_trends,2026-10-01,32.25,36.9
+surimi,surimi,Produits de la mer,google_trends,2026-11-01,29.4,33.6
+surimi,surimi,Produits de la mer,google_trends,2026-12-01,48.5,55.4
 surimi,surimi,Produits de la mer,wikipedia,2022-01-01,23246.0,72.3
 surimi,surimi,Produits de la mer,wikipedia,2022-02-01,20044.0,62.4
 surimi,surimi,Produits de la mer,wikipedia,2022-03-01,20845.0,64.9
@@ -1512,68 +1511,68 @@ surimi,surimi,Produits de la mer,wikipedia,2026-08-01,13998.0,43.6
 surimi,surimi,Produits de la mer,wikipedia,2026-09-01,13217.0,41.1
 surimi,surimi,Produits de la mer,wikipedia,2026-10-01,12272.0,38.2
 surimi,surimi,Produits de la mer,wikipedia,2026-11-01,12149.0,37.8
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2021-12-01,55.0,81.2
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-01-01,32.4,47.8
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-02-01,34.25,50.6
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-03-01,34.25,50.6
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-04-01,35.0,51.7
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-05-01,25.8,38.1
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-06-01,26.25,38.7
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-07-01,24.4,36.0
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-08-01,28.75,42.4
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-09-01,29.0,42.8
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-10-01,34.2,50.5
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-11-01,37.5,55.4
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-12-01,67.75,100.0
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-01-01,35.4,52.3
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-02-01,36.5,53.9
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-03-01,34.25,50.6
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-04-01,34.4,50.8
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-05-01,29.0,42.8
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-06-01,23.75,35.1
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-07-01,24.8,36.6
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-08-01,26.5,39.1
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-09-01,25.75,38.0
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-10-01,28.6,42.2
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-11-01,36.25,53.5
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-12-01,56.4,83.2
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-01-01,26.5,39.1
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-02-01,27.25,40.2
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-03-01,32.0,47.2
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-04-01,26.5,39.1
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-05-01,27.25,40.2
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-06-01,20.8,30.7
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-07-01,21.75,32.1
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-08-01,22.25,32.8
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-09-01,24.2,35.7
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-10-01,27.25,40.2
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-11-01,30.75,45.4
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-12-01,52.0,76.8
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-01-01,28.5,42.1
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-02-01,30.5,45.0
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-03-01,29.6,43.7
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-04-01,27.5,40.6
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-05-01,25.5,37.6
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-06-01,18.6,27.5
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-07-01,23.75,35.1
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-08-01,23.8,35.1
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-09-01,25.0,36.9
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-10-01,24.75,36.5
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-11-01,33.2,49.0
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-12-01,51.25,75.6
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-01-01,27.75,41.0
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-02-01,29.75,43.9
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-03-01,30.8,45.5
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-04-01,24.0,35.4
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-05-01,21.8,32.2
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-06-01,20.75,30.6
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-07-01,18.5,27.3
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-08-01,25.6,37.8
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-09-01,26.25,38.7
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-10-01,26.75,39.5
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-11-01,29.2,43.1
-sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-12-01,50.75,74.9
-sauce_de_poisson,sauce de poisson,Produits de la mer,wikipedia,2021-12-01,14707.0,56.0
+surimi,surimi,Produits de la mer,wikipedia,2026-12-01,10791.0,33.6
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2021-12-01,55.0,80.6
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-01-01,32.8,48.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-02-01,36.0,52.7
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-03-01,35.0,51.3
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-04-01,36.25,53.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-05-01,25.8,37.8
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-06-01,26.75,39.2
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-07-01,25.0,36.6
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-08-01,29.0,42.5
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-09-01,28.5,41.8
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-10-01,34.0,49.8
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-11-01,37.0,54.2
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2022-12-01,68.25,100.0
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-01-01,36.4,53.3
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-02-01,37.25,54.6
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-03-01,35.25,51.6
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-04-01,34.6,50.7
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-05-01,30.0,44.0
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-06-01,25.0,36.6
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-07-01,25.2,36.9
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-08-01,26.0,38.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-09-01,26.0,38.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-10-01,29.2,42.8
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-11-01,37.25,54.6
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2023-12-01,57.0,83.5
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-01-01,26.75,39.2
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-02-01,28.0,41.0
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-03-01,32.4,47.5
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-04-01,27.75,40.7
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-05-01,28.25,41.4
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-06-01,20.8,30.5
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-07-01,21.5,31.5
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-08-01,23.75,34.8
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-09-01,24.6,36.0
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-10-01,26.25,38.5
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-11-01,31.75,46.5
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2024-12-01,52.4,76.8
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-01-01,29.0,42.5
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-02-01,30.75,45.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-03-01,31.4,46.0
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-04-01,27.5,40.3
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-05-01,26.5,38.8
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-06-01,19.4,28.4
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-07-01,23.25,34.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-08-01,24.0,35.2
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-09-01,26.75,39.2
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-10-01,23.25,34.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-11-01,33.2,48.6
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2025-12-01,53.0,77.7
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-01-01,26.75,39.2
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-02-01,30.75,45.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-03-01,30.8,45.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-04-01,23.25,34.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-05-01,22.8,33.4
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-06-01,21.5,31.5
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-07-01,18.5,27.1
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-08-01,24.2,35.5
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-09-01,25.5,37.4
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-10-01,27.25,39.9
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-11-01,29.8,43.7
+sauce_de_poisson,sauce de poisson,Produits de la mer,google_trends,2026-12-01,53.75,78.8
 sauce_de_poisson,sauce de poisson,Produits de la mer,wikipedia,2022-01-01,18460.0,70.3
 sauce_de_poisson,sauce de poisson,Produits de la mer,wikipedia,2022-02-01,16694.0,63.5
 sauce_de_poisson,sauce de poisson,Produits de la mer,wikipedia,2022-03-01,17703.0,67.4
@@ -1633,6 +1632,7 @@ sauce_de_poisson,sauce de poisson,Produits de la mer,wikipedia,2026-08-01,10670.
 sauce_de_poisson,sauce de poisson,Produits de la mer,wikipedia,2026-09-01,10949.0,41.7
 sauce_de_poisson,sauce de poisson,Produits de la mer,wikipedia,2026-10-01,10309.0,39.2
 sauce_de_poisson,sauce de poisson,Produits de la mer,wikipedia,2026-11-01,8986.0,34.2
+sauce_de_poisson,sauce de poisson,Produits de la mer,wikipedia,2026-12-01,8947.0,34.0
 conserves_de_poisson,conserves de poisson,Produits de la mer,google_trends,2021-12-01,0.0,0.0
 conserves_de_poisson,conserves de poisson,Produits de la mer,google_trends,2022-01-01,0.0,0.0
 conserves_de_poisson,conserves de poisson,Produits de la mer,google_trends,2022-02-01,0.0,0.0
@@ -1694,68 +1694,67 @@ conserves_de_poisson,conserves de poisson,Produits de la mer,google_trends,2026-
 conserves_de_poisson,conserves de poisson,Produits de la mer,google_trends,2026-10-01,0.0,0.0
 conserves_de_poisson,conserves de poisson,Produits de la mer,google_trends,2026-11-01,0.0,0.0
 conserves_de_poisson,conserves de poisson,Produits de la mer,google_trends,2026-12-01,25.0,100.0
-miso,miso,Ingrédients de cuisine,google_trends,2021-12-01,33.0,38.0
-miso,miso,Ingrédients de cuisine,google_trends,2022-01-01,33.8,39.0
-miso,miso,Ingrédients de cuisine,google_trends,2022-02-01,31.0,35.7
-miso,miso,Ingrédients de cuisine,google_trends,2022-03-01,29.0,33.4
-miso,miso,Ingrédients de cuisine,google_trends,2022-04-01,26.0,30.0
-miso,miso,Ingrédients de cuisine,google_trends,2022-05-01,20.4,23.5
+miso,miso,Ingrédients de cuisine,google_trends,2021-12-01,33.0,37.9
+miso,miso,Ingrédients de cuisine,google_trends,2022-01-01,34.0,39.1
+miso,miso,Ingrédients de cuisine,google_trends,2022-02-01,31.5,36.2
+miso,miso,Ingrédients de cuisine,google_trends,2022-03-01,29.25,33.6
+miso,miso,Ingrédients de cuisine,google_trends,2022-04-01,26.75,30.7
+miso,miso,Ingrédients de cuisine,google_trends,2022-05-01,20.8,23.9
 miso,miso,Ingrédients de cuisine,google_trends,2022-06-01,20.25,23.3
-miso,miso,Ingrédients de cuisine,google_trends,2022-07-01,20.2,23.3
-miso,miso,Ingrédients de cuisine,google_trends,2022-08-01,24.75,28.5
-miso,miso,Ingrédients de cuisine,google_trends,2022-09-01,28.75,33.1
-miso,miso,Ingrédients de cuisine,google_trends,2022-10-01,34.4,39.7
-miso,miso,Ingrédients de cuisine,google_trends,2022-11-01,29.75,34.3
-miso,miso,Ingrédients de cuisine,google_trends,2022-12-01,45.5,52.4
-miso,miso,Ingrédients de cuisine,google_trends,2023-01-01,35.8,41.3
-miso,miso,Ingrédients de cuisine,google_trends,2023-02-01,33.25,38.3
-miso,miso,Ingrédients de cuisine,google_trends,2023-03-01,29.75,34.3
-miso,miso,Ingrédients de cuisine,google_trends,2023-04-01,29.0,33.4
-miso,miso,Ingrédients de cuisine,google_trends,2023-05-01,25.75,29.7
-miso,miso,Ingrédients de cuisine,google_trends,2023-06-01,21.25,24.5
-miso,miso,Ingrédients de cuisine,google_trends,2023-07-01,22.4,25.8
-miso,miso,Ingrédients de cuisine,google_trends,2023-08-01,26.25,30.3
-miso,miso,Ingrédients de cuisine,google_trends,2023-09-01,25.25,29.1
-miso,miso,Ingrédients de cuisine,google_trends,2023-10-01,30.6,35.3
-miso,miso,Ingrédients de cuisine,google_trends,2023-11-01,36.5,42.1
-miso,miso,Ingrédients de cuisine,google_trends,2023-12-01,41.2,47.5
-miso,miso,Ingrédients de cuisine,google_trends,2024-01-01,38.75,44.7
-miso,miso,Ingrédients de cuisine,google_trends,2024-02-01,39.5,45.5
-miso,miso,Ingrédients de cuisine,google_trends,2024-03-01,39.0,45.0
-miso,miso,Ingrédients de cuisine,google_trends,2024-04-01,34.5,39.8
-miso,miso,Ingrédients de cuisine,google_trends,2024-05-01,35.75,41.2
-miso,miso,Ingrédients de cuisine,google_trends,2024-06-01,27.0,31.1
-miso,miso,Ingrédients de cuisine,google_trends,2024-07-01,23.25,26.8
-miso,miso,Ingrédients de cuisine,google_trends,2024-08-01,27.75,32.0
-miso,miso,Ingrédients de cuisine,google_trends,2024-09-01,36.6,42.2
-miso,miso,Ingrédients de cuisine,google_trends,2024-10-01,45.5,52.4
-miso,miso,Ingrédients de cuisine,google_trends,2024-11-01,41.75,48.1
-miso,miso,Ingrédients de cuisine,google_trends,2024-12-01,46.8,53.9
-miso,miso,Ingrédients de cuisine,google_trends,2025-01-01,49.25,56.8
-miso,miso,Ingrédients de cuisine,google_trends,2025-02-01,47.5,54.8
-miso,miso,Ingrédients de cuisine,google_trends,2025-03-01,38.6,44.5
-miso,miso,Ingrédients de cuisine,google_trends,2025-04-01,37.25,42.9
-miso,miso,Ingrédients de cuisine,google_trends,2025-05-01,33.5,38.6
-miso,miso,Ingrédients de cuisine,google_trends,2025-06-01,27.0,31.1
-miso,miso,Ingrédients de cuisine,google_trends,2025-07-01,28.25,32.6
-miso,miso,Ingrédients de cuisine,google_trends,2025-08-01,33.8,39.0
-miso,miso,Ingrédients de cuisine,google_trends,2025-09-01,44.25,51.0
-miso,miso,Ingrédients de cuisine,google_trends,2025-10-01,46.0,53.0
-miso,miso,Ingrédients de cuisine,google_trends,2025-11-01,52.2,60.2
-miso,miso,Ingrédients de cuisine,google_trends,2025-12-01,54.75,63.1
-miso,miso,Ingrédients de cuisine,google_trends,2026-01-01,55.75,64.3
-miso,miso,Ingrédients de cuisine,google_trends,2026-02-01,86.75,100.0
-miso,miso,Ingrédients de cuisine,google_trends,2026-03-01,46.0,53.0
-miso,miso,Ingrédients de cuisine,google_trends,2026-04-01,35.75,41.2
-miso,miso,Ingrédients de cuisine,google_trends,2026-05-01,35.4,40.8
-miso,miso,Ingrédients de cuisine,google_trends,2026-06-01,26.0,30.0
-miso,miso,Ingrédients de cuisine,google_trends,2026-07-01,29.0,33.4
-miso,miso,Ingrédients de cuisine,google_trends,2026-08-01,43.4,50.0
-miso,miso,Ingrédients de cuisine,google_trends,2026-09-01,48.5,55.9
-miso,miso,Ingrédients de cuisine,google_trends,2026-10-01,46.0,53.0
-miso,miso,Ingrédients de cuisine,google_trends,2026-11-01,48.0,55.3
-miso,miso,Ingrédients de cuisine,google_trends,2026-12-01,53.5,61.7
-miso,miso,Ingrédients de cuisine,wikipedia,2021-12-01,40215.0,59.5
+miso,miso,Ingrédients de cuisine,google_trends,2022-07-01,20.6,23.7
+miso,miso,Ingrédients de cuisine,google_trends,2022-08-01,24.75,28.4
+miso,miso,Ingrédients de cuisine,google_trends,2022-09-01,28.75,33.0
+miso,miso,Ingrédients de cuisine,google_trends,2022-10-01,34.0,39.1
+miso,miso,Ingrédients de cuisine,google_trends,2022-11-01,30.0,34.5
+miso,miso,Ingrédients de cuisine,google_trends,2022-12-01,46.25,53.2
+miso,miso,Ingrédients de cuisine,google_trends,2023-01-01,36.2,41.6
+miso,miso,Ingrédients de cuisine,google_trends,2023-02-01,33.75,38.8
+miso,miso,Ingrédients de cuisine,google_trends,2023-03-01,29.75,34.2
+miso,miso,Ingrédients de cuisine,google_trends,2023-04-01,29.2,33.6
+miso,miso,Ingrédients de cuisine,google_trends,2023-05-01,26.0,29.9
+miso,miso,Ingrédients de cuisine,google_trends,2023-06-01,21.5,24.7
+miso,miso,Ingrédients de cuisine,google_trends,2023-07-01,22.6,26.0
+miso,miso,Ingrédients de cuisine,google_trends,2023-08-01,26.5,30.5
+miso,miso,Ingrédients de cuisine,google_trends,2023-09-01,26.25,30.2
+miso,miso,Ingrédients de cuisine,google_trends,2023-10-01,30.8,35.4
+miso,miso,Ingrédients de cuisine,google_trends,2023-11-01,37.0,42.5
+miso,miso,Ingrédients de cuisine,google_trends,2023-12-01,41.2,47.4
+miso,miso,Ingrédients de cuisine,google_trends,2024-01-01,39.25,45.1
+miso,miso,Ingrédients de cuisine,google_trends,2024-02-01,39.75,45.7
+miso,miso,Ingrédients de cuisine,google_trends,2024-03-01,39.2,45.1
+miso,miso,Ingrédients de cuisine,google_trends,2024-04-01,34.0,39.1
+miso,miso,Ingrédients de cuisine,google_trends,2024-05-01,36.0,41.4
+miso,miso,Ingrédients de cuisine,google_trends,2024-06-01,27.0,31.0
+miso,miso,Ingrédients de cuisine,google_trends,2024-07-01,23.75,27.3
+miso,miso,Ingrédients de cuisine,google_trends,2024-08-01,28.0,32.2
+miso,miso,Ingrédients de cuisine,google_trends,2024-09-01,36.8,42.3
+miso,miso,Ingrédients de cuisine,google_trends,2024-10-01,45.25,52.0
+miso,miso,Ingrédients de cuisine,google_trends,2024-11-01,42.25,48.6
+miso,miso,Ingrédients de cuisine,google_trends,2024-12-01,47.0,54.0
+miso,miso,Ingrédients de cuisine,google_trends,2025-01-01,49.25,56.6
+miso,miso,Ingrédients de cuisine,google_trends,2025-02-01,48.0,55.2
+miso,miso,Ingrédients de cuisine,google_trends,2025-03-01,39.4,45.3
+miso,miso,Ingrédients de cuisine,google_trends,2025-04-01,37.25,42.8
+miso,miso,Ingrédients de cuisine,google_trends,2025-05-01,33.5,38.5
+miso,miso,Ingrédients de cuisine,google_trends,2025-06-01,27.4,31.5
+miso,miso,Ingrédients de cuisine,google_trends,2025-07-01,28.5,32.8
+miso,miso,Ingrédients de cuisine,google_trends,2025-08-01,34.6,39.8
+miso,miso,Ingrédients de cuisine,google_trends,2025-09-01,44.0,50.6
+miso,miso,Ingrédients de cuisine,google_trends,2025-10-01,46.5,53.4
+miso,miso,Ingrédients de cuisine,google_trends,2025-11-01,52.0,59.8
+miso,miso,Ingrédients de cuisine,google_trends,2025-12-01,54.75,62.9
+miso,miso,Ingrédients de cuisine,google_trends,2026-01-01,56.25,64.7
+miso,miso,Ingrédients de cuisine,google_trends,2026-02-01,87.0,100.0
+miso,miso,Ingrédients de cuisine,google_trends,2026-03-01,46.2,53.1
+miso,miso,Ingrédients de cuisine,google_trends,2026-04-01,36.75,42.2
+miso,miso,Ingrédients de cuisine,google_trends,2026-05-01,36.0,41.4
+miso,miso,Ingrédients de cuisine,google_trends,2026-06-01,26.25,30.2
+miso,miso,Ingrédients de cuisine,google_trends,2026-07-01,29.75,34.2
+miso,miso,Ingrédients de cuisine,google_trends,2026-08-01,43.2,49.7
+miso,miso,Ingrédients de cuisine,google_trends,2026-09-01,48.75,56.0
+miso,miso,Ingrédients de cuisine,google_trends,2026-10-01,46.0,52.9
+miso,miso,Ingrédients de cuisine,google_trends,2026-11-01,47.8,54.9
+miso,miso,Ingrédients de cuisine,google_trends,2026-12-01,53.5,61.5
 miso,miso,Ingrédients de cuisine,wikipedia,2022-01-01,53891.0,79.7
 miso,miso,Ingrédients de cuisine,wikipedia,2022-02-01,45376.0,67.1
 miso,miso,Ingrédients de cuisine,wikipedia,2022-03-01,45896.0,67.9
@@ -1815,68 +1814,68 @@ miso,miso,Ingrédients de cuisine,wikipedia,2026-08-01,26885.0,39.8
 miso,miso,Ingrédients de cuisine,wikipedia,2026-09-01,29018.0,42.9
 miso,miso,Ingrédients de cuisine,wikipedia,2026-10-01,32878.0,48.6
 miso,miso,Ingrédients de cuisine,wikipedia,2026-11-01,29041.0,43.0
-tahini,tahini,Ingrédients de cuisine,google_trends,2021-12-01,45.0,51.4
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-01-01,45.6,52.1
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-02-01,50.25,57.4
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-03-01,53.25,60.9
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-04-01,54.25,62.0
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-05-01,51.2,58.5
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-06-01,59.25,67.7
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-07-01,62.0,70.9
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-08-01,59.25,67.7
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-09-01,52.0,59.4
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-10-01,48.2,55.1
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-11-01,44.5,50.9
-tahini,tahini,Ingrédients de cuisine,google_trends,2022-12-01,47.75,54.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-01-01,51.4,58.7
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-02-01,57.0,65.1
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-03-01,68.75,78.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-04-01,66.4,75.9
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-05-01,62.75,71.7
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-06-01,65.75,75.1
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-07-01,71.4,81.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-08-01,87.5,100.0
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-09-01,57.75,66.0
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-10-01,59.6,68.1
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-11-01,49.0,56.0
-tahini,tahini,Ingrédients de cuisine,google_trends,2023-12-01,54.0,61.7
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-01-01,58.0,66.3
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-02-01,61.75,70.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-03-01,71.6,81.8
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-04-01,68.75,78.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-05-01,68.5,78.3
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-06-01,59.4,67.9
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-07-01,65.5,74.9
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-08-01,71.5,81.7
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-09-01,58.4,66.7
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-10-01,64.0,73.1
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-11-01,56.75,64.9
-tahini,tahini,Ingrédients de cuisine,google_trends,2024-12-01,65.0,74.3
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-01-01,63.75,72.9
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-02-01,73.0,83.4
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-03-01,82.4,94.2
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-04-01,81.0,92.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-05-01,82.0,93.7
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-06-01,74.0,84.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-07-01,80.0,91.4
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-08-01,78.4,89.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-09-01,65.25,74.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-10-01,72.75,83.1
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-11-01,69.2,79.1
-tahini,tahini,Ingrédients de cuisine,google_trends,2025-12-01,69.75,79.7
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-01-01,63.5,72.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-02-01,77.5,88.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-03-01,83.2,95.1
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-04-01,73.75,84.3
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-05-01,78.4,89.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-06-01,78.75,90.0
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-07-01,74.0,84.6
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-08-01,76.6,87.5
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-09-01,67.75,77.4
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-10-01,59.0,67.4
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-11-01,63.0,72.0
-tahini,tahini,Ingrédients de cuisine,google_trends,2026-12-01,71.75,82.0
-tahini,tahini,Ingrédients de cuisine,wikipedia,2021-12-01,33074.0,37.7
+miso,miso,Ingrédients de cuisine,wikipedia,2026-12-01,22114.0,32.7
+tahini,tahini,Ingrédients de cuisine,google_trends,2021-12-01,44.0,49.9
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-01-01,46.0,52.1
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-02-01,50.75,57.5
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-03-01,52.5,59.5
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-04-01,55.25,62.6
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-05-01,51.6,58.5
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-06-01,60.75,68.8
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-07-01,61.2,69.3
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-08-01,60.25,68.3
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-09-01,51.5,58.4
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-10-01,48.6,55.1
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-11-01,44.5,50.4
+tahini,tahini,Ingrédients de cuisine,google_trends,2022-12-01,48.25,54.7
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-01-01,51.0,57.8
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-02-01,55.75,63.2
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-03-01,67.75,76.8
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-04-01,66.8,75.7
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-05-01,64.5,73.1
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-06-01,66.75,75.6
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-07-01,71.2,80.7
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-08-01,88.25,100.0
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-09-01,58.0,65.7
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-10-01,59.6,67.5
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-11-01,49.75,56.4
+tahini,tahini,Ingrédients de cuisine,google_trends,2023-12-01,54.4,61.6
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-01-01,57.75,65.4
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-02-01,63.25,71.7
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-03-01,72.2,81.8
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-04-01,69.5,78.8
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-05-01,69.75,79.0
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-06-01,60.8,68.9
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-07-01,67.5,76.5
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-08-01,73.0,82.7
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-09-01,58.8,66.6
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-10-01,63.75,72.2
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-11-01,56.5,64.0
+tahini,tahini,Ingrédients de cuisine,google_trends,2024-12-01,65.8,74.6
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-01-01,64.5,73.1
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-02-01,73.0,82.7
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-03-01,85.6,97.0
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-04-01,80.5,91.2
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-05-01,82.0,92.9
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-06-01,75.6,85.7
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-07-01,82.25,93.2
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-08-01,80.8,91.6
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-09-01,66.5,75.4
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-10-01,74.0,83.9
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-11-01,69.2,78.4
+tahini,tahini,Ingrédients de cuisine,google_trends,2025-12-01,70.25,79.6
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-01-01,64.75,73.4
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-02-01,77.75,88.1
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-03-01,84.0,95.2
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-04-01,73.5,83.3
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-05-01,78.8,89.3
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-06-01,79.0,89.5
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-07-01,74.75,84.7
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-08-01,77.6,87.9
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-09-01,66.75,75.6
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-10-01,60.0,68.0
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-11-01,64.4,73.0
+tahini,tahini,Ingrédients de cuisine,google_trends,2026-12-01,72.0,81.6
 tahini,tahini,Ingrédients de cuisine,wikipedia,2022-01-01,40024.0,45.6
 tahini,tahini,Ingrédients de cuisine,wikipedia,2022-02-01,34617.0,39.5
 tahini,tahini,Ingrédients de cuisine,wikipedia,2022-03-01,39677.0,45.2
@@ -1936,68 +1935,68 @@ tahini,tahini,Ingrédients de cuisine,wikipedia,2026-08-01,18560.0,21.2
 tahini,tahini,Ingrédients de cuisine,wikipedia,2026-09-01,19721.0,22.5
 tahini,tahini,Ingrédients de cuisine,wikipedia,2026-10-01,21347.0,24.3
 tahini,tahini,Ingrédients de cuisine,wikipedia,2026-11-01,16614.0,18.9
-harissa,harissa,Ingrédients de cuisine,google_trends,2021-12-01,10.25,29.6
+tahini,tahini,Ingrédients de cuisine,wikipedia,2026-12-01,14129.0,16.1
+harissa,harissa,Ingrédients de cuisine,google_trends,2021-12-01,12.0,34.7
 harissa,harissa,Ingrédients de cuisine,google_trends,2022-01-01,13.0,37.6
 harissa,harissa,Ingrédients de cuisine,google_trends,2022-02-01,13.5,39.0
-harissa,harissa,Ingrédients de cuisine,google_trends,2022-03-01,15.0,43.4
-harissa,harissa,Ingrédients de cuisine,google_trends,2022-04-01,15.5,44.8
-harissa,harissa,Ingrédients de cuisine,google_trends,2022-05-01,14.0,40.5
-harissa,harissa,Ingrédients de cuisine,google_trends,2022-06-01,12.75,36.8
-harissa,harissa,Ingrédients de cuisine,google_trends,2022-07-01,12.8,37.0
+harissa,harissa,Ingrédients de cuisine,google_trends,2022-03-01,14.5,41.9
+harissa,harissa,Ingrédients de cuisine,google_trends,2022-04-01,15.25,44.1
+harissa,harissa,Ingrédients de cuisine,google_trends,2022-05-01,13.8,39.9
+harissa,harissa,Ingrédients de cuisine,google_trends,2022-06-01,12.25,35.4
+harissa,harissa,Ingrédients de cuisine,google_trends,2022-07-01,12.6,36.4
 harissa,harissa,Ingrédients de cuisine,google_trends,2022-08-01,14.0,40.5
-harissa,harissa,Ingrédients de cuisine,google_trends,2022-09-01,16.25,47.0
+harissa,harissa,Ingrédients de cuisine,google_trends,2022-09-01,16.5,47.7
 harissa,harissa,Ingrédients de cuisine,google_trends,2022-10-01,16.2,46.8
-harissa,harissa,Ingrédients de cuisine,google_trends,2022-11-01,15.75,45.5
-harissa,harissa,Ingrédients de cuisine,google_trends,2022-12-01,15.25,44.1
-harissa,harissa,Ingrédients de cuisine,google_trends,2023-01-01,15.8,45.7
-harissa,harissa,Ingrédients de cuisine,google_trends,2023-02-01,15.75,45.5
-harissa,harissa,Ingrédients de cuisine,google_trends,2023-03-01,18.75,54.2
-harissa,harissa,Ingrédients de cuisine,google_trends,2023-04-01,20.4,59.0
-harissa,harissa,Ingrédients de cuisine,google_trends,2023-05-01,17.0,49.1
-harissa,harissa,Ingrédients de cuisine,google_trends,2023-06-01,14.75,42.6
+harissa,harissa,Ingrédients de cuisine,google_trends,2022-11-01,16.25,47.0
+harissa,harissa,Ingrédients de cuisine,google_trends,2022-12-01,14.5,41.9
+harissa,harissa,Ingrédients de cuisine,google_trends,2023-01-01,15.2,43.9
+harissa,harissa,Ingrédients de cuisine,google_trends,2023-02-01,15.5,44.8
+harissa,harissa,Ingrédients de cuisine,google_trends,2023-03-01,18.25,52.7
+harissa,harissa,Ingrédients de cuisine,google_trends,2023-04-01,20.2,58.4
+harissa,harissa,Ingrédients de cuisine,google_trends,2023-05-01,16.75,48.4
+harissa,harissa,Ingrédients de cuisine,google_trends,2023-06-01,14.25,41.2
 harissa,harissa,Ingrédients de cuisine,google_trends,2023-07-01,15.8,45.7
 harissa,harissa,Ingrédients de cuisine,google_trends,2023-08-01,17.5,50.6
-harissa,harissa,Ingrédients de cuisine,google_trends,2023-09-01,15.75,45.5
-harissa,harissa,Ingrédients de cuisine,google_trends,2023-10-01,17.4,50.3
+harissa,harissa,Ingrédients de cuisine,google_trends,2023-09-01,15.25,44.1
+harissa,harissa,Ingrédients de cuisine,google_trends,2023-10-01,17.0,49.1
 harissa,harissa,Ingrédients de cuisine,google_trends,2023-11-01,18.0,52.0
-harissa,harissa,Ingrédients de cuisine,google_trends,2023-12-01,17.2,49.7
-harissa,harissa,Ingrédients de cuisine,google_trends,2024-01-01,16.5,47.7
-harissa,harissa,Ingrédients de cuisine,google_trends,2024-02-01,18.5,53.5
-harissa,harissa,Ingrédients de cuisine,google_trends,2024-03-01,20.2,58.4
-harissa,harissa,Ingrédients de cuisine,google_trends,2024-04-01,18.25,52.7
+harissa,harissa,Ingrédients de cuisine,google_trends,2023-12-01,17.0,49.1
+harissa,harissa,Ingrédients de cuisine,google_trends,2024-01-01,16.25,47.0
+harissa,harissa,Ingrédients de cuisine,google_trends,2024-02-01,18.75,54.2
+harissa,harissa,Ingrédients de cuisine,google_trends,2024-03-01,20.6,59.5
+harissa,harissa,Ingrédients de cuisine,google_trends,2024-04-01,18.5,53.5
 harissa,harissa,Ingrédients de cuisine,google_trends,2024-05-01,16.0,46.2
-harissa,harissa,Ingrédients de cuisine,google_trends,2024-06-01,16.6,48.0
+harissa,harissa,Ingrédients de cuisine,google_trends,2024-06-01,16.8,48.6
 harissa,harissa,Ingrédients de cuisine,google_trends,2024-07-01,14.5,41.9
-harissa,harissa,Ingrédients de cuisine,google_trends,2024-08-01,16.5,47.7
+harissa,harissa,Ingrédients de cuisine,google_trends,2024-08-01,16.75,48.4
 harissa,harissa,Ingrédients de cuisine,google_trends,2024-09-01,34.6,100.0
 harissa,harissa,Ingrédients de cuisine,google_trends,2024-10-01,17.25,49.9
-harissa,harissa,Ingrédients de cuisine,google_trends,2024-11-01,21.25,61.4
-harissa,harissa,Ingrédients de cuisine,google_trends,2024-12-01,16.8,48.6
-harissa,harissa,Ingrédients de cuisine,google_trends,2025-01-01,17.0,49.1
+harissa,harissa,Ingrédients de cuisine,google_trends,2024-11-01,20.5,59.2
+harissa,harissa,Ingrédients de cuisine,google_trends,2024-12-01,16.4,47.4
+harissa,harissa,Ingrédients de cuisine,google_trends,2025-01-01,16.75,48.4
 harissa,harissa,Ingrédients de cuisine,google_trends,2025-02-01,17.75,51.3
-harissa,harissa,Ingrédients de cuisine,google_trends,2025-03-01,16.4,47.4
-harissa,harissa,Ingrédients de cuisine,google_trends,2025-04-01,16.5,47.7
-harissa,harissa,Ingrédients de cuisine,google_trends,2025-05-01,14.75,42.6
+harissa,harissa,Ingrédients de cuisine,google_trends,2025-03-01,16.0,46.2
+harissa,harissa,Ingrédients de cuisine,google_trends,2025-04-01,15.75,45.5
+harissa,harissa,Ingrédients de cuisine,google_trends,2025-05-01,15.0,43.4
 harissa,harissa,Ingrédients de cuisine,google_trends,2025-06-01,15.4,44.5
-harissa,harissa,Ingrédients de cuisine,google_trends,2025-07-01,16.75,48.4
-harissa,harissa,Ingrédients de cuisine,google_trends,2025-08-01,15.0,43.4
-harissa,harissa,Ingrédients de cuisine,google_trends,2025-09-01,15.5,44.8
-harissa,harissa,Ingrédients de cuisine,google_trends,2025-10-01,15.0,43.4
-harissa,harissa,Ingrédients de cuisine,google_trends,2025-11-01,18.6,53.8
-harissa,harissa,Ingrédients de cuisine,google_trends,2025-12-01,17.5,50.6
-harissa,harissa,Ingrédients de cuisine,google_trends,2026-01-01,16.75,48.4
+harissa,harissa,Ingrédients de cuisine,google_trends,2025-07-01,15.75,45.5
+harissa,harissa,Ingrédients de cuisine,google_trends,2025-08-01,14.4,41.6
+harissa,harissa,Ingrédients de cuisine,google_trends,2025-09-01,15.25,44.1
+harissa,harissa,Ingrédients de cuisine,google_trends,2025-10-01,14.5,41.9
+harissa,harissa,Ingrédients de cuisine,google_trends,2025-11-01,18.2,52.6
+harissa,harissa,Ingrédients de cuisine,google_trends,2025-12-01,16.75,48.4
+harissa,harissa,Ingrédients de cuisine,google_trends,2026-01-01,16.5,47.7
 harissa,harissa,Ingrédients de cuisine,google_trends,2026-02-01,16.5,47.7
-harissa,harissa,Ingrédients de cuisine,google_trends,2026-03-01,17.0,49.1
-harissa,harissa,Ingrédients de cuisine,google_trends,2026-04-01,16.25,47.0
-harissa,harissa,Ingrédients de cuisine,google_trends,2026-05-01,14.8,42.8
+harissa,harissa,Ingrédients de cuisine,google_trends,2026-03-01,16.6,48.0
+harissa,harissa,Ingrédients de cuisine,google_trends,2026-04-01,16.0,46.2
+harissa,harissa,Ingrédients de cuisine,google_trends,2026-05-01,14.6,42.2
 harissa,harissa,Ingrédients de cuisine,google_trends,2026-06-01,13.0,37.6
-harissa,harissa,Ingrédients de cuisine,google_trends,2026-07-01,17.5,50.6
-harissa,harissa,Ingrédients de cuisine,google_trends,2026-08-01,16.0,46.2
-harissa,harissa,Ingrédients de cuisine,google_trends,2026-09-01,15.25,44.1
+harissa,harissa,Ingrédients de cuisine,google_trends,2026-07-01,16.25,47.0
+harissa,harissa,Ingrédients de cuisine,google_trends,2026-08-01,15.6,45.1
+harissa,harissa,Ingrédients de cuisine,google_trends,2026-09-01,14.75,42.6
 harissa,harissa,Ingrédients de cuisine,google_trends,2026-10-01,14.25,41.2
-harissa,harissa,Ingrédients de cuisine,google_trends,2026-11-01,13.8,39.9
-harissa,harissa,Ingrédients de cuisine,google_trends,2026-12-01,13.0,37.6
-harissa,harissa,Ingrédients de cuisine,wikipedia,2021-12-01,22531.0,47.0
+harissa,harissa,Ingrédients de cuisine,google_trends,2026-11-01,13.6,39.3
+harissa,harissa,Ingrédients de cuisine,google_trends,2026-12-01,14.25,41.2
 harissa,harissa,Ingrédients de cuisine,wikipedia,2022-01-01,28217.0,58.9
 harissa,harissa,Ingrédients de cuisine,wikipedia,2022-02-01,25004.0,52.2
 harissa,harissa,Ingrédients de cuisine,wikipedia,2022-03-01,26552.0,55.4
@@ -2057,6 +2056,7 @@ harissa,harissa,Ingrédients de cuisine,wikipedia,2026-08-01,14742.0,30.8
 harissa,harissa,Ingrédients de cuisine,wikipedia,2026-09-01,14524.0,30.3
 harissa,harissa,Ingrédients de cuisine,wikipedia,2026-10-01,15501.0,32.4
 harissa,harissa,Ingrédients de cuisine,wikipedia,2026-11-01,14704.0,30.7
+harissa,harissa,Ingrédients de cuisine,wikipedia,2026-12-01,12843.0,26.8
 hot_honey,hot honey,Ingrédients de cuisine,google_trends,2021-12-01,0.0,0.0
 hot_honey,hot honey,Ingrédients de cuisine,google_trends,2022-01-01,0.0,0.0
 hot_honey,hot honey,Ingrédients de cuisine,google_trends,2022-02-01,0.0,0.0
@@ -2179,7 +2179,6 @@ furikake,furikake,Ingrédients de cuisine,google_trends,2026-09-01,16.0,46.0
 furikake,furikake,Ingrédients de cuisine,google_trends,2026-10-01,20.5,58.9
 furikake,furikake,Ingrédients de cuisine,google_trends,2026-11-01,15.8,45.4
 furikake,furikake,Ingrédients de cuisine,google_trends,2026-12-01,14.0,40.2
-furikake,furikake,Ingrédients de cuisine,wikipedia,2021-12-01,16327.0,41.9
 furikake,furikake,Ingrédients de cuisine,wikipedia,2022-01-01,18726.0,48.1
 furikake,furikake,Ingrédients de cuisine,wikipedia,2022-02-01,16698.0,42.9
 furikake,furikake,Ingrédients de cuisine,wikipedia,2022-03-01,19828.0,50.9
@@ -2239,6 +2238,7 @@ furikake,furikake,Ingrédients de cuisine,wikipedia,2026-08-01,16763.0,43.1
 furikake,furikake,Ingrédients de cuisine,wikipedia,2026-09-01,19056.0,48.9
 furikake,furikake,Ingrédients de cuisine,wikipedia,2026-10-01,15681.0,40.3
 furikake,furikake,Ingrédients de cuisine,wikipedia,2026-11-01,12775.0,32.8
+furikake,furikake,Ingrédients de cuisine,wikipedia,2026-12-01,11781.0,30.3
 chocolat_de_dubai,chocolat de Dubaï,Ingrédients de cuisine,google_trends,2021-12-01,0.0,0.0
 chocolat_de_dubai,chocolat de Dubaï,Ingrédients de cuisine,google_trends,2022-01-01,0.0,0.0
 chocolat_de_dubai,chocolat de Dubaï,Ingrédients de cuisine,google_trends,2022-02-01,0.0,0.0
@@ -2325,6 +2325,7 @@ chocolat_de_dubai,chocolat de Dubaï,Ingrédients de cuisine,wikipedia,2026-08-0
 chocolat_de_dubai,chocolat de Dubaï,Ingrédients de cuisine,wikipedia,2026-09-01,2038.0,3.9
 chocolat_de_dubai,chocolat de Dubaï,Ingrédients de cuisine,wikipedia,2026-10-01,1769.0,3.4
 chocolat_de_dubai,chocolat de Dubaï,Ingrédients de cuisine,wikipedia,2026-11-01,1312.0,2.5
+chocolat_de_dubai,chocolat de Dubaï,Ingrédients de cuisine,wikipedia,2026-12-01,1474.0,2.9
 parfum_solide,parfum solide,Parfumerie,google_trends,2021-12-01,21.5,32.1
 parfum_solide,parfum solide,Parfumerie,google_trends,2022-01-01,19.0,28.4
 parfum_solide,parfum solide,Parfumerie,google_trends,2022-02-01,23.0,34.3
@@ -2447,7 +2448,6 @@ oud,oud,Parfumerie,google_trends,2026-09-01,78.5,85.0
 oud,oud,Parfumerie,google_trends,2026-10-01,81.75,88.5
 oud,oud,Parfumerie,google_trends,2026-11-01,92.4,100.0
 oud,oud,Parfumerie,google_trends,2026-12-01,84.0,90.9
-oud,oud,Parfumerie,wikipedia,2021-12-01,24455.0,46.4
 oud,oud,Parfumerie,wikipedia,2022-01-01,24712.0,46.9
 oud,oud,Parfumerie,wikipedia,2022-02-01,22095.0,41.9
 oud,oud,Parfumerie,wikipedia,2022-03-01,21948.0,41.6
@@ -2507,6 +2507,7 @@ oud,oud,Parfumerie,wikipedia,2026-08-01,20317.0,38.5
 oud,oud,Parfumerie,wikipedia,2026-09-01,20271.0,38.4
 oud,oud,Parfumerie,wikipedia,2026-10-01,18549.0,35.2
 oud,oud,Parfumerie,wikipedia,2026-11-01,17670.0,33.5
+oud,oud,Parfumerie,wikipedia,2026-12-01,17693.0,33.6
 parfum_gourmand,parfum gourmand,Parfumerie,google_trends,2021-12-01,38.75,40.4
 parfum_gourmand,parfum gourmand,Parfumerie,google_trends,2022-01-01,0.0,0.0
 parfum_gourmand,parfum gourmand,Parfumerie,google_trends,2022-02-01,0.0,0.0
@@ -2629,7 +2630,6 @@ vanille,vanille,Parfumerie,google_trends,2026-09-01,52.0,69.8
 vanille,vanille,Parfumerie,google_trends,2026-10-01,51.25,68.8
 vanille,vanille,Parfumerie,google_trends,2026-11-01,58.6,78.7
 vanille,vanille,Parfumerie,google_trends,2026-12-01,72.0,96.6
-vanille,vanille,Parfumerie,wikipedia,2021-12-01,39168.0,68.1
 vanille,vanille,Parfumerie,wikipedia,2022-01-01,40021.0,69.6
 vanille,vanille,Parfumerie,wikipedia,2022-02-01,34073.0,59.2
 vanille,vanille,Parfumerie,wikipedia,2022-03-01,39004.0,67.8
@@ -2689,6 +2689,7 @@ vanille,vanille,Parfumerie,wikipedia,2026-08-01,26549.0,46.2
 vanille,vanille,Parfumerie,wikipedia,2026-09-01,26760.0,46.5
 vanille,vanille,Parfumerie,wikipedia,2026-10-01,25923.0,45.1
 vanille,vanille,Parfumerie,wikipedia,2026-11-01,23828.0,41.4
+vanille,vanille,Parfumerie,wikipedia,2026-12-01,23190.0,40.3
 ambroxan,ambroxan,Parfumerie,google_trends,2021-12-01,0.0,0.0
 ambroxan,ambroxan,Parfumerie,google_trends,2022-01-01,0.0,0.0
 ambroxan,ambroxan,Parfumerie,google_trends,2022-02-01,0.0,0.0
@@ -2750,7 +2751,6 @@ ambroxan,ambroxan,Parfumerie,google_trends,2026-09-01,0.0,0.0
 ambroxan,ambroxan,Parfumerie,google_trends,2026-10-01,0.0,0.0
 ambroxan,ambroxan,Parfumerie,google_trends,2026-11-01,11.4,57.0
 ambroxan,ambroxan,Parfumerie,google_trends,2026-12-01,0.0,0.0
-ambroxan,ambroxan,Parfumerie,wikipedia,2021-12-01,4265.0,62.1
 ambroxan,ambroxan,Parfumerie,wikipedia,2022-01-01,3974.0,57.9
 ambroxan,ambroxan,Parfumerie,wikipedia,2022-02-01,3381.0,49.3
 ambroxan,ambroxan,Parfumerie,wikipedia,2022-03-01,3221.0,46.9
@@ -2810,6 +2810,7 @@ ambroxan,ambroxan,Parfumerie,wikipedia,2026-08-01,4285.0,62.4
 ambroxan,ambroxan,Parfumerie,wikipedia,2026-09-01,4106.0,59.8
 ambroxan,ambroxan,Parfumerie,wikipedia,2026-10-01,4362.0,63.5
 ambroxan,ambroxan,Parfumerie,wikipedia,2026-11-01,4549.0,66.3
+ambroxan,ambroxan,Parfumerie,wikipedia,2026-12-01,4093.0,59.6
 peptide_serum,peptide serum,Beauté et actifs,google_trends,2021-11-01,8.0,8.4
 peptide_serum,peptide serum,Beauté et actifs,google_trends,2021-12-01,2.0,2.1
 peptide_serum,peptide serum,Beauté et actifs,google_trends,2022-01-01,0.0,0.0
@@ -2933,7 +2934,6 @@ bakuchiol,bakuchiol,Beauté et actifs,google_trends,2026-09-01,37.25,57.5
 bakuchiol,bakuchiol,Beauté et actifs,google_trends,2026-10-01,28.25,43.6
 bakuchiol,bakuchiol,Beauté et actifs,google_trends,2026-11-01,36.2,55.9
 bakuchiol,bakuchiol,Beauté et actifs,google_trends,2026-12-01,25.0,38.6
-bakuchiol,bakuchiol,Beauté et actifs,wikipedia,2021-12-01,3169.0,54.5
 bakuchiol,bakuchiol,Beauté et actifs,wikipedia,2022-01-01,3958.0,68.1
 bakuchiol,bakuchiol,Beauté et actifs,wikipedia,2022-02-01,3835.0,66.0
 bakuchiol,bakuchiol,Beauté et actifs,wikipedia,2022-03-01,3954.0,68.0
@@ -2993,6 +2993,7 @@ bakuchiol,bakuchiol,Beauté et actifs,wikipedia,2026-08-01,1417.0,24.4
 bakuchiol,bakuchiol,Beauté et actifs,wikipedia,2026-09-01,1625.0,27.9
 bakuchiol,bakuchiol,Beauté et actifs,wikipedia,2026-10-01,1509.0,26.0
 bakuchiol,bakuchiol,Beauté et actifs,wikipedia,2026-11-01,2122.0,36.5
+bakuchiol,bakuchiol,Beauté et actifs,wikipedia,2026-12-01,2256.0,38.8
 niacinamide,niacinamide,Beauté et actifs,google_trends,2021-12-01,15.33,17.2
 niacinamide,niacinamide,Beauté et actifs,google_trends,2022-01-01,18.2,20.4
 niacinamide,niacinamide,Beauté et actifs,google_trends,2022-02-01,19.5,21.9
@@ -3054,7 +3055,6 @@ niacinamide,niacinamide,Beauté et actifs,google_trends,2026-09-01,31.5,35.4
 niacinamide,niacinamide,Beauté et actifs,google_trends,2026-10-01,31.75,35.7
 niacinamide,niacinamide,Beauté et actifs,google_trends,2026-11-01,33.8,38.0
 niacinamide,niacinamide,Beauté et actifs,google_trends,2026-12-01,26.5,29.8
-niacinamide,niacinamide,Beauté et actifs,wikipedia,2021-12-01,24363.0,35.2
 niacinamide,niacinamide,Beauté et actifs,wikipedia,2022-01-01,27991.0,40.4
 niacinamide,niacinamide,Beauté et actifs,wikipedia,2022-02-01,26521.0,38.3
 niacinamide,niacinamide,Beauté et actifs,wikipedia,2022-03-01,30656.0,44.3
@@ -3114,6 +3114,7 @@ niacinamide,niacinamide,Beauté et actifs,wikipedia,2026-08-01,8774.0,12.7
 niacinamide,niacinamide,Beauté et actifs,wikipedia,2026-09-01,9034.0,13.1
 niacinamide,niacinamide,Beauté et actifs,wikipedia,2026-10-01,8789.0,12.7
 niacinamide,niacinamide,Beauté et actifs,wikipedia,2026-11-01,8374.0,12.1
+niacinamide,niacinamide,Beauté et actifs,wikipedia,2026-12-01,7443.0,10.8
 ceramides,ceramides,Beauté et actifs,google_trends,2021-12-01,0.0,0.0
 ceramides,ceramides,Beauté et actifs,google_trends,2022-01-01,0.0,0.0
 ceramides,ceramides,Beauté et actifs,google_trends,2022-02-01,0.0,0.0
@@ -3175,7 +3176,6 @@ ceramides,ceramides,Beauté et actifs,google_trends,2026-09-01,8.0,10.4
 ceramides,ceramides,Beauté et actifs,google_trends,2026-10-01,11.5,15.0
 ceramides,ceramides,Beauté et actifs,google_trends,2026-11-01,8.8,11.5
 ceramides,ceramides,Beauté et actifs,google_trends,2026-12-01,15.0,19.6
-ceramides,ceramides,Beauté et actifs,wikipedia,2021-12-01,9800.0,77.4
 ceramides,ceramides,Beauté et actifs,wikipedia,2022-01-01,10525.0,83.1
 ceramides,ceramides,Beauté et actifs,wikipedia,2022-02-01,9604.0,75.9
 ceramides,ceramides,Beauté et actifs,wikipedia,2022-03-01,10440.0,82.5
@@ -3235,6 +3235,7 @@ ceramides,ceramides,Beauté et actifs,wikipedia,2026-08-01,3916.0,30.9
 ceramides,ceramides,Beauté et actifs,wikipedia,2026-09-01,5095.0,40.2
 ceramides,ceramides,Beauté et actifs,wikipedia,2026-10-01,4346.0,34.3
 ceramides,ceramides,Beauté et actifs,wikipedia,2026-11-01,4187.0,33.1
+ceramides,ceramides,Beauté et actifs,wikipedia,2026-12-01,3610.0,28.5
 pdrn,PDRN,Beauté et actifs,google_trends,2021-12-01,2.33,2.5
 pdrn,PDRN,Beauté et actifs,google_trends,2022-01-01,0.0,0.0
 pdrn,PDRN,Beauté et actifs,google_trends,2022-02-01,1.25,1.4
@@ -3357,7 +3358,6 @@ matcha,matcha,Boissons et bien-être,google_trends,2026-09-01,83.0,86.0
 matcha,matcha,Boissons et bien-être,google_trends,2026-10-01,76.0,78.8
 matcha,matcha,Boissons et bien-être,google_trends,2026-11-01,67.2,69.6
 matcha,matcha,Boissons et bien-être,google_trends,2026-12-01,68.5,71.0
-matcha,matcha,Boissons et bien-être,wikipedia,2021-12-01,64451.0,30.8
 matcha,matcha,Boissons et bien-être,wikipedia,2022-01-01,67210.0,32.1
 matcha,matcha,Boissons et bien-être,wikipedia,2022-02-01,63500.0,30.3
 matcha,matcha,Boissons et bien-être,wikipedia,2022-03-01,66286.0,31.7
@@ -3417,6 +3417,7 @@ matcha,matcha,Boissons et bien-être,wikipedia,2026-08-01,85663.0,40.9
 matcha,matcha,Boissons et bien-être,wikipedia,2026-09-01,82174.0,39.2
 matcha,matcha,Boissons et bien-être,wikipedia,2026-10-01,72124.0,34.4
 matcha,matcha,Boissons et bien-être,wikipedia,2026-11-01,53959.0,25.8
+matcha,matcha,Boissons et bien-être,wikipedia,2026-12-01,43189.0,20.6
 hojicha,hojicha,Boissons et bien-être,google_trends,2021-12-01,0.0,0.0
 hojicha,hojicha,Boissons et bien-être,google_trends,2022-01-01,0.8,1.9
 hojicha,hojicha,Boissons et bien-être,google_trends,2022-02-01,0.0,0.0
@@ -3478,7 +3479,6 @@ hojicha,hojicha,Boissons et bien-être,google_trends,2026-09-01,9.5,22.8
 hojicha,hojicha,Boissons et bien-être,google_trends,2026-10-01,14.25,34.3
 hojicha,hojicha,Boissons et bien-être,google_trends,2026-11-01,11.4,27.4
 hojicha,hojicha,Boissons et bien-être,google_trends,2026-12-01,12.0,28.8
-hojicha,hojicha,Boissons et bien-être,wikipedia,2021-12-01,7835.0,27.6
 hojicha,hojicha,Boissons et bien-être,wikipedia,2022-01-01,7987.0,28.2
 hojicha,hojicha,Boissons et bien-être,wikipedia,2022-02-01,7541.0,26.6
 hojicha,hojicha,Boissons et bien-être,wikipedia,2022-03-01,7707.0,27.2
@@ -3538,6 +3538,7 @@ hojicha,hojicha,Boissons et bien-être,wikipedia,2026-08-01,15394.0,54.3
 hojicha,hojicha,Boissons et bien-être,wikipedia,2026-09-01,17097.0,60.3
 hojicha,hojicha,Boissons et bien-être,wikipedia,2026-10-01,17712.0,62.4
 hojicha,hojicha,Boissons et bien-être,wikipedia,2026-11-01,16384.0,57.8
+hojicha,hojicha,Boissons et bien-être,wikipedia,2026-12-01,16546.0,58.3
 kombucha,kombucha,Boissons et bien-être,google_trends,2021-12-01,4.67,5.7
 kombucha,kombucha,Boissons et bien-être,google_trends,2022-01-01,6.0,7.4
 kombucha,kombucha,Boissons et bien-être,google_trends,2022-02-01,6.75,8.3
@@ -3599,7 +3600,6 @@ kombucha,kombucha,Boissons et bien-être,google_trends,2026-09-01,15.5,19.1
 kombucha,kombucha,Boissons et bien-être,google_trends,2026-10-01,11.5,14.2
 kombucha,kombucha,Boissons et bien-être,google_trends,2026-11-01,9.8,12.1
 kombucha,kombucha,Boissons et bien-être,google_trends,2026-12-01,9.5,11.7
-kombucha,kombucha,Boissons et bien-être,wikipedia,2021-12-01,106826.0,50.5
 kombucha,kombucha,Boissons et bien-être,wikipedia,2022-01-01,138743.0,65.6
 kombucha,kombucha,Boissons et bien-être,wikipedia,2022-02-01,116562.0,55.1
 kombucha,kombucha,Boissons et bien-être,wikipedia,2022-03-01,126000.0,59.6
@@ -3659,6 +3659,7 @@ kombucha,kombucha,Boissons et bien-être,wikipedia,2026-08-01,69075.0,32.7
 kombucha,kombucha,Boissons et bien-être,wikipedia,2026-09-01,70381.0,33.3
 kombucha,kombucha,Boissons et bien-être,wikipedia,2026-10-01,56699.0,26.8
 kombucha,kombucha,Boissons et bien-être,wikipedia,2026-11-01,41353.0,19.6
+kombucha,kombucha,Boissons et bien-être,wikipedia,2026-12-01,34395.0,16.3
 adaptogenes,adaptogènes,Boissons et bien-être,google_trends,2021-12-01,0.0,0.0
 adaptogenes,adaptogènes,Boissons et bien-être,google_trends,2022-01-01,8.6,15.8
 adaptogenes,adaptogènes,Boissons et bien-être,google_trends,2022-02-01,0.0,0.0
@@ -3720,7 +3721,6 @@ adaptogenes,adaptogènes,Boissons et bien-être,google_trends,2026-09-01,19.75,3
 adaptogenes,adaptogènes,Boissons et bien-être,google_trends,2026-10-01,0.0,0.0
 adaptogenes,adaptogènes,Boissons et bien-être,google_trends,2026-11-01,0.0,0.0
 adaptogenes,adaptogènes,Boissons et bien-être,google_trends,2026-12-01,15.5,28.4
-adaptogenes,adaptogènes,Boissons et bien-être,wikipedia,2021-12-01,6913.0,37.3
 adaptogenes,adaptogènes,Boissons et bien-être,wikipedia,2022-01-01,8220.0,44.4
 adaptogenes,adaptogènes,Boissons et bien-être,wikipedia,2022-02-01,8590.0,46.4
 adaptogenes,adaptogènes,Boissons et bien-être,wikipedia,2022-03-01,7487.0,40.4
@@ -3780,3 +3780,4 @@ adaptogenes,adaptogènes,Boissons et bien-être,wikipedia,2026-08-01,2763.0,14.9
 adaptogenes,adaptogènes,Boissons et bien-être,wikipedia,2026-09-01,2769.0,15.0
 adaptogenes,adaptogènes,Boissons et bien-être,wikipedia,2026-10-01,2359.0,12.7
 adaptogenes,adaptogènes,Boissons et bien-être,wikipedia,2026-11-01,1991.0,10.8
+adaptogenes,adaptogènes,Boissons et bien-être,wikipedia,2026-12-01,1771.0,9.6
